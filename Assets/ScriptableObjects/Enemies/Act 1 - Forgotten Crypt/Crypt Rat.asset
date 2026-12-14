@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Crypt Rat
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
   enemyName: Crypt Rat
-  enemySprite: {fileID: 21300000, guid: aaf45a6f26bab3e41bf223d1e79b8649, type: 3}
+  enemySprite: {fileID: 21300000, guid: 985391cc7bda7234fa1f91908926afb6, type: 3}
   enemyType: 0
   actionSelectionType: 0
   enemyMaxHealth: 25

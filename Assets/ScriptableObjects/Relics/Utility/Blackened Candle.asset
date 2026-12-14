@@ -15,7 +15,7 @@ MonoBehaviour:
   relicName: Blackened Candle
   relicDescription: At the start of combat, Gain 2 Corruption and 1 Strength.
   relicID: blackened_candle
-  relicSprite: {fileID: 0}
+  relicSprite: {fileID: 21300000, guid: 8743fbc11d1b14f4dbdd1ffe0161627c, type: 3}
   triggerTime: 0
   relicType: 2
   targetType: 3

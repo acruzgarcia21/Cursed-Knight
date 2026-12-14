@@ -15,7 +15,7 @@ MonoBehaviour:
   relicName: Blood Chalice
   relicDescription: When the player wins a combat while owning Blood Chalice, heal 5 HP before moving into the reward flow.
   relicID: blood_chalice
-  relicSprite: {fileID: 0}
+  relicSprite: {fileID: 21300000, guid: 3bcd0bbcd7c17c248abe8aa449132bb5, type: 3}
   triggerTime: 1
   relicType: 2
   targetType: 3

@@ -15,7 +15,7 @@ MonoBehaviour:
   relicName: Bloodletter's Fang
   relicDescription: At the start of combat, Apply 2 Bleed to all enemies.
   relicID: bloodletters_fang
-  relicSprite: {fileID: 0}
+  relicSprite: {fileID: 21300000, guid: a7f7909bf59797e4b80e0d99602357cb, type: 3}
   triggerTime: 0
   relicType: 2
   targetType: 1

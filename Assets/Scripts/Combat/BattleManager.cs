@@ -2,7 +2,9 @@ using UnityEngine;
 
 public class BattleManager : MonoBehaviour
 {
-    [SerializeField] private ActEnvironmentDisplay actEnvironmentDisplay;    
+    [SerializeField] private ActEnvironmentDisplay actEnvironmentDisplay;
+
+    [SerializeField] private DefeatScreenDisplay defeatScreenDisplay;
     
     public static BattleManager Instance  { get; private set; }
     public EnemyManager EnemyManager { get; private set; }
@@ -12,6 +14,7 @@ public class BattleManager : MonoBehaviour
     private RewardManager _rewardManager;
     private AudioManager _audioManager;
     private RunManager _runManager;
+    private SaveManager _saveManager;
     
     private Player _player;
 
@@ -34,6 +37,8 @@ public class BattleManager : MonoBehaviour
         _rewardManager = FindAnyObjectByType<RewardManager>();
         _audioManager  = FindAnyObjectByType<AudioManager>();
         _runManager    = FindAnyObjectByType<RunManager>();
+        _saveManager   = FindAnyObjectByType<SaveManager>();
+        
         _player        = FindAnyObjectByType<Player>();
     }
 
@@ -74,6 +79,8 @@ public class BattleManager : MonoBehaviour
 
     public void WinBattle()
     {
+        if (!_turnManager.IsCombatActive()) return;
+        
         _audioManager.PlayVictoryMusic();
         
         Debug.Log("Battle won");
@@ -85,9 +92,18 @@ public class BattleManager : MonoBehaviour
 
     public void LoseBattle()
     {
+        if (!_turnManager.IsCombatActive()) return;
+        
         _audioManager.StopBattleMusic();
         
         _turnManager.EndCombat();
+        
+        _saveManager.DisableRunSaving();
+        _saveManager.DeleteRunSave();
+        
+        _audioManager.PlayDefeatMusic();
+        
+        defeatScreenDisplay.DisplayDefeatScreen();
         
         Debug.Log("Battle lost");
     }

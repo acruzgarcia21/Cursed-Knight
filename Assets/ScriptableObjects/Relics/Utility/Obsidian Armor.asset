@@ -15,7 +15,7 @@ MonoBehaviour:
   relicName: Obsidian Armor
   relicDescription: On corruption overflow, Gain 10 Block.
   relicID: obsidian_armor
-  relicSprite: {fileID: 0}
+  relicSprite: {fileID: 21300000, guid: 7c92636561532b5469b7c36f646399fd, type: 3}
   triggerTime: 3
   relicType: 2
   targetType: 4

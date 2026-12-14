@@ -15,7 +15,7 @@ MonoBehaviour:
   relicName: Vampiric Seal
   relicDescription: At the end of combat, Heal 3 HP for each enemy killed during that combat.
   relicID: vampiric_seal
-  relicSprite: {fileID: 0}
+  relicSprite: {fileID: 21300000, guid: 7cfe3e9f9e9208b4fb8075d8ce1b5604, type: 3}
   triggerTime: 2
   relicType: 2
   targetType: 3

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 4723ae38a14ab6049935325455c53909
+guid: 0cb5aa21be8e9b247b2c9e19d4ab640b
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 803934325375123903
-    second: Oathbreaker_0
+      213: 9120274773078298782
+    second: Lantern_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -102,13 +102,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Oathbreaker_0
+      name: Lantern_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1024
-        height: 1461
+        width: 512
+        height: 886
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -117,8 +117,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: fb14abe6206282b00800000000000000
-      internalID: 803934325375123903
+      spriteID: e90d947b599b19e70800000000000000
+      internalID: 9120274773078298782
       vertices: []
       indices: 
       edges: []
@@ -137,7 +137,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Oathbreaker_0: 803934325375123903
+      Lantern_0: 9120274773078298782
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Oathbreaker
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
   enemyName: Oathbreaker
-  enemySprite: {fileID: 21300000, guid: 4723ae38a14ab6049935325455c53909, type: 3}
+  enemySprite: {fileID: 21300000, guid: b4f48c92f7d168b4f9b816c91a8d37f0, type: 3}
   enemyType: 1
   actionSelectionType: 1
   enemyMaxHealth: 70

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 7c240116d1c94a04082a7b300796c1b6
+guid: 1de006e325306b94eb1b8c8f33882a55
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8050663728844338242
-    second: ChainedBoundKnight_0
+      213: -5389791106356480404
+    second: ExecutionersSigil_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -102,13 +102,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ChainedBoundKnight_0
+      name: ExecutionersSigil_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1024
-        height: 1589
+        width: 512
+        height: 517
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -117,8 +117,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 24473e3d104b9bf60800000000000000
-      internalID: 8050663728844338242
+      spriteID: c66ff0c8b8d9335b0800000000000000
+      internalID: -5389791106356480404
       vertices: []
       indices: 
       edges: []
@@ -137,7 +137,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ChainedBoundKnight_0: 8050663728844338242
+      ExecutionersSigil_0: -5389791106356480404
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

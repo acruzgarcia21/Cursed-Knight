@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Bone Soldier
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
   enemyName: Bone Soldier
-  enemySprite: {fileID: 21300000, guid: 55db3116412b0ab41bd2d616e053b871, type: 3}
+  enemySprite: {fileID: 21300000, guid: 52c689c0cb4281a4c9387dfba3a3f3da, type: 3}
   enemyType: 0
   actionSelectionType: 0
   enemyMaxHealth: 35

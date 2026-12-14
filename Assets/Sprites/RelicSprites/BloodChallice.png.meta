@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: aaf45a6f26bab3e41bf223d1e79b8649
+guid: 3bcd0bbcd7c17c248abe8aa449132bb5
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6136572287769591107
-    second: CryptRat_0
+      213: -5822304059498556845
+    second: BloodChallice_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -102,13 +102,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: CryptRat_0
+      name: BloodChallice_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1024
-        height: 1081
+        width: 512
+        height: 724
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -117,8 +117,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: db2ccf8640486daa0800000000000000
-      internalID: -6136572287769591107
+      spriteID: 35216474e45033fa0800000000000000
+      internalID: -5822304059498556845
       vertices: []
       indices: 
       edges: []
@@ -137,7 +137,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      CryptRat_0: -6136572287769591107
+      BloodChallice_0: -5822304059498556845
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

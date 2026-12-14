@@ -15,7 +15,7 @@ MonoBehaviour:
   relicName: Cursed Lantern
   relicDescription: Whenever Corruption overflows, gain 1 Strength.
   relicID: cursed_lantern
-  relicSprite: {fileID: 0}
+  relicSprite: {fileID: 21300000, guid: 0cb5aa21be8e9b247b2c9e19d4ab640b, type: 3}
   triggerTime: 3
   relicType: 2
   targetType: 3

@@ -15,7 +15,7 @@ MonoBehaviour:
   relicName: Soul Furnace
   relicDescription: At the start of each combat, Gain 2 Energy and Gain 2 Corruption.
   relicID: soul_furnace
-  relicSprite: {fileID: 0}
+  relicSprite: {fileID: 21300000, guid: ce734e37e31f48747a18836fbb8abbd0, type: 3}
   triggerTime: 0
   relicType: 2
   targetType: 3
