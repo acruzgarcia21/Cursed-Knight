@@ -16,6 +16,8 @@ public class GameManager : MonoBehaviour
 
     private RunStartRequest _runStartRequest = RunStartRequest.None;
 
+    private bool _runLoadFailed;
+
     private void Awake()
     {
         if (Instance == null)
@@ -29,6 +31,19 @@ public class GameManager : MonoBehaviour
             gameObject.SetActive(false);
             Destroy(gameObject);
         }
+    }
+
+    public void SetRunLoadFailure()
+    {
+        _runLoadFailed = true;
+    }
+
+    public bool ConsumeRunLoadFailed()
+    {
+        var currentValue = _runLoadFailed;
+        _runLoadFailed = false;
+
+        return currentValue;
     }
 
     public void SetRunStartRequest(RunStartRequest runStartRequest)

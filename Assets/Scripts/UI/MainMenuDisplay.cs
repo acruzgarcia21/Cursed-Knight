@@ -6,6 +6,8 @@ namespace UI
     public class MainMenuDisplay : MonoBehaviour
     {
         [SerializeField] private Button continueButton;
+        [SerializeField] private GameObject loadFailurePopup;
+        [SerializeField] private Button dismissLoadFailureButton;
 
         private bool _isLoading;
 
@@ -13,6 +15,18 @@ namespace UI
         {
             continueButton.interactable = SaveManager.HasRunSave();
             GameManager.Instance.AudioManager.PlayMainMenuMusic();
+
+            if (GameManager.Instance.ConsumeRunLoadFailed())
+            {
+                loadFailurePopup.SetActive(true);
+                dismissLoadFailureButton.Select();
+            }
+        }
+
+        public void OnDismissLoadFailureClicked()
+        {
+            loadFailurePopup.SetActive(false);
+            if (continueButton.interactable) continueButton.Select();
         }
 
         public void OnNewRunButtonClicked()

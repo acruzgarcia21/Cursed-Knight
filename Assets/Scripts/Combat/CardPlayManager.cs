@@ -671,23 +671,18 @@ public class CardPlayManager : MonoBehaviour
 
     private void ApplyCardAdditionalStatus(Player player, Enemy enemy, Attack cardData)
     {
-        if (!player.HasStatus(StatusEffect.StatusType.PatientHunter)) return;
-        if (!cardData.retain) return;
-        
-        var statusEffect =
-            player.GetStatus(StatusEffect.StatusType.PatientHunter);
+        if (!cardData.retain || enemy == null) return;
 
-        if (statusEffect == null) return;
-        
+        var effect = player.GetStatus(StatusEffect.StatusType.PatientHunter)?.statusToCreate;
+        if (effect == null) return;
+
         var statusToCreate = new StatusEffect
         {
-            statusType = statusEffect.statusToCreate.statusType,
-            amount     = statusEffect.statusToCreate.amount,
-            duration   = statusEffect.statusToCreate.duration
+            statusType = effect.statusType,
+            amount     = effect.amount,
+            duration   = effect.duration
         };
-        
-        if (statusToCreate.statusToCreate == null) return;
-        
+
         enemy.ApplyStatus(statusToCreate);
     }
 }

@@ -97,9 +97,12 @@ public class RelicManager : MonoBehaviour
     {
         if (_relicCollection.Count <= 0) return;
         
+        var wonCombat = !player.IsDead();
+
         foreach (var relic in _relicCollection)
         {
-            if (relic.GetTriggerTime() == RelicData.TriggerTime.EndOfCombat)
+            var trigger = relic.GetTriggerTime();
+            if (trigger == RelicData.TriggerTime.EndOfCombat || (wonCombat && trigger == RelicData.TriggerTime.Victory))
             {
                 relic.ResolveEffect(player, enemyManager);
             }

@@ -116,14 +116,20 @@ public class SaveManager : MonoBehaviour
         if (!HasRunSave())
         {
             Debug.LogWarning("SaveManager: No run save exists!");
+            
+            HandleLoadFailure();
+            
             return;
         }
         
         var runData = LoadRunData();
 
-        if (runData == null)
+        if (!IsRunDataValid(runData))
         {
-            Debug.LogError("SaveManager: Run data is null! Unable to load run");
+            Debug.LogError("SaveManager: Run data is not valid! Unable to load run");
+            
+            HandleLoadFailure();
+            
             return;
         }
 
@@ -133,6 +139,9 @@ public class SaveManager : MonoBehaviour
         if (currentMap == null)
         {
             Debug.LogError("SaveManager: Current map is null! Unable to load run");
+            
+            HandleLoadFailure();
+            
             return;
         }
         
@@ -171,10 +180,31 @@ public class SaveManager : MonoBehaviour
             return null;
         }
 
-        var json = File.ReadAllText(_runSavePath);
-        var runData = JsonUtility.FromJson<RunData>(json);
+        try
+        {
+            var json = File.ReadAllText(_runSavePath);
 
-        return runData;
+            if (string.IsNullOrWhiteSpace(json)) return null;
+            
+            var runData = JsonUtility.FromJson<RunData>(json);
+
+            return runData;
+        }
+        catch (IOException exception)
+        {
+            Debug.LogError(exception.Message);
+            return null;
+        }
+        catch (UnauthorizedAccessException exception)
+        {
+            Debug.LogError(exception.Message);
+            return null;
+        }
+        catch (ArgumentException exception)
+        {
+            Debug.LogError(exception.Message);
+            return null;
+        }
     }
 
     private RunData CreateRunData()
@@ -259,5 +289,39 @@ public class SaveManager : MonoBehaviour
             acquiredRelicIDs,
             cardSaveDataCollection,
             mapNodeSaveDataCollection);
+    }
+
+    private bool IsRunDataValid(RunData runData)
+    {
+        if (runData == null) return false;
+        if (!Enum.IsDefined(typeof(RunManager.CurrentAct), runData.GetCurrentAct())) return false;
+        if (string.IsNullOrWhiteSpace(runData.GetCurrentNodeID())) return false;
+
+        var hp = runData.GetPlayerHp();
+        var maxHp = runData.GetPlayerMaxHp();
+        if (maxHp <= 0 || hp <= 0 || hp > maxHp) return false;
+
+        var corruption = runData.GetPlayerCorruption();
+        if (corruption < 0 || corruption >= _player.playerMaxCorruption) return false;
+        if (runData.GetRelicsAwardedThisAct() < 0) return false;
+
+        if (runData.GetVisitedNodeIDs() == null || runData.GetAcquiredRelicIDs() == null) return false;
+
+        var cards = runData.GetCardSaveDataCollection();
+        var mapNodes = runData.GetMapNodeSaveDataCollection();
+        if (cards == null || cards.Count == 0) return false;
+        if (mapNodes == null || mapNodes.Count == 0) return false;
+
+        return true;
+    }
+
+    private void HandleLoadFailure()
+    {
+        DisableRunSaving();
+        Time.timeScale = 1;
+        
+        GameManager.Instance.SetRunLoadFailure();
+        
+        Loader.Load(Loader.Scene.MainMenuScene);
     }
 }

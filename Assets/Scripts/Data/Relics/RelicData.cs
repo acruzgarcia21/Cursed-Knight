@@ -27,7 +27,8 @@ public abstract class RelicData : ScriptableObject
         EndOfCombat,
         CorruptionOverflow,
         CriticalHealth,
-        None
+        None,
+        Victory
     }
     
     public enum RelicType
