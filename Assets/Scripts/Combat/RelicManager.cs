@@ -161,6 +161,11 @@ public class RelicManager : MonoBehaviour
         }
     }
 
+    public bool IsKnownRelic(string relicID)
+    {
+        return relicDatabase != null && relicDatabase.HasRelic(relicID);
+    }
+
     public void RestoreRelicsToRelicCollection(RunManager.CurrentAct currentAct, IReadOnlyList<string> savedRelicIDs)
     {
         RunSetup(currentAct);

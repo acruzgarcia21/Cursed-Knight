@@ -44,7 +44,11 @@ public class BattleManager : MonoBehaviour
 
     public void StartBattle(EncounterData encounter, Map.MapNodeType currentNodeType, bool stageComparison)
     {
-        if (encounter == null) return;
+        if (EnemyManager == null || !EnemyManager.CanSpawnEncounter(encounter))
+        {
+            Debug.LogError("Cannot start combat without a playable encounter.");
+            return;
+        }
 
         _currentNodeType = currentNodeType;
 

@@ -62,7 +62,23 @@ public class BattleRewardDisplay : MonoBehaviour
 
     public void DisplayRewardCard(List<Card> cardPool)
     {
-        if (cardPrefab == null || IsRevealingCards()) return;
+        if (IsRevealingCards()) return;
+        if (cardPrefab == null || !cardPrefab.TryGetComponent<CardDisplay>(out _) ||
+            !cardPrefab.TryGetComponent<CardMovement>(out _) || !cardPrefab.TryGetComponent<CanvasGroup>(out _) ||
+            !cardPrefab.TryGetComponent<RectTransform>(out _))
+        {
+            Debug.LogError("Cannot display rewards. Check the reward card prefab.");
+            CompleteCardRewardSelection();
+            return;
+        }
+
+        for (var i = 0; i < cardPool.Count; i++)
+        {
+            if (rewardCardPoints != null && i < rewardCardPoints.Count && rewardCardPoints[i] != null) continue;
+            Debug.LogError("Missing card reward positions.");
+            CompleteCardRewardSelection();
+            return;
+        }
 
         _pendingCardReveals = cardPool.Count;
         
@@ -94,13 +110,6 @@ public class BattleRewardDisplay : MonoBehaviour
             var cardMovement = newCard.GetComponent<CardMovement>();
             
             cardMovement.SetCardToRewardMode();
-
-            if (cardDisplay == null)
-            {
-                Destroy(newCard);
-                Debug.LogError("Card prefab is missing CardDisplay.");
-                return;
-            }
 
             var runtimeCard = new RuntimeCard(cardPool[i]);
 

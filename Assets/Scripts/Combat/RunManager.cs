@@ -5,6 +5,7 @@ using UnityEngine;
 public class RunManager : MonoBehaviour
 {
     public event System.Action<MapNode> OnNodeChanged;
+    public event System.Action OnRouteUnavailable;
     
     [Header("Displays")]
     [SerializeField] private Map currentMap;
@@ -136,17 +137,21 @@ public class RunManager : MonoBehaviour
         return _visitedNodes;
     }
 
-    public void SelectActMap(CurrentAct currentAct)
+    public Map GetActMap(CurrentAct currentAct)
     {
-        _currentAct = currentAct;
-        
-        currentMap = _currentAct switch
+        return currentAct switch
         {
             CurrentAct.ActOne => actOneMap,
             CurrentAct.ActTwo => actTwoMap,
             CurrentAct.ActThree => actThreeMap,
-            _ => currentMap
+            _ => null
         };
+    }
+
+    public void SelectActMap(CurrentAct currentAct)
+    {
+        _currentAct = currentAct;
+        currentMap = GetActMap(currentAct);
 
         if (currentMap == null)
         {
@@ -159,14 +164,42 @@ public class RunManager : MonoBehaviour
         mapDisplay.SetMap(currentMap);
     }
 
-    private void InitializeActMap()
+    private void StartAct()
     {
         _visitedNodes.Clear();
         currentMap.InitializeMap();
         _currentNode = currentMap.GetStartingMapNode();
+        if (!TryPrepareNode(_currentNode, out var encounter))
+        {
+            // There is no previous node to return to at the start of an act.
+            Time.timeScale = 1f;
+            Loader.Load(Loader.Scene.MainMenuScene);
+            return;
+        }
+
+        EnterCurrentNode(encounter);
     }
 
-    private void EnterCurrentNode()
+    private bool TryPrepareNode(MapNode node, out EncounterData encounter)
+    {
+        encounter = null;
+        if (node == null || !Map.IsPlayableNodeType(node.nodeType))
+        {
+            Debug.LogError("Cannot enter a missing or unplayable map node.");
+            return false;
+        }
+
+        if (node.nodeType == Map.MapNodeType.Rest) return true;
+
+        if (_battleManager.EnemyManager == null) return false;
+        encounter = currentMap.GenerateRandomEncounter(node, _battleManager.EnemyManager.CanSpawnEncounter);
+        if (encounter != null) return true;
+
+        Debug.LogError($"No playable {node.nodeType} encounter for {_currentAct}, node {node.GetMapNodeID()}.");
+        return false;
+    }
+
+    private void EnterCurrentNode(EncounterData encounter)
     {
         _saveManager.DisableRunSaving();
         
@@ -178,13 +211,10 @@ public class RunManager : MonoBehaviour
             case Map.MapNodeType.Battle:
             case Map.MapNodeType.Elite:
             case Map.MapNodeType.Boss:
-                var encounter = currentMap.GenerateRandomEncounter(_currentNode);
                 _battleManager.StartBattle(encounter, _currentNode.nodeType, isFinalStage);
                 break;
             case Map.MapNodeType.Rest:
                 _restManager.StartRestNode();
-                break;
-            case Map.MapNodeType.None:
                 break;
         }
     }
@@ -205,8 +235,7 @@ public class RunManager : MonoBehaviour
         
         _player.StartRun();
         
-        InitializeActMap();
-        EnterCurrentNode();
+        StartAct();
     }
 
     private void SubscribeToNodeClicks()
@@ -276,12 +305,19 @@ public class RunManager : MonoBehaviour
 
     private void MoveToNode(MapNode requestedNode)
     {
+        // Keep the map and the previous checkpoint intact if this route cannot start.
+        if (!TryPrepareNode(requestedNode, out var encounter))
+        {
+            OnRouteUnavailable?.Invoke();
+            return;
+        }
+
         MarkCurrentNodeVisited();
         _currentNode = requestedNode;
         
         mapDisplay.HandlePostSelectNode();
         
-        EnterCurrentNode();
+        EnterCurrentNode(encounter);
         
         OnNodeChanged?.Invoke(_currentNode);
     }
@@ -367,8 +403,7 @@ public class RunManager : MonoBehaviour
                 _relicManager.LoadRelicPool(_currentAct);
                 _rewardManager.ActSetup(_currentAct);
                 
-                InitializeActMap();
-                EnterCurrentNode();
+                StartAct();
                 break;
             
             case CurrentAct.ActTwo:
@@ -379,8 +414,7 @@ public class RunManager : MonoBehaviour
                 _relicManager.LoadRelicPool(_currentAct);
                 _rewardManager.ActSetup(_currentAct);
 
-                InitializeActMap();
-                EnterCurrentNode();
+                StartAct();
                 break;
             case CurrentAct.ActThree:
                 _saveManager.DisableRunSaving();

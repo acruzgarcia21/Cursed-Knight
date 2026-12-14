@@ -69,6 +69,11 @@ public class Map : MonoBehaviour
         Debug.Log($"MAP DICTIONARY BUILD COMPLETE | Map: {gameObject.name} | Dictionary Count: {_mapNodeDictionary.Count}");
     }
 
+    public bool HasMapNode(string nodeID)
+    {
+        return !string.IsNullOrWhiteSpace(nodeID) && _mapNodeDictionary.TryGetValue(nodeID, out var node) && node != null;
+    }
+
     public MapNode GetMapNodeByID(string mapNodeID)
     {
         Debug.Log($"MAP LOOKUP | Map: {gameObject.name} | Looking for: {mapNodeID} | Dictionary Count: {_mapNodeDictionary.Count}");
@@ -161,6 +166,12 @@ public class Map : MonoBehaviour
         return MapNodeType.None;
     }
 
+    public static bool IsPlayableNodeType(MapNodeType type)
+    {
+        return type == MapNodeType.Battle || type == MapNodeType.Elite ||
+               type == MapNodeType.Boss || type == MapNodeType.Rest;
+    }
+
     public void InitializeMap()
     {
         var eliteNodeCount = 0;
@@ -175,57 +186,45 @@ public class Map : MonoBehaviour
         
         foreach (var node in copyOfAllMapNodes)
         {
-            if (!node.CanRandomizeNodeType()) continue;
-            
-            var randomNodeType = SelectRandomNodeType(eliteNodeCount, node, protectedStageCount);
+            if (node.CanRandomizeNodeType())
+            {
+                var randomNodeType = SelectRandomNodeType(eliteNodeCount, node, protectedStageCount);
+                if (randomNodeType == MapNodeType.Elite) eliteNodeCount++;
+                if (IsPlayableNodeType(randomNodeType)) node.nodeType = randomNodeType;
+            }
 
-            if (randomNodeType == MapNodeType.Elite) eliteNodeCount++;
-            
-            if (randomNodeType == MapNodeType.None) continue;
+            if (IsPlayableNodeType(node.nodeType)) continue;
 
-            node.nodeType = randomNodeType;
+            // A terminal node must still complete the act.
+            node.nodeType = node.nextNodes.Count == 0 ? MapNodeType.Boss : MapNodeType.Battle;
+            Debug.LogWarning($"Invalid node {node.GetMapNodeID()} defaulted to {node.nodeType}.");
         }
     }
 
-    public EncounterData GenerateRandomEncounter(MapNode currentNode)
+    public EncounterData GenerateRandomEncounter(MapNode currentNode, Predicate<EncounterData> canSpawn)
     {
-        EncounterData randomEncounter = null;
-        var randomNum = 0;
-        
         switch (currentNode.nodeType)
         {
             case MapNodeType.Battle:
                 var secondHalfStartingStage = Mathf.CeilToInt(GetTotalStageCount() * 0.5f);
-                var currentBattlePool = battleEncounterPool;
-
-                if (currentNode.GetStageNumber() >= secondHalfStartingStage
-                    && secondHalfBattleEncounterPool != null && secondHalfBattleEncounterPool.Count > 0)
-                {
-                    currentBattlePool = secondHalfBattleEncounterPool;
-                }
-
-                if (currentBattlePool == null || currentBattlePool.Count == 0) return null;
-
-                randomNum = Random.Range(0, currentBattlePool.Count);
-                randomEncounter = currentBattlePool[randomNum];
-                break;
-
+                var late = currentNode.GetStageNumber() >= secondHalfStartingStage;
+                var preferred = late ? secondHalfBattleEncounterPool : battleEncounterPool;
+                var fallback = late ? battleEncounterPool : secondHalfBattleEncounterPool;
+                return PickEncounter(preferred, canSpawn) ?? PickEncounter(fallback, canSpawn);
             case MapNodeType.Elite:
-                if (eliteEncounterPool == null || eliteEncounterPool.Count == 0) return null;
-
-                randomNum = Random.Range(0, eliteEncounterPool.Count);
-                randomEncounter = eliteEncounterPool[randomNum];
-                break;
-
+                return PickEncounter(eliteEncounterPool, canSpawn);
             case MapNodeType.Boss:
-                if (bossEncounterPool == null || bossEncounterPool.Count == 0) return null;
-
-                randomNum = Random.Range(0, bossEncounterPool.Count);
-                randomEncounter = bossEncounterPool[randomNum];
-                break;
+                return PickEncounter(bossEncounterPool, canSpawn);
+            default:
+                return null;
         }
+    }
 
-        return randomEncounter;
+    private static EncounterData PickEncounter(List<EncounterData> pool, Predicate<EncounterData> canSpawn)
+    {
+        if (pool == null) return null;
+        var available = pool.FindAll(canSpawn);
+        return available.Count == 0 ? null : available[Random.Range(0, available.Count)];
     }
 
     public int GetTotalStageCount()

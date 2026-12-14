@@ -8,7 +8,7 @@ public class EnemyVisualEffects : MonoBehaviour
     private Vector3 _originalObjectPosition;
 
     private float _shakeTimer;
-    private float _moveTimer;
+    private bool _isMoving;
     
     private bool _isReturning;
     
@@ -51,7 +51,7 @@ public class EnemyVisualEffects : MonoBehaviour
         if (_optionsManager.GetReduceMotion())
         {
             _shakeTimer = 0f;
-            _moveTimer = 0f;
+            _isMoving = false;
             _isReturning = true;
             enemySpritePosition.localPosition = _originalPosition;
             return;
@@ -70,9 +70,8 @@ public class EnemyVisualEffects : MonoBehaviour
             return;
         }
 
-        if (_moveTimer > 0)
+        if (_isMoving)
         {
-            _moveTimer -= Time.deltaTime;
             UpdateAnimationProgress();
 
             if (_isReturning)
@@ -84,13 +83,16 @@ public class EnemyVisualEffects : MonoBehaviour
                 MoveEnemySprite();
             }
 
-            if (!(_progress >= 1f)) return;
-            if (_isReturning) return;
+            if (_progress < 1f) return;
+            if (_isReturning)
+            {
+                _isMoving = false;
+                return;
+            }
             
             _isReturning = true;
             _elapsedTime = 0f;
             _progress = 0f;
-            _moveTimer = moveDuration;
 
             return;
         }
@@ -105,7 +107,7 @@ public class EnemyVisualEffects : MonoBehaviour
 
     public bool IsMoving()
     {
-        return _moveTimer > 0;
+        return _isMoving;
     }
 
     public void ApplyShake()
@@ -125,14 +127,15 @@ public class EnemyVisualEffects : MonoBehaviour
         _targetPosition = _originalPosition + Vector3.left * moveDistance;
         _elapsedTime = 0f;
         _progress = 0f;
-        _isReturning = false;
-        _moveTimer = moveDuration;
+        _isMoving = moveDuration > 0f && !_optionsManager.GetReduceMotion();
+        _isReturning = !_isMoving;
     }
 
     public IEnumerator FadeEnemy()
     {
         _shakeTimer      = 0f;
-        _moveTimer       = 0f;
+        _isMoving        = false;
+        _isReturning     = true;
         _fadeElapsedTime = 0f;
 
         while (_fadeElapsedTime < fadeDuration)

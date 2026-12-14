@@ -6,12 +6,40 @@ public class PauseManager : MonoBehaviour
     [SerializeField] private SettingsDisplay settingsDisplay;
 
     private SaveManager _saveManager;
+    private RunManager _runManager;
+    private Coroutine _warning;
 
     private bool _isGamePaused;
 
     private void Awake()
     {
         _saveManager = FindAnyObjectByType<SaveManager>();
+        _saveManager.OnSaveFailed += HandleSaveFailed;
+        _runManager = FindAnyObjectByType<RunManager>();
+        _runManager.OnRouteUnavailable += HandleRouteUnavailable;
+    }
+
+    private void OnDestroy()
+    {
+        if (_saveManager != null) _saveManager.OnSaveFailed -= HandleSaveFailed;
+        if (_runManager != null) _runManager.OnRouteUnavailable -= HandleRouteUnavailable;
+    }
+
+    private void HandleSaveFailed()
+    {
+        ShowWarning("<b>Checkpoint could not be saved</b>\nTry Save & Quit again before leaving the map.");
+    }
+
+    private void HandleRouteUnavailable()
+    {
+        ShowWarning("<b>This encounter is unavailable</b>\nChoose another route or use Save & Quit.");
+    }
+
+    private void ShowWarning(string message)
+    {
+        // The pause screen itself may be inactive.
+        if (_warning != null) StopCoroutine(_warning);
+        _warning = StartCoroutine(pauseMenuDisplay.ShowWarning(message));
     }
 
     private void Update()

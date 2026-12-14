@@ -5,11 +5,15 @@ using UnityEngine;
 
 public class SaveManager : MonoBehaviour
 {
+    public event Action OnSaveFailed;
+
     private RunManager _runManager;
     private DeckManager _deckManager;
     private RelicManager _relicManager;
     private RewardManager _rewardManager;
+    #if UNITY_EDITOR
     private OptionsManager _optionsManager;
+    #endif
 
     private Player _player;
 
@@ -25,12 +29,15 @@ public class SaveManager : MonoBehaviour
         _deckManager    = FindAnyObjectByType<DeckManager>();
         _relicManager   = FindAnyObjectByType<RelicManager>();
         _rewardManager  = FindAnyObjectByType<RewardManager>();
+        #if UNITY_EDITOR
         _optionsManager = FindAnyObjectByType<OptionsManager>();
+        #endif
         
         _player = FindAnyObjectByType<Player>();
     }
 
 
+    #if UNITY_EDITOR
     private void Update()
     {
         if (Input.GetKeyDown(KeyCode.F1))
@@ -54,6 +61,7 @@ public class SaveManager : MonoBehaviour
             LoadRun();
         }
     }
+    #endif
     
     public void SaveCheckpoint()
     {
@@ -112,6 +120,7 @@ public class SaveManager : MonoBehaviour
         if (!IsRunDataValid(runData))
         {
             Debug.LogError("SaveManager: Invalid checkpoint. Existing saves were left untouched.");
+            OnSaveFailed?.Invoke();
             return false;
         }
 
@@ -144,6 +153,7 @@ public class SaveManager : MonoBehaviour
         {
             Debug.LogError($"SaveManager: Could not save checkpoint. {exception.Message}");
             DeleteFile(RunTempPath);
+            OnSaveFailed?.Invoke();
             return false;
         }
     }
@@ -306,7 +316,6 @@ public class SaveManager : MonoBehaviour
         var playerCorruption = _player.GetCorruption();
         var relicsAwardedThisAct = _rewardManager.GetRelicsAwardedThisAct();
         
-        
         return new RunData(
             currentAct, 
             currentNodeID, 
@@ -343,18 +352,32 @@ public class SaveManager : MonoBehaviour
 
         foreach (var card in cards)
         {
-            if (card == null || string.IsNullOrWhiteSpace(card.GetCardID())) return false;
+            if (card == null || !_deckManager.IsKnownCard(card.GetCardID())) return false;
         }
 
-        var hasCurrentNode = false;
+        foreach (var relicID in runData.GetAcquiredRelicIDs())
+        {
+            if (!_relicManager.IsKnownRelic(relicID)) return false;
+        }
+
+        // Check the saved act without selecting it or changing the live run.
+        var map = _runManager.GetActMap(runData.GetCurrentAct());
+        if (map == null) return false;
+
+        var savedNodeIDs = new HashSet<string>();
         foreach (var node in mapNodes)
         {
-            if (node == null || string.IsNullOrWhiteSpace(node.GetNodeID())) return false;
-            if (!Enum.IsDefined(typeof(Map.MapNodeType), node.GetNodeType())) return false;
-            if (node.GetNodeID() == runData.GetCurrentNodeID()) hasCurrentNode = true;
+            if (node == null || !map.HasMapNode(node.GetNodeID())) return false;
+            if (!savedNodeIDs.Add(node.GetNodeID())) return false;
+            if (!Map.IsPlayableNodeType(node.GetNodeType())) return false;
         }
 
-        return hasCurrentNode;
+        foreach (var visitedID in runData.GetVisitedNodeIDs())
+        {
+            if (!savedNodeIDs.Contains(visitedID)) return false;
+        }
+
+        return savedNodeIDs.Contains(runData.GetCurrentNodeID());
     }
 
     private void HandleLoadFailure()

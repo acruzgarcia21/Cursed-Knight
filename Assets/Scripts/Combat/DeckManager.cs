@@ -99,6 +99,11 @@ public class DeckManager : MonoBehaviour
         return _playerDeck;
     }
 
+    public bool IsKnownCard(string cardID)
+    {
+        return cardDatabase != null && cardDatabase.HasCard(cardID);
+    }
+
     public void RestorePlayerDeck(IReadOnlyList<CardSaveData> savedCards)
     {
         _playerDeck.Clear();

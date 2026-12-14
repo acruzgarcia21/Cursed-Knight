@@ -32,6 +32,11 @@ public class CardDatabase : ScriptableObject
         }
     }
 
+    public bool HasCard(string cardID)
+    {
+        return !string.IsNullOrWhiteSpace(cardID) && _cardDictionary.TryGetValue(cardID, out var card) && card != null;
+    }
+
     public Card GetCardByID(string cardID)
     {
         if (_cardDictionary.TryGetValue(cardID, out var card))

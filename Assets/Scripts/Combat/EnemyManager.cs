@@ -28,6 +28,20 @@ public class EnemyManager : MonoBehaviour
         _turnManager = FindAnyObjectByType<TurnManager>();
     }
 
+    public bool CanSpawnEncounter(EncounterData encounter)
+    {
+        if (encounter == null || encounter.enemies == null || encounter.enemies.Count == 0) return false;
+        if (enemyPrefab == null || !enemyPrefab.TryGetComponent<Enemy>(out _)) return false;
+        if (enemySpawnPositions == null || encounter.enemies.Count > enemySpawnPositions.Count) return false;
+
+        for (var i = 0; i < encounter.enemies.Count; i++)
+        {
+            if (encounter.enemies[i] == null || enemySpawnPositions[i] == null) return false;
+        }
+
+        return true;
+    }
+
     public void BattleSetup(EncounterData encounter)
     {
         enemiesKilled = 0;

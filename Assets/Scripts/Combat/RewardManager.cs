@@ -81,31 +81,36 @@ public class RewardManager : MonoBehaviour
 
     public void OnOpenCardRewards()
     {
-        if (_rewardCardHasBeenCollected) return;
-        
-        _rewardCardHasBeenCollected = false;
-        
-        Debug.Log("Opening Card Rewards");
-        battleRewardDisplay.DisplayCardRewardsScreen();
-        
-        if (rewardPoolData == null) return;
-        
+        if (_rewardCardHasBeenCollected || battleRewardDisplay.IsRevealingCards()) return;
 
-        var pool = rewardPoolData.GetRewardPool();
-        const int numCardsToAdd = 3;
-
+        const int maxRewards = 3;
         _rewardPool.Clear();
-
-        while (_rewardPool.Count < numCardsToAdd)
+        var pool = rewardPoolData != null ? rewardPoolData.GetRewardPool() : null;
+        if (pool != null)
         {
-            var randomCardIndex = Random.Range(0, pool.Count);
-            var cardObject = pool[randomCardIndex];
-
-            if (_rewardPool.Contains(cardObject)) continue;
-
-            _rewardPool.Add(cardObject);
+            foreach (var card in pool)
+            {
+                if (card != null && !_rewardPool.Contains(card)) _rewardPool.Add(card);
+            }
         }
-        
+
+        if (_rewardPool.Count == 0)
+        {
+            Debug.LogWarning("No valid card rewards available. Skipping card selection.");
+            battleRewardDisplay.CompleteCardRewardSelection();
+            return;
+        }
+
+        // Shuffle only the slots we will offer, without modifying the act's pool.
+        var count = Mathf.Min(maxRewards, _rewardPool.Count);
+        for (var i = 0; i < count; i++)
+        {
+            var index = Random.Range(i, _rewardPool.Count);
+            (_rewardPool[i], _rewardPool[index]) = (_rewardPool[index], _rewardPool[i]);
+        }
+
+        _rewardPool.RemoveRange(count, _rewardPool.Count - count);
+        battleRewardDisplay.DisplayCardRewardsScreen();
         battleRewardDisplay.DisplayRewardCard(_rewardPool);
     }
 
