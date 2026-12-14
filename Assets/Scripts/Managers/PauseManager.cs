@@ -48,7 +48,8 @@ public class PauseManager : MonoBehaviour
 
     public void SaveAndQuit()
     {
-        _saveManager.SaveRun();
+        // During combat we leave the last checkpoint intact.
+        if (_saveManager.CanSaveRun() && !_saveManager.SaveRun()) return;
         
         _isGamePaused = false;
 

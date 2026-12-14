@@ -13,7 +13,9 @@ public class SaveManager : MonoBehaviour
 
     private Player _player;
 
-    private string _runSavePath;
+    private static string RunSavePath => Path.Combine(Application.persistentDataPath, "run_save.json");
+    private static string RunBackupPath => Path.Combine(Application.persistentDataPath, "run_save_backup.json");
+    private static string RunTempPath => Path.Combine(Application.persistentDataPath, "run_save.tmp");
 
     private bool _canSaveRun;
 
@@ -26,8 +28,6 @@ public class SaveManager : MonoBehaviour
         _optionsManager = FindAnyObjectByType<OptionsManager>();
         
         _player = FindAnyObjectByType<Player>();
-
-        _runSavePath      = Path.Combine(Application.persistentDataPath, "run_save.json");
     }
 
 
@@ -63,20 +63,26 @@ public class SaveManager : MonoBehaviour
     
     public static bool HasRunSave()
     {
-        var runSavePath = Path.Combine(Application.persistentDataPath, "run_save.json");
-        return File.Exists(runSavePath);
+        return File.Exists(RunSavePath) || File.Exists(RunBackupPath);
     }
 
     public void DeleteRunSave()
     {
-        if (!File.Exists(_runSavePath))
+        DeleteFile(RunBackupPath);
+        DeleteFile(RunSavePath);
+        DeleteFile(RunTempPath);
+    }
+
+    private static void DeleteFile(string path)
+    {
+        try
         {
-            return;
+            File.Delete(path);
         }
-
-        File.Delete(_runSavePath);
-
-        Debug.Log("SaveManager: Run save deleted.");
+        catch (Exception exception) when (exception is IOException || exception is UnauthorizedAccessException)
+        {
+            Debug.LogError($"SaveManager: Could not delete {path}. {exception.Message}");
+        }
     }
     
     public void EnableRunSaving()
@@ -94,37 +100,64 @@ public class SaveManager : MonoBehaviour
         return _canSaveRun;
     }
 
-    public void SaveRun()
+    public bool SaveRun()
     {
         if (!_canSaveRun)
         {
             Debug.LogWarning("SaveManager: Cannot save run outside of a valid checkpoint!");
-            return;
+            return false;
         }
 
         var runData = CreateRunData();
+        if (!IsRunDataValid(runData))
+        {
+            Debug.LogError("SaveManager: Invalid checkpoint. Existing saves were left untouched.");
+            return false;
+        }
 
-        var json = JsonUtility.ToJson(runData, true);
+        try
+        {
+            var json = JsonUtility.ToJson(runData, true);
+            var hasPrimary = File.Exists(RunSavePath);
+            var previous = hasPrimary ? File.ReadAllText(RunSavePath) : null;
 
-        File.WriteAllText(_runSavePath, json);
+            // Save & Quit can repeat the last autosave. Keep the older checkpoint.
+            if (previous == json) return true;
 
-        Debug.Log($"Run saved to: {_runSavePath}");
+            var backupPath = ParseRunData(previous) != null ? RunBackupPath : null;
+            using (var stream = new FileStream(RunTempPath, FileMode.Create, FileAccess.Write))
+            using (var writer = new StreamWriter(stream))
+            {
+                writer.Write(json);
+                writer.Flush();
+                stream.Flush(true);
+            }
+
+            // A corrupt primary must never replace a usable backup.
+            if (hasPrimary) File.Replace(RunTempPath, RunSavePath, backupPath);
+            else File.Move(RunTempPath, RunSavePath);
+
+            Debug.Log($"Run saved to: {RunSavePath}");
+            return true;
+        }
+        catch (Exception exception) when (exception is IOException || exception is UnauthorizedAccessException)
+        {
+            Debug.LogError($"SaveManager: Could not save checkpoint. {exception.Message}");
+            DeleteFile(RunTempPath);
+            return false;
+        }
     }
 
     public void LoadRun()
     {
-        if (!HasRunSave())
+        var runData = LoadRunData(RunSavePath);
+        if (runData == null)
         {
-            Debug.LogWarning("SaveManager: No run save exists!");
-            
-            HandleLoadFailure();
-            
-            return;
+            runData = LoadRunData(RunBackupPath);
+            if (runData != null) Debug.LogWarning("SaveManager: Recovered the previous checkpoint from backup.");
         }
-        
-        var runData = LoadRunData();
 
-        if (!IsRunDataValid(runData))
+        if (runData == null)
         {
             Debug.LogError("SaveManager: Run data is not valid! Unable to load run");
             
@@ -172,37 +205,33 @@ public class SaveManager : MonoBehaviour
     }
     
 
-    private RunData LoadRunData()
+    private RunData LoadRunData(string path)
     {
-        if (!File.Exists(_runSavePath))
-        {
-            Debug.LogError("_runSavePath does not exist!");
-            return null;
-        }
+        if (!File.Exists(path)) return null;
 
         try
         {
-            var json = File.ReadAllText(_runSavePath);
+            return ParseRunData(File.ReadAllText(path));
+        }
+        catch (Exception exception) when (exception is IOException || exception is UnauthorizedAccessException)
+        {
+            Debug.LogWarning($"SaveManager: Could not read {path}. {exception.Message}");
+            return null;
+        }
+    }
 
-            if (string.IsNullOrWhiteSpace(json)) return null;
-            
+    private RunData ParseRunData(string json)
+    {
+        if (string.IsNullOrWhiteSpace(json)) return null;
+
+        try
+        {
             var runData = JsonUtility.FromJson<RunData>(json);
-
-            return runData;
-        }
-        catch (IOException exception)
-        {
-            Debug.LogError(exception.Message);
-            return null;
-        }
-        catch (UnauthorizedAccessException exception)
-        {
-            Debug.LogError(exception.Message);
-            return null;
+            return IsRunDataValid(runData) ? runData : null;
         }
         catch (ArgumentException exception)
         {
-            Debug.LogError(exception.Message);
+            Debug.LogWarning($"SaveManager: Invalid save JSON. {exception.Message}");
             return null;
         }
     }
@@ -312,7 +341,20 @@ public class SaveManager : MonoBehaviour
         if (cards == null || cards.Count == 0) return false;
         if (mapNodes == null || mapNodes.Count == 0) return false;
 
-        return true;
+        foreach (var card in cards)
+        {
+            if (card == null || string.IsNullOrWhiteSpace(card.GetCardID())) return false;
+        }
+
+        var hasCurrentNode = false;
+        foreach (var node in mapNodes)
+        {
+            if (node == null || string.IsNullOrWhiteSpace(node.GetNodeID())) return false;
+            if (!Enum.IsDefined(typeof(Map.MapNodeType), node.GetNodeType())) return false;
+            if (node.GetNodeID() == runData.GetCurrentNodeID()) hasCurrentNode = true;
+        }
+
+        return hasCurrentNode;
     }
 
     private void HandleLoadFailure()
