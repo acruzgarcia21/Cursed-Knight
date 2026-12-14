@@ -133,6 +133,11 @@ public class MapDisplay : MonoBehaviour
         mapScreen.SetActive(true);
         RefreshNodeVisuals();
     }
+    public bool IsMapOpen()
+    {
+        return mapScreen.activeSelf;
+    }
+
     public bool IsSelectionMode()
     {
         return _mapMode == MapMode.Select;

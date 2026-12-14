@@ -14,6 +14,11 @@ public class DeckViewTrigger : MonoBehaviour, IPointerClickHandler
 
     public void OnPointerClick(PointerEventData eventData)
     {
+        OpenDeckView();
+    }
+
+    public void OpenDeckView()
+    {
         cardViewDisplay.SetTitleText("Deck View");
         
         cardViewDisplay.DisplayCards(_deckManager.GetPlayerDeck());

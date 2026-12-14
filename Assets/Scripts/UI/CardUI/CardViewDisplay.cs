@@ -45,7 +45,7 @@ public class CardViewDisplay : MonoBehaviour
 
     private CardMovement _currentCard;
 
-    private enum CurrentViewer
+    public enum CurrentViewer
     {
         Deck,
         DrawPile,
@@ -114,8 +114,19 @@ public class CardViewDisplay : MonoBehaviour
         _cardsList.Clear();
     }
 
+    public bool IsCardViewOpen()
+    {
+        return cardViewScreen.activeSelf;
+    }
+
+    public bool IsViewerOpen(CurrentViewer viewer)
+    {
+        return IsCardViewOpen() && _currentViewer == viewer;
+    }
+
     public void OnExitButton()
     {
+        if (cardPreviewPopup.activeSelf) OnCardPopupExitButton();
         if (cardViewScreen.activeSelf) _audioManager.PlayCardViewCloseSound();
         cardViewScreen.SetActive(false);
     }

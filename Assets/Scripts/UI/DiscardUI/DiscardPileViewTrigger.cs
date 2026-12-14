@@ -14,6 +14,11 @@ public class DiscardPileViewTrigger : MonoBehaviour, IPointerClickHandler
 
     public void OnPointerClick(PointerEventData eventData)
     {
+        OpenDiscardPile();
+    }
+
+    public void OpenDiscardPile()
+    {
         cardViewDisplay.SetTitleText("Discard Pile View");
         cardViewDisplay.SetCurrentViewerToDiscardPile();
         cardViewDisplay.DisplayCards(_discardManager.GetDiscardPile());

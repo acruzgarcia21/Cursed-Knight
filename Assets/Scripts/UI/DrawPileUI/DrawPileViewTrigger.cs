@@ -14,6 +14,11 @@ public class DrawPileViewTrigger : MonoBehaviour, IPointerClickHandler
 
     public void OnPointerClick(PointerEventData eventData)
     {
+        OpenDrawPile();
+    }
+
+    public void OpenDrawPile()
+    {
         cardViewDisplay.SetTitleText("Draw Pile View");
         cardViewDisplay.SetCurrentViewerToDrawPile();
         cardViewDisplay.DisplayCards(_drawPileManager.GetDrawPile());
