@@ -467,8 +467,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenuDisplay
   continueButton: {fileID: 927206087}
+  optionsButton: {fileID: 669331702}
+  title: {fileID: 251865347}
+  buttonContainer: {fileID: 1154615233}
+  settingsPrefab: {fileID: 4663958677458440949, guid: b1b48aa69722c884fa22cae32bb0996d, type: 3}
   loadFailurePopup: {fileID: 2110000010}
   dismissLoadFailureButton: {fileID: 2110000072}
+  failureTitle: {fileID: 2110000042}
+  failureMessage: {fileID: 2110000062}
 --- !u!1 &599886853
 GameObject:
   m_ObjectHideFlags: 0
@@ -765,7 +771,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 699464593}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 320393740}
+        m_TargetAssemblyTypeName: UI.MainMenuDisplay, Assembly-CSharp
+        m_MethodName: OnOptionsButtonClicked
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &669331703
 MonoBehaviour:
   m_ObjectHideFlags: 0

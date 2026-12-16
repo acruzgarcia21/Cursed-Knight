@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -6,13 +7,25 @@ namespace UI
     public class MainMenuDisplay : MonoBehaviour
     {
         [SerializeField] private Button continueButton;
+        [SerializeField] private Button optionsButton;
+        [SerializeField] private GameObject title;
+        [SerializeField] private GameObject buttonContainer;
+        [SerializeField] private SettingsDisplay settingsPrefab;
         [SerializeField] private GameObject loadFailurePopup;
         [SerializeField] private Button dismissLoadFailureButton;
+        [SerializeField] private TMP_Text failureTitle;
+        [SerializeField] private TMP_Text failureMessage;
 
+        private SettingsDisplay _settings;
+        private OptionsManager _optionsManager;
+        private bool _settingsOpen;
+        private bool _settingsSaveFailed;
         private bool _isLoading;
 
         private void Start()
         {
+            _optionsManager = GameManager.Instance.OptionsManager;
+            _optionsManager.OnSettingsSaveFailed += HandleSettingsSaveFailed;
             continueButton.interactable = SaveManager.HasRunSave();
             GameManager.Instance.AudioManager.PlayMainMenuMusic();
 
@@ -23,10 +36,66 @@ namespace UI
             }
         }
 
+        private void OnDestroy()
+        {
+            if (_optionsManager != null) _optionsManager.OnSettingsSaveFailed -= HandleSettingsSaveFailed;
+        }
+
+        public void OnOptionsButtonClicked()
+        {
+            if (_isLoading || _settingsOpen || loadFailurePopup.activeSelf) return;
+
+            // Clone only the SettingsScreen subtree from the gameplay Canvas prefab.
+            if (_settings == null) _settings = Instantiate(settingsPrefab, transform.parent, false);
+
+            _settingsOpen = true;
+            title.SetActive(false);
+            buttonContainer.SetActive(false);
+            _settings.ShowSettingsScreen();
+            _settings.GetComponentInChildren<Button>()?.Select();
+        }
+
+        private void LateUpdate()
+        {
+            if (!_settingsOpen) return;
+
+            if (_settings.IsSettingsScreenOpen() && Input.GetKeyDown(KeyCode.Escape))
+            {
+                foreach (var dropdown in _settings.GetComponentsInChildren<TMP_Dropdown>())
+                {
+                    if (!dropdown.IsExpanded) continue;
+                    dropdown.Hide();
+                    return;
+                }
+                _settings.HideSettingsScreen();
+            }
+
+            // Back and Escape both close and save through SettingsDisplay.
+            if (_settings.IsSettingsScreenOpen()) return;
+            _settingsOpen = false;
+            title.SetActive(true);
+            buttonContainer.SetActive(true);
+            if (_settingsSaveFailed)
+            {
+                failureTitle.text = "Unable to Save Settings";
+                failureMessage.text = "Changes still apply for this session. Close Options again to retry.";
+                loadFailurePopup.SetActive(true);
+                dismissLoadFailureButton.Select();
+            }
+            else optionsButton.Select();
+        }
+
+        private void HandleSettingsSaveFailed()
+        {
+            _settingsSaveFailed = true;
+        }
+
         public void OnDismissLoadFailureClicked()
         {
             loadFailurePopup.SetActive(false);
-            if (continueButton.interactable) continueButton.Select();
+            if (_settingsSaveFailed) optionsButton.Select();
+            else if (continueButton.interactable) continueButton.Select();
+            _settingsSaveFailed = false;
         }
 
         public void OnNewRunButtonClicked()
