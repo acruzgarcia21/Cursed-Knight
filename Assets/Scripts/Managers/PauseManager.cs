@@ -6,6 +6,7 @@ public class PauseManager : MonoBehaviour
     [SerializeField] private SettingsDisplay settingsDisplay;
 
     private SaveManager _saveManager;
+    private OptionsManager _optionsManager;
     private RunManager _runManager;
     private Coroutine _warning;
 
@@ -15,6 +16,8 @@ public class PauseManager : MonoBehaviour
     {
         _saveManager = FindAnyObjectByType<SaveManager>();
         _saveManager.OnSaveFailed += HandleSaveFailed;
+        _optionsManager = FindAnyObjectByType<OptionsManager>();
+        _optionsManager.OnSettingsSaveFailed += HandleSettingsSaveFailed;
         _runManager = FindAnyObjectByType<RunManager>();
         _runManager.OnRouteUnavailable += HandleRouteUnavailable;
         _runManager.OnRunEnded += HandleRunEnded;
@@ -23,6 +26,7 @@ public class PauseManager : MonoBehaviour
     private void OnDestroy()
     {
         if (_saveManager != null) _saveManager.OnSaveFailed -= HandleSaveFailed;
+        if (_optionsManager != null) _optionsManager.OnSettingsSaveFailed -= HandleSettingsSaveFailed;
         if (_runManager != null) _runManager.OnRouteUnavailable -= HandleRouteUnavailable;
         if (_runManager != null) _runManager.OnRunEnded -= HandleRunEnded;
     }
@@ -34,14 +38,22 @@ public class PauseManager : MonoBehaviour
         ResumeGame();
     }
 
+    private void HandleSettingsSaveFailed()
+    {
+        ShowWarning("<b>Settings could not be saved</b>" +
+                    "\nChanges still apply for this session. Close Settings again to retry.");
+    }
+
     private void HandleSaveFailed()
     {
-        ShowWarning("<b>Checkpoint could not be saved</b>\nTry Save & Quit again before leaving the map.");
+        ShowWarning("<b>Checkpoint could not be saved</b>" +
+                    "\nTry Save & Quit again before leaving the map.");
     }
 
     private void HandleRouteUnavailable()
     {
-        ShowWarning("<b>This encounter is unavailable</b>\nChoose another route or use Save & Quit.");
+        ShowWarning("<b>This encounter is unavailable</b>" +
+                    "\nChoose another route or use Save & Quit.");
     }
 
     private void ShowWarning(string message)

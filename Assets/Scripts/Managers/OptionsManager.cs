@@ -9,6 +9,15 @@ public class OptionsManager : MonoBehaviour
     private AudioManager _audioManager;
     
     private string _settingsSavePath;
+    private string _lastSavedJson;
+    private bool _settingsLoaded;
+    public event Action OnSettingsSaveFailed;
+
+    private static readonly int[] FpsLimits = { 30, 60, 120, -1 };
+    private static readonly Vector2Int[] WindowSizes =
+    {
+        new(1280, 720), new(1600, 900), new(1920, 1080), new(2560, 1440), new(3840, 2160)
+    };
 
     // Volume Settings Attributes
     private bool _mutingAudio;
@@ -49,9 +58,29 @@ public class OptionsManager : MonoBehaviour
     // Graphics Settings
     // =========================================================
 
+    public IReadOnlyList<int> GetFPSLimits() => FpsLimits;
+
+    public List<Vector2Int> GetAvailableWindowSizes()
+    {
+        var display = Screen.currentResolution;
+        var available = new List<Vector2Int>();
+        foreach (var size in WindowSizes)
+        {
+            if (size.x <= display.width && size.y <= display.height) available.Add(size);
+        }
+
+        if (available.Count == 0)
+        {
+            // Keep a 16:9 option even on displays smaller than 720p.
+            var scale = Mathf.Min(display.width / 16, display.height / 9);
+            available.Add(scale > 0 ? new Vector2Int(scale * 16, scale * 9) : WindowSizes[0]);
+        }
+        return available;
+    }
+
     public void SetFPSLimit(int fpsLimit)
     {
-        _fpsLimit = fpsLimit;
+        _fpsLimit = Array.IndexOf(FpsLimits, fpsLimit) >= 0 ? fpsLimit : 60;
 
         Application.targetFrameRate = _fpsLimit;
     }
@@ -63,8 +92,15 @@ public class OptionsManager : MonoBehaviour
 
     public void SetWindowedResolution(int width, int height)
     {
-        _windowWidth  = width;
-        _windowHeight = height;
+        var sizes = GetAvailableWindowSizes();
+        var size = new Vector2Int(width, height);
+        if (!sizes.Contains(size))
+        {
+            size = Array.IndexOf(WindowSizes, size) >= 0 ? sizes[sizes.Count - 1] : sizes[0];
+        }
+
+        _windowWidth = size.x;
+        _windowHeight = size.y;
 
         if (_isFullscreen) return;
         
@@ -174,40 +210,94 @@ public class OptionsManager : MonoBehaviour
         SetConfirmEndTurn(settingsData.GetConfirmEndTurn());
     }
     
+    private string GetSettingsJson()
+    {
+        var settingsData = 
+            new SettingsData(
+                GetMutingAudio(), 
+                GetMasterVolume(), 
+                GetMusicVolume(), 
+                GetSoundEffectsVolume(), 
+                GetFullScreen(), 
+                GetVSync(), 
+                GetFPSLimit(), 
+                GetWindowedWidth(), 
+                GetWindowedHeight(), 
+                GetReduceMotion(), 
+                GetConfirmEndTurn());
+
+        return JsonUtility.ToJson(settingsData, true);
+    }
+
     public void SaveSettings()
     {
-        var settingsData = new SettingsData(GetMutingAudio(), GetMasterVolume(), GetMusicVolume(), GetSoundEffectsVolume(), GetFullScreen(), GetVSync(), GetFPSLimit(), GetWindowedWidth(), GetWindowedHeight(), GetReduceMotion(), GetConfirmEndTurn());
+        WriteSettings(GetSettingsJson(), true);
+    }
 
-        var json = JsonUtility.ToJson(settingsData, true);
+    private void OnApplicationQuit()
+    {
+        if (!_settingsLoaded) return;
+        var json = GetSettingsJson();
+        if (json != _lastSavedJson) WriteSettings(json, false);
+    }
 
-        File.WriteAllText(_settingsSavePath, json);
+    private void WriteSettings(string json, bool notifyPlayer)
+    {
+        var tempPath = _settingsSavePath + ".tmp";
+        try
+        {
+            File.WriteAllText(tempPath, json);
+            if (File.Exists(_settingsSavePath)) File.Replace(tempPath, _settingsSavePath, null);
+            else File.Move(tempPath, _settingsSavePath);
 
-        Debug.Log($"Settings saved to: {_settingsSavePath}");
+            _lastSavedJson = json;
+        }
+        catch (Exception exception) when (exception is IOException || exception is UnauthorizedAccessException)
+        {
+            Debug.LogError($"OptionsManager: Could not save settings. {exception.Message}");
+            if (notifyPlayer) OnSettingsSaveFailed?.Invoke();
+        }
+    }
+
+    private static SettingsData DefaultSettings()
+    {
+        return new SettingsData(
+            false, 
+            1f, 
+            1f, 
+            1f, 
+            true, 
+            true, 
+            60, 
+            1280, 
+            720);
     }
 
     public void LoadSettings()
     {
-        var settingsData = new SettingsData(false, 1f, 1f, 
-            1f, true, true, 60, 1280, 720);
-
-        if (!File.Exists(_settingsSavePath))
+        var settingsData = DefaultSettings();
+        try
         {
-            RestoreSettings(settingsData);
-            return;
+            if (File.Exists(_settingsSavePath))
+            {
+                var json = File.ReadAllText(_settingsSavePath).Trim();
+                if (!json.StartsWith("{") || !json.EndsWith("}"))
+                    throw new ArgumentException("Expected a settings object.");
+
+                // Missing fields in older settings files keep their defaults.
+                JsonUtility.FromJsonOverwrite(json, settingsData);
+            }
         }
-
-        var json = File.ReadAllText(_settingsSavePath);
-
-        if (string.IsNullOrWhiteSpace(json) || json.Trim() == "null")
+        catch (Exception exception) when (exception is IOException || exception is UnauthorizedAccessException || exception is ArgumentException)
         {
-            Debug.LogWarning("OptionsManager: Failed to load settings.");
-            return;
+            Debug.LogWarning($"OptionsManager: Using default settings. {exception.Message}");
+            settingsData = DefaultSettings();
         }
-
-        // Missing fields in older settings files keep their defaults.
-        JsonUtility.FromJsonOverwrite(json, settingsData);
 
         RestoreSettings(settingsData);
+        // Avoid replacing an unreadable file on quit unless the player changed something.
+        _lastSavedJson = GetSettingsJson();
+        _settingsLoaded = true;
     }
     
     // =========================================================
@@ -225,11 +315,6 @@ public class OptionsManager : MonoBehaviour
             "MenuTextBold" => fontList[4],
             _ => fontList[0]
         };
-    }
-
-    public void UpdateFont()
-    {
-        FontUpdated?.Invoke();
     }
 
     public void SetReduceMotion(bool isEnabled)
