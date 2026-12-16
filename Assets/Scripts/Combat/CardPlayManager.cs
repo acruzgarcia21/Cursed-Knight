@@ -50,12 +50,7 @@ public class CardPlayManager : MonoBehaviour
 
     public bool TryPlayCard(Player player, RuntimeCard runtimeCard, GameObject cardObject, Enemy targetEnemy)
     {
-        if (!_turnManager.IsCombatActive() || _isResolvingCard) return false;
-        
-        if (_turnManager.GetTurnState() != TurnManager.TurnState.Player || _turnManager.IsResolvingTurn())
-        {
-            return false;
-        }
+        if (!_turnManager.CanAct()) return false;
         
         if (player == null || runtimeCard == null || runtimeCard.cardData == null)
         {

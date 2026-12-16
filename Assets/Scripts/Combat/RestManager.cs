@@ -5,6 +5,7 @@ public class RestManager : MonoBehaviour
     public event System.Action OnRestCompleted;
     
     private Player _player;
+    private bool _restAvailable;
     
     private const float RestHealScale = 0.30f;
     
@@ -23,7 +24,8 @@ public class RestManager : MonoBehaviour
 
     public void OnHealSelection()
     {
-        if (_player == null) return;
+        if (!_restAvailable || _player == null || Time.timeScale == 0f) return;
+        _restAvailable = false;
 
         var playerMaxHealth = _player.GetMaxHealth();
         var healthToGain = Mathf.CeilToInt(playerMaxHealth * RestHealScale);
@@ -53,11 +55,14 @@ public class RestManager : MonoBehaviour
 
     private void HandleCardManipulation()
     {
+        if (!_restAvailable) return;
+        _restAvailable = false;
         OnRestCompleted?.Invoke();
     }
     
     public void StartRestNode()
     {
+        _restAvailable = true;
         restScreenDisplay.DisplayRestScreen();
     }
 }

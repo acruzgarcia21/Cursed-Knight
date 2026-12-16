@@ -6,6 +6,7 @@ public class RunManager : MonoBehaviour
 {
     public event System.Action<MapNode> OnNodeChanged;
     public event System.Action OnRouteUnavailable;
+    public event System.Action OnRunEnded;
     
     [Header("Displays")]
     [SerializeField] private Map currentMap;
@@ -41,6 +42,7 @@ public class RunManager : MonoBehaviour
     private AudioManager _audioManager;
     
     private bool _isMovingToNode;
+    private bool _runEnded;
 
     private Player _player;
     
@@ -87,6 +89,7 @@ public class RunManager : MonoBehaviour
 
     public void RestoreRun(CurrentAct currentAct, string currentNodeID, IReadOnlyList<string> visitedNodeIDs)
     {
+        _runEnded = false;
         _currentAct = currentAct;
 
         var currentNode = currentMap.GetMapNodeByID(currentNodeID);
@@ -235,8 +238,24 @@ public class RunManager : MonoBehaviour
         }
     }
 
+    public bool HasRunEnded()
+    {
+        return _runEnded;
+    }
+
+    public void EndRun()
+    {
+        if (_runEnded) return;
+
+        _runEnded = true;
+        _saveManager.DisableRunSaving();
+        _saveManager.DeleteRunSave();
+        OnRunEnded?.Invoke();
+    }
+
     public void StartNewRun()
     {
+        _runEnded = false;
         _saveManager.DeleteRunSave();
         
         SelectActMap(CurrentAct.ActOne);
@@ -433,8 +452,6 @@ public class RunManager : MonoBehaviour
                 StartAct();
                 break;
             case CurrentAct.ActThree:
-                _saveManager.DisableRunSaving();
-                _saveManager.DeleteRunSave();
                 runCompleteScreenDisplay.DisplayRunCompleteScreen();
                 break;
         }

@@ -14,7 +14,6 @@ public class BattleManager : MonoBehaviour
     private RewardManager _rewardManager;
     private AudioManager _audioManager;
     private RunManager _runManager;
-    private SaveManager _saveManager;
     
     private Player _player;
 
@@ -37,7 +36,6 @@ public class BattleManager : MonoBehaviour
         _rewardManager = FindAnyObjectByType<RewardManager>();
         _audioManager  = FindAnyObjectByType<AudioManager>();
         _runManager    = FindAnyObjectByType<RunManager>();
-        _saveManager   = FindAnyObjectByType<SaveManager>();
         
         _player        = FindAnyObjectByType<Player>();
     }
@@ -85,6 +83,11 @@ public class BattleManager : MonoBehaviour
     {
         if (!_turnManager.IsCombatActive()) return;
         
+        if (_currentNodeType == Map.MapNodeType.Boss && _runManager.GetCurrentAct() == RunManager.CurrentAct.ActThree)
+        {
+            _runManager.EndRun();
+        }
+
         _audioManager.PlayVictoryMusic();
         
         Debug.Log("Battle won");
@@ -97,13 +100,11 @@ public class BattleManager : MonoBehaviour
     public void LoseBattle()
     {
         if (!_turnManager.IsCombatActive()) return;
+        _runManager.EndRun();
         
         _audioManager.StopBattleMusic();
         
         _turnManager.EndCombat();
-        
-        _saveManager.DisableRunSaving();
-        _saveManager.DeleteRunSave();
         
         _audioManager.PlayDefeatMusic();
         

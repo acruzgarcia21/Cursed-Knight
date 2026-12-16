@@ -172,20 +172,20 @@ public class HandManager : MonoBehaviour
         _handDisplay.UpdateHandVisuals(_cardsInHand);
     }
     
+    public void CancelCardSelection()
+    {
+        if (_selectedCard == null) return;
+
+        var movement = _selectedCard.GetComponent<CardMovement>();
+        _selectedCard = null;
+        if (movement != null) movement.DeselectCard();
+    }
+
     public void SelectCard(GameObject card)
     {
-        if (card == null) return;
-        if (_selectedCard == card) return;
+        if (card == null || _selectedCard == card) return;
 
-        if (_selectedCard != null)
-        {
-            var cardMovement = _selectedCard.GetComponent<CardMovement>();
-
-            if (cardMovement != null)
-            {
-                cardMovement.DeselectCard();
-            }
-        }
+        CancelCardSelection();
 
         _selectedCard = card;
     }

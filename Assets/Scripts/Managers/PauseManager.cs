@@ -17,12 +17,21 @@ public class PauseManager : MonoBehaviour
         _saveManager.OnSaveFailed += HandleSaveFailed;
         _runManager = FindAnyObjectByType<RunManager>();
         _runManager.OnRouteUnavailable += HandleRouteUnavailable;
+        _runManager.OnRunEnded += HandleRunEnded;
     }
 
     private void OnDestroy()
     {
         if (_saveManager != null) _saveManager.OnSaveFailed -= HandleSaveFailed;
         if (_runManager != null) _runManager.OnRouteUnavailable -= HandleRouteUnavailable;
+        if (_runManager != null) _runManager.OnRunEnded -= HandleRunEnded;
+    }
+
+    private void HandleRunEnded()
+    {
+        if (!_isGamePaused) return;
+        if (settingsDisplay.IsSettingsScreenOpen()) settingsDisplay.HideSettingsScreen();
+        ResumeGame();
     }
 
     private void HandleSaveFailed()
@@ -44,6 +53,8 @@ public class PauseManager : MonoBehaviour
 
     private void Update()
     {
+        if (_runManager.HasRunEnded()) return;
+
         if (Input.GetKeyDown(KeyCode.Escape))
         {
             if (settingsDisplay.IsSettingsScreenOpen())
@@ -94,6 +105,8 @@ public class PauseManager : MonoBehaviour
 
     public void PauseGame()
     {
+        if (_runManager.HasRunEnded()) return;
+
         _isGamePaused = true;
 
         Time.timeScale = 0;

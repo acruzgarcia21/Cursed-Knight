@@ -16,6 +16,7 @@ public class TurnManager : MonoBehaviour
     private HandManager _handManager;
     private AudioManager _audioManager;
     private CardPlayManager _cardPlayManager;
+    private UIManager _uiManager;
 
     private bool _isResolvingTurn;
     private bool _combatActive;
@@ -27,14 +28,21 @@ public class TurnManager : MonoBehaviour
         _handManager  = FindAnyObjectByType<HandManager>();
         _audioManager = FindAnyObjectByType<AudioManager>();
         _cardPlayManager = FindAnyObjectByType<CardPlayManager>();
+        _uiManager = FindAnyObjectByType<UIManager>();
+    }
+
+    public bool CanAct()
+    {
+        return _combatActive && _currentState == TurnState.Player && !_isResolvingTurn &&
+               !_cardPlayManager.IsResolvingCard() && !_uiManager.IsCombatInputBlocked();
     }
 
     public void EndTurn()
     {
-        if (!_combatActive || _cardPlayManager.IsResolvingCard()) return;
-        if (_currentState != TurnState.Player || _isResolvingTurn) return;
+        if (!CanAct()) return;
 
         _isResolvingTurn = true;
+        _handManager.CancelCardSelection();
         _audioManager.PlayEndTurnSound();
         StartCoroutine(ResolveTurn());
     }

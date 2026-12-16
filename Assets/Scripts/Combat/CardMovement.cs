@@ -62,6 +62,7 @@ public class CardMovement : MonoBehaviour,
     
     private CardPlayManager _cardPlayManager;
     private HandManager     _handManager;
+    private TurnManager     _turnManager;
     private RewardManager   _rewardManager;
     private AudioManager    _audioManager;
     
@@ -103,6 +104,7 @@ public class CardMovement : MonoBehaviour,
         
         _cardPlayManager = FindAnyObjectByType<CardPlayManager>();
         _handManager     = FindAnyObjectByType<HandManager>();
+        _turnManager     = FindAnyObjectByType<TurnManager>();
         _rewardManager   = FindAnyObjectByType<RewardManager>();
         _audioManager    = FindAnyObjectByType<AudioManager>();
         
@@ -125,6 +127,14 @@ public class CardMovement : MonoBehaviour,
 
     private void Update()
     {
+        if (_cardMode == CardMode.Combat && !_cardHasBeenPlayed &&
+            _currentState != CardState.Idle && _currentState != CardState.Hovering &&
+            !_turnManager.CanAct())
+        {
+            DeselectCard();
+            return;
+        }
+
         if ((_currentState == CardState.Selected 
              || (_currentState == CardState.Playing && _playingFromSelection)) && Input.GetMouseButtonDown(1))
         {
@@ -280,6 +290,9 @@ public class CardMovement : MonoBehaviour,
 
     public void OnPointerDown(PointerEventData eventData)
     {
+        if (eventData.button != PointerEventData.InputButton.Left || Time.timeScale == 0f) return;
+        if (_cardMode == CardMode.Combat && !_turnManager.CanAct()) return;
+
         if (_currentState == CardState.Selected)
         {
             ReturnToIdleState();
@@ -312,6 +325,7 @@ public class CardMovement : MonoBehaviour,
             return;
         }
 
+        _handManager.SelectCard(gameObject);
         _timeMouseClicked = Time.time;
         _pointerDownScreenPosition = eventData.position;
 
@@ -329,7 +343,13 @@ public class CardMovement : MonoBehaviour,
 
     public void OnPointerUp(PointerEventData eventData)
     {
-        if (_cardHasBeenPlayed) return;
+        if (_cardMode != CardMode.Combat || _cardHasBeenPlayed) return;
+        if (eventData.button != PointerEventData.InputButton.Left) return;
+        if (!_turnManager.CanAct())
+        {
+            DeselectCard();
+            return;
+        }
 
         var runtimeCard = _cardDisplay.runtimeCard;
 
@@ -340,10 +360,14 @@ public class CardMovement : MonoBehaviour,
             return;
         }
 
-        var targetEnemy = GetEnemyUnderPointer(eventData);
-
         if (_currentState == CardState.Playing && !_playingFromSelection)
         {
+            if (!TryGetPlayTarget(eventData, out var targetEnemy))
+            {
+                ReturnToIdleState();
+                return;
+            }
+
             var cardWasPlayed = _cardPlayManager.TryPlayCard(
                 _player,
                 runtimeCard,
@@ -401,6 +425,7 @@ public class CardMovement : MonoBehaviour,
 
     public void OnDrag(PointerEventData eventData)
     {
+        if (eventData.button != PointerEventData.InputButton.Left || !_turnManager.CanAct()) return;
         if (_currentState != CardState.Pressed && _currentState != CardState.Dragging) return;
 
         if (!RectTransformUtility.ScreenPointToLocalPointInRectangle(
@@ -473,16 +498,15 @@ public class CardMovement : MonoBehaviour,
         if (_playingFromSelection && Input.GetMouseButtonDown(0))
         {
             var runtimeCard = _cardDisplay.runtimeCard;
-    
+            var pointerData = new PointerEventData(EventSystem.current) { position = Input.mousePosition };
+            if (!TryGetPlayTarget(pointerData, out var targetEnemy))
+            {
+                ReturnToIdleState();
+                return;
+            }
+
             if (UsesTargetingArrow())
             {
-                var pointerData = new PointerEventData(EventSystem.current)
-                {
-                    position = Input.mousePosition
-                };
-    
-                var targetEnemy = GetEnemyUnderPointer(pointerData);
-    
                 if (targetEnemy == null) return;
     
                 if (_cardPlayManager.TryPlayCard(_player, runtimeCard, gameObject, targetEnemy))
@@ -519,12 +543,10 @@ public class CardMovement : MonoBehaviour,
         _cardVisualEffects.ShowPlayArrow(false);
     }
 
-    private Enemy GetEnemyUnderPointer(PointerEventData eventData)
+    private bool TryGetPlayTarget(PointerEventData eventData, out Enemy enemy)
     {
-        if (EventSystem.current == null)
-        {
-            return null;
-        }
+        enemy = null;
+        if (EventSystem.current == null) return false;
 
         var raycastResults = new List<RaycastResult>();
 
@@ -532,15 +554,15 @@ public class CardMovement : MonoBehaviour,
 
         foreach (var result in raycastResults)
         {
-            var enemy = result.gameObject.GetComponentInParent<Enemy>();
+            enemy = result.gameObject.GetComponentInParent<Enemy>();
+            if (enemy != null) return true;
 
-            if (enemy != null)
-            {
-                return enemy;
-            }
+            // A button or pile opens on release, after the card sees the mouse press.
+            if (ExecuteEvents.GetEventHandler<IPointerClickHandler>(result.gameObject) != null) return false;
         }
 
-        return null;
+        // Untargeted cards can be played over empty space.
+        return true;
     }
 
     private bool UsesTargetingArrow()
@@ -632,12 +654,8 @@ public class CardMovement : MonoBehaviour,
     
     public void DeselectCard()
     {
-        if (_currentState != CardState.Selected && 
-            !(_currentState == CardState.Playing && 
-              _playingFromSelection))
-        {
-            return;
-        }
+        if (_cardHasBeenPlayed || _cardMode != CardMode.Combat) return;
+        if (_currentState == CardState.Idle || _currentState == CardState.Hovering) return;
 
         ReturnToIdleState();
     }
