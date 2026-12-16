@@ -18,8 +18,12 @@ public class CardPlayManager : MonoBehaviour
 
     private int attacksPlayed;
 
-    private bool consumesRelicDamage;
     private bool _isResolvingCard;
+
+    public void ResetAttackCount()
+    {
+        attacksPlayed = 0;
+    }
 
     public bool IsResolvingCard()
     {
@@ -100,7 +104,6 @@ public class CardPlayManager : MonoBehaviour
         
         player.ClearNextAttackEnergyReduction();
 
-        if (player.GetStoredRelicDamage() > 0) consumesRelicDamage = true;
         player.ResetRelicDamage();
 
         Debug.Log(
@@ -239,15 +242,13 @@ public class CardPlayManager : MonoBehaviour
 
             const int attackThreshold = 3;
         
-            if (cardData.cardType == Card.CardType.Attack && !consumesRelicDamage) attacksPlayed++;
+            if (cardData.cardType == Card.CardType.Attack) attacksPlayed++;
         
             if (attacksPlayed == attackThreshold)
             {
                 OnAttackThresholdHit?.Invoke();
                 attacksPlayed = 0;
             }
-
-            consumesRelicDamage = false;
 
             ApplyCardHealthLoss(player, runtimeCard);
             DrawCardsFromCard(runtimeCard);

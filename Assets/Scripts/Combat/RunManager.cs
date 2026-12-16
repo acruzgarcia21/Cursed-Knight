@@ -66,9 +66,23 @@ public class RunManager : MonoBehaviour
         _player = FindAnyObjectByType<Player>();
     }
     
-    public void FinishRunRestoration()
+    public bool CanRestoreOpening(Map map, Map.MapNodeType type, string encounterName)
     {
+        if (type == Map.MapNodeType.Rest) return string.IsNullOrEmpty(encounterName);
+        var encounter = map.GetOpeningEncounter(type, encounterName);
+        return _battleManager.EnemyManager != null && _battleManager.EnemyManager.CanSpawnEncounter(encounter);
+    }
+
+    public void FinishRunRestoration(RunData data)
+    {
+        if (data.IsActStart())
+        {
+            EnterCurrentNode(currentMap.GetOpeningEncounter(_currentNode.nodeType, data.GetOpeningEncounter()));
+            return;
+        }
+
         mapDisplay.OpenSelectMode();
+        _saveManager.EnableRunSaving();
     }
 
     public void RestoreRun(CurrentAct currentAct, string currentNodeID, IReadOnlyList<string> visitedNodeIDs)
@@ -177,6 +191,8 @@ public class RunManager : MonoBehaviour
             return;
         }
 
+        // Capture boss rewards and the new map before combat applies any start effects.
+        if (_currentAct != CurrentAct.ActOne) _saveManager.SaveActStart(encounter);
         EnterCurrentNode(encounter);
     }
 

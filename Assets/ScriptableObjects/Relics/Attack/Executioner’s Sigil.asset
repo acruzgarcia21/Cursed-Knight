@@ -16,7 +16,7 @@ MonoBehaviour:
   relicDescription: After playing 3 Attacks in a turn, your next Attack deals 5 additional damage.
   relicID: executioners_sigil
   relicSprite: {fileID: 21300000, guid: 1de006e325306b94eb1b8c8f33882a55, type: 3}
-  triggerTime: 2
+  triggerTime: 5
   relicType: 0
   targetType: 0
   corruptionCost: 0

@@ -201,6 +201,24 @@ public class Map : MonoBehaviour
         }
     }
 
+    public EncounterData GetOpeningEncounter(MapNodeType type, string encounterName)
+    {
+        if (string.IsNullOrWhiteSpace(encounterName)) return null;
+
+        EncounterData FindEncounter(List<EncounterData> pool)
+        {
+            return pool?.Find(item => item != null && item.name == encounterName);
+        }
+
+        return type switch
+        {
+            MapNodeType.Battle => FindEncounter(battleEncounterPool) ?? FindEncounter(secondHalfBattleEncounterPool),
+            MapNodeType.Elite => FindEncounter(eliteEncounterPool),
+            MapNodeType.Boss => FindEncounter(bossEncounterPool),
+            _ => null
+        };
+    }
+
     public EncounterData GenerateRandomEncounter(MapNode currentNode, Predicate<EncounterData> canSpawn)
     {
         switch (currentNode.nodeType)

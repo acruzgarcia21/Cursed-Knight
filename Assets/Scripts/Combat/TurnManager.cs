@@ -48,6 +48,8 @@ public class TurnManager : MonoBehaviour
         
         _currentState = TurnState.Player;
         
+        _cardPlayManager.ResetAttackCount();
+        _player.ResetRelicDamage();
         _player.StartCombat();
         
         _handManager.PrepareHandForTurn(targetHandSize);
@@ -84,6 +86,7 @@ public class TurnManager : MonoBehaviour
         
         endTurnButton.SetActive(true);
         
+        _cardPlayManager.ResetAttackCount();
         _player.StartTurn();
         
         _handManager.PrepareHandForTurn(targetHandSize);

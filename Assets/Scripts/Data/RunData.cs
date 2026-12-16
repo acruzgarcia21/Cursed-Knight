@@ -7,6 +7,8 @@ public class RunData
     [SerializeField] private RunManager.CurrentAct currentAct;
 
     [SerializeField] private string currentNodeID;
+    [SerializeField] private bool pendingActStart;
+    [SerializeField] private string openingEncounter;
     
     [SerializeField] private int playerHp;
 
@@ -48,6 +50,15 @@ public class RunData
         this.mapNodeSaveDataCollection = mapNodeSaveDataCollection;
     }
     
+    public void MarkActStart(EncounterData encounter)
+    {
+        pendingActStart = true;
+        openingEncounter = encounter != null ? encounter.name : string.Empty;
+    }
+
+    public bool IsActStart() => pendingActStart;
+    public string GetOpeningEncounter() => openingEncounter;
+
     public RunManager.CurrentAct GetCurrentAct()
     {
         return currentAct;

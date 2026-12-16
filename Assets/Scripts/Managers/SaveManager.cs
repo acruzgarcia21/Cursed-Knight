@@ -108,6 +108,13 @@ public class SaveManager : MonoBehaviour
         return _canSaveRun;
     }
 
+    public void SaveActStart(EncounterData encounter)
+    {
+        var runData = CreateRunData();
+        runData.MarkActStart(encounter);
+        WriteCheckpoint(runData);
+    }
+
     public bool SaveRun()
     {
         if (!_canSaveRun)
@@ -116,7 +123,11 @@ public class SaveManager : MonoBehaviour
             return false;
         }
 
-        var runData = CreateRunData();
+        return WriteCheckpoint(CreateRunData());
+    }
+
+    private bool WriteCheckpoint(RunData runData)
+    {
         if (!IsRunDataValid(runData))
         {
             Debug.LogError("SaveManager: Invalid checkpoint. Existing saves were left untouched.");
@@ -209,9 +220,7 @@ public class SaveManager : MonoBehaviour
         _rewardManager.ActSetup(runData.GetCurrentAct());
         _rewardManager.RestoreRelicsRewardedThisAct(runData.GetRelicsAwardedThisAct());
         
-        _runManager.FinishRunRestoration();
-        
-        EnableRunSaving();
+        _runManager.FinishRunRestoration(runData);
     }
     
 
@@ -365,11 +374,22 @@ public class SaveManager : MonoBehaviour
         if (map == null) return false;
 
         var savedNodeIDs = new HashSet<string>();
+        var currentType = Map.MapNodeType.None;
         foreach (var node in mapNodes)
         {
             if (node == null || !map.HasMapNode(node.GetNodeID())) return false;
             if (!savedNodeIDs.Add(node.GetNodeID())) return false;
             if (!Map.IsPlayableNodeType(node.GetNodeType())) return false;
+            if (node.GetNodeID() == runData.GetCurrentNodeID()) currentType = node.GetNodeType();
+        }
+
+        if (currentType == Map.MapNodeType.None) return false;
+        if (runData.IsActStart())
+        {
+            var start = map.GetStartingMapNode();
+            if (start == null || start.GetMapNodeID() != runData.GetCurrentNodeID()) return false;
+            if (runData.GetVisitedNodeIDs().Count != 0 || savedNodeIDs.Count != map.GetAllMapNodes().Count) return false;
+            return _runManager.CanRestoreOpening(map, currentType, runData.GetOpeningEncounter());
         }
 
         foreach (var visitedID in runData.GetVisitedNodeIDs())
@@ -377,7 +397,7 @@ public class SaveManager : MonoBehaviour
             if (!savedNodeIDs.Contains(visitedID)) return false;
         }
 
-        return savedNodeIDs.Contains(runData.GetCurrentNodeID());
+        return true;
     }
 
     private void HandleLoadFailure()
