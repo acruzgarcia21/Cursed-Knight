@@ -130,24 +130,4 @@ public class StatusManager : MonoBehaviour
     {
         return _activeStatuses;
     }
-    
-    public void DebugPrintStatuses()
-    {
-        if (_activeStatuses.Count <= 0)
-        {
-            Debug.Log("No Active Statuses.");
-            return;
-        }
-
-        Debug.Log("=== Active Statuses ===");
-
-        foreach (var status in _activeStatuses)
-        {
-            Debug.Log(
-                $"Status: {status.statusType} | " +
-                $"Amount: {status.amount} | " +
-                $"Duration: {status.duration}"
-            );
-        }
-    }
 }

@@ -43,8 +43,6 @@ public class Map : MonoBehaviour
 
     private void BuildMapNodeDictionary()
     {
-        Debug.Log($"MAP DICTIONARY BUILD START | Map: {gameObject.name} | Nodes: {allMapNodes.Count}");
-
         _mapNodeDictionary.Clear();
 
         foreach (var node in allMapNodes)
@@ -62,11 +60,7 @@ public class Map : MonoBehaviour
             }
 
             _mapNodeDictionary.Add(node.GetMapNodeID(), node);
-
-            Debug.Log($"MAP NODE ADDED | ID: {node.GetMapNodeID()} | Node: {node.name}");
         }
-
-        Debug.Log($"MAP DICTIONARY BUILD COMPLETE | Map: {gameObject.name} | Dictionary Count: {_mapNodeDictionary.Count}");
     }
 
     public bool HasMapNode(string nodeID)
@@ -76,8 +70,6 @@ public class Map : MonoBehaviour
 
     public MapNode GetMapNodeByID(string mapNodeID)
     {
-        Debug.Log($"MAP LOOKUP | Map: {gameObject.name} | Looking for: {mapNodeID} | Dictionary Count: {_mapNodeDictionary.Count}");
-
         if (_mapNodeDictionary.TryGetValue(mapNodeID, out var mapNode))
         {
             return mapNode;

@@ -63,13 +63,11 @@ public class CardPlayManager : MonoBehaviour
 
         if (player.playerEnergy < finalEnergyCardCost)
         {
-            Debug.Log("Not enough energy!");
             return false;
         }
 
         if (!IsTargetValid(player, cardData, targetEnemy))
         {
-            Debug.Log("Invalid Target!");
             return false;
         }
 
@@ -100,12 +98,6 @@ public class CardPlayManager : MonoBehaviour
         player.ClearNextAttackEnergyReduction();
 
         player.ResetRelicDamage();
-
-        Debug.Log(
-            $"Played attack card: {attackCard.cardName}," +
-            $" Base Damage: {attackCard.GetAttackDamage(runtimeCard.isUpgraded)}," +
-            $" Modified Damage: {finalAttackDamage}" 
-        );
 
         switch (attackCard.targetType)
         {
@@ -329,7 +321,6 @@ public class CardPlayManager : MonoBehaviour
                 
                 if (targetEnemy.isHidden)
                 {
-                    Debug.Log("Enemy is hidden for this turn, cannot target!");
                     return false;
                 }
 
@@ -345,7 +336,6 @@ public class CardPlayManager : MonoBehaviour
                     if (!enemy.isHidden) return true;
                 }
 
-                Debug.Log("There are no visible enemies to target");
                 return false;
 
             case Card.TargetType.Self:
@@ -645,7 +635,6 @@ public class CardPlayManager : MonoBehaviour
         if (!player.HasStatus(StatusEffect.StatusType.EndlessAssault)) return;
         if (player.endlessAssaultTriggeredThisTurn)
         {
-            Debug.Log("Already played a multihit attack, cannot gain more energy this turn!");
             return;
         }
 

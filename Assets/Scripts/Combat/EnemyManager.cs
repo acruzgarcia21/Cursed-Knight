@@ -118,13 +118,6 @@ public class EnemyManager : MonoBehaviour
             return;
         }
 
-        Debug.Log(
-            $"Summoning {enemyToSummon.enemyName} | " +
-            $"Currently alive: {currentLivingCount} | " +
-            $"Desired count: {desiredLivingCount} | " +
-            $"Actual summons: {actualSummonCount}"
-        );
-
         for (var i = 0; i < actualSummonCount; i++)
         {
             var enemy = SpawnEnemy(enemyToSummon, availableSlots[i]);

@@ -29,12 +29,6 @@ public class StatusDisplay : MonoBehaviour
     {
         var activeStatuses = statusManager.GetActiveStatuses();
 
-        Debug.Log(
-            $"{name} StatusDisplay Refresh | " +
-            $"Manager: {statusManager.gameObject.name} | " +
-            $"Active statuses: {activeStatuses.Count}"
-        );
-
         ClearAllSlots();
 
         var slotIndex = 0;

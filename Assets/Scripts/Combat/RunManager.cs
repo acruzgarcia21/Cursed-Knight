@@ -405,7 +405,6 @@ public class RunManager : MonoBehaviour
             else
             {
                 battleRewardDisplay.HideVictoryScreen();
-                Debug.Log(_currentNode.nodeType);
 
                 if (_currentNode.nodeType == Map.MapNodeType.Boss)
                 {

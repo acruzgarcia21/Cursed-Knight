@@ -7,21 +7,9 @@ public class FontSetter : MonoBehaviour
 {
     public string fontClass;
     
-    private void OnEnable()
-    {
-        // Subscribe to the event
-        OptionsManager.FontUpdated += SetFont;
-    }
-    
     private void Start()
     {
         SetFont();
-    }
-
-    private void OnDisable()
-    {
-        // Unsubscribe to prevent memory leaks
-        OptionsManager.FontUpdated -= SetFont;
     }
 
     private void SetFont()

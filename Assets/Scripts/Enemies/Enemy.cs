@@ -112,9 +112,6 @@ public class Enemy : MonoBehaviour
             }
             
             _nextAttackBonusDamage = 0;
-            
-            
-            Debug.Log($"{enemyData.enemyName} ({GetEntityId()}) uses {_currentAction.actionName} for {modifiedDamage} damage x{hitCount}.");
         }
 
         var isNonAttackAction = _currentAction.damage <= 0;
@@ -133,11 +130,6 @@ public class Enemy : MonoBehaviour
         if (_currentAction.nextAttackBonusDamage > 0)
         {
             _nextAttackBonusDamage += _currentAction.nextAttackBonusDamage;
-
-            Debug.Log(
-                $"{enemyData.enemyName} is charging! " +
-                $"Next attack gains {_nextAttackBonusDamage} damage."
-            );
         }
 
         if (_currentAction.healingAmount > 0)
@@ -184,10 +176,6 @@ public class Enemy : MonoBehaviour
             counterAttackActive = true;
             actionCounterAttackDamage = _currentAction.counterAttackDamage;
         }
-        
-        Debug.Log(
-            $"{enemyData.enemyName} is using {_currentAction.actionName}"
-        );
 
         ApplyCurrentActionStatus(player);
 
@@ -208,21 +196,8 @@ public class Enemy : MonoBehaviour
         if (EnemyIsDead()) yield break;
         
         if (hasPoison) yield return new WaitForSeconds(statusFeedbackPause);
-
-        Debug.Log($"{enemyData.enemyName} ({GetEntityId()}) BEFORE Tick");
-        _statusManager.DebugPrintStatuses();
         
         _statusManager.TickDurations();
-        
-        Debug.Log($"{enemyData.enemyName} ({GetEntityId()}) AFTER Tick");
-        _statusManager.DebugPrintStatuses();
-        
-        Debug.Log(
-            $"Action: {_currentAction.actionName} | " +
-            $"Summon target: {_currentAction.enemyToSummon} | " +
-            $"Summon count: {_currentAction.enemiesToSummon} | " +
-            $"Applies status: {_currentAction.appliesStatus}"
-        );
     }
 
     // Chooses enemy's first action
@@ -353,12 +328,6 @@ public class Enemy : MonoBehaviour
                 
                 SelectNextAction();
             }
-
-
-            Debug.Log(
-                $"{enemyData.enemyName} entered phase {i + 1} " +
-                $"at {currentEnemyHealth} health."
-            );
         }
     }
 
@@ -538,14 +507,6 @@ public class Enemy : MonoBehaviour
 
         if (action.healingAmount > 0)
         {
-            
-            Debug.Log(
-                $"{enemyData.enemyName} checking {action.actionName} | " +
-                $"Healing target: {action.healingTarget} | " +
-                $"Self health: {currentEnemyHealth}/{enemyData.enemyMaxHealth} | " +
-                $"Has injured ally: {_enemyManager.HasInjuredAlly(this)}"
-            );
-            
             switch (action.healingTarget)
             {
                 case EnemyActionData.HealingTarget.Self:
@@ -605,13 +566,6 @@ public class Enemy : MonoBehaviour
                     break;
                 }
 
-                Debug.Log(
-                    $"{enemyData.enemyName} ({GetEntityId()}) buffs " +
-                    $"{randomAlly.enemyData.enemyName} ({randomAlly.GetEntityId()}) " +
-                    $"with {_currentAction.statusType} " +
-                    $"Amount: {_currentAction.statusAmount} | Duration: {_currentAction.statusDuration}"
-                );
-
                 randomAlly.ApplyStatus(new StatusEffect
                 {
                     statusType = _currentAction.statusType,
@@ -662,7 +616,6 @@ public class Enemy : MonoBehaviour
     public void ApplyStatus(StatusEffect statusEffect)
     {
         _statusManager.ApplyStatus(statusEffect);
-        _statusManager.DebugPrintStatuses();
     }
 
     public bool HasStatus(StatusEffect.StatusType statusType)

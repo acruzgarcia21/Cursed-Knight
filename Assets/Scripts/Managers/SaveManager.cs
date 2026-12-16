@@ -157,7 +157,6 @@ public class SaveManager : MonoBehaviour
             if (hasPrimary) File.Replace(RunTempPath, RunSavePath, backupPath);
             else File.Move(RunTempPath, RunSavePath);
 
-            Debug.Log($"Run saved to: {RunSavePath}");
             return true;
         }
         catch (Exception exception) when (exception is IOException || exception is UnauthorizedAccessException)

@@ -90,8 +90,6 @@ public class BattleManager : MonoBehaviour
 
         _audioManager.PlayVictoryMusic();
         
-        Debug.Log("Battle won");
-        
         _turnManager.EndCombat();
         
         _rewardManager.StartRewards(_currentNodeType, isFinalStage);
@@ -109,7 +107,5 @@ public class BattleManager : MonoBehaviour
         _audioManager.PlayDefeatMusic();
         
         defeatScreenDisplay.DisplayDefeatScreen();
-        
-        Debug.Log("Battle lost");
     }
 }

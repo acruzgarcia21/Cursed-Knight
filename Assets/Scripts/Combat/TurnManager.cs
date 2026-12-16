@@ -63,8 +63,6 @@ public class TurnManager : MonoBehaviour
         _handManager.PrepareHandForTurn(targetHandSize);
         
         _audioManager.PlayStartTurnSound();
-        
-        Debug.Log("Start of Combat, player's turn");
     }
 
     public void EndCombat()
@@ -100,8 +98,6 @@ public class TurnManager : MonoBehaviour
         _handManager.PrepareHandForTurn(targetHandSize);
         
         _audioManager.PlayStartTurnSound();
-        
-        Debug.Log("Now player turn");
     }
 
     private IEnumerator PlayerEndTurn()
@@ -115,8 +111,6 @@ public class TurnManager : MonoBehaviour
         _currentState = TurnState.Enemy;
         
         endTurnButton.SetActive(false);
-        
-        Debug.Log("Player turn ended, now enemy turn");
     }
     
     private IEnumerator ResolveTurn()

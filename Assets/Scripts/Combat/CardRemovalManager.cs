@@ -17,7 +17,6 @@ public class CardRemovalManager : MonoBehaviour
     {
         ClearSelectedCard();
         _selectedCard = cardToRemove;
-        Debug.Log("Selected Card: " + _selectedCard + ". Card To Remove: " + cardToRemove + ".");
     }
     
     public void ClearSelectedCard()

@@ -40,7 +40,6 @@ public class OptionsManager : MonoBehaviour
 
     // Font Settings Attributes
     public List<TMP_FontAsset> fontList;
-    public static event Action FontUpdated;
 
     private void Awake()
     {

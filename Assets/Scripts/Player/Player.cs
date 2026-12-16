@@ -141,7 +141,6 @@ public class Player : MonoBehaviour
     public void TakeDamage(int damage)
     {
         var initialHp = playerHealth;
-        var blockBefore = playerBlock;
         var modifiedDamage = GetModifiedIncomingDamage(damage);
 
         if (playerBlock > 0)
@@ -172,15 +171,8 @@ public class Player : MonoBehaviour
         }
 
         var healthLost = initialHp - playerHealth;
-        var blockLost = blockBefore - playerBlock;
 
         _combatFeedbackManager.ShowDamageNumber(healthLost);
-
-        Debug.Log(
-            $"Player Damage | Raw: {damage} | " +
-            $"HP Lost: {healthLost} | Block Lost: {blockLost} | " +
-            $"Health: {initialHp} -> {playerHealth}"
-        );
 
         if (PlayerIsDead())
         {
@@ -375,7 +367,6 @@ public class Player : MonoBehaviour
 
         if (storedDamageToUse > 0)
         {
-            Debug.Log(storedDamageToUse);
             modifiedDamage += storedDamageToUse;
         }
 
@@ -429,7 +420,6 @@ public class Player : MonoBehaviour
     public void ApplyStatus(StatusEffect statusEffect)
     {
         _statusManager.ApplyStatus(statusEffect);
-        _statusManager.DebugPrintStatuses();
     }
 
     public int GetStatusDuration(StatusEffect.StatusType statusType)
@@ -481,11 +471,6 @@ public class Player : MonoBehaviour
 
             var healthLost = healthBefore - playerHealth;
             _combatFeedbackManager.ShowDamageNumber(healthLost);
-
-            Debug.Log(
-                $"Player Poison | Damage: {healthLost} | " +
-                $"Health: {healthBefore} -> {playerHealth}"
-            );
         }
 
         if (PlayerIsDead())
