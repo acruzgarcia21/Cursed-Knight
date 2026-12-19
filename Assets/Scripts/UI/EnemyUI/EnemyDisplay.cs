@@ -6,11 +6,16 @@ public class EnemyDisplay : MonoBehaviour
 {
     public Enemy enemy;
 
-    public TMP_Text enemyName;
+    [SerializeField] private EnemyHealthBar healthBar;
     public TMP_Text enemyHealth;
     public TMP_Text enemyBlock;
 
     public Image enemySprite;
+    [SerializeField] private RectTransform intentRow;
+    [SerializeField] private RectTransform statusRow;
+    [SerializeField] private RectTransform feedbackPoint;
+
+    private float _verticalInset;
 
     [SerializeField] private GameObject blockDisplay;
     
@@ -41,12 +46,35 @@ public class EnemyDisplay : MonoBehaviour
             return;
         }
 
-        enemyName.text     = enemy.enemyData.enemyName;
+        healthBar.SetHealth(enemy.currentEnemyHealth, enemy.enemyData.enemyMaxHealth);
         enemyHealth.text   = enemy.currentEnemyHealth + " / " + enemy.enemyData.enemyMaxHealth;
-        enemySprite.sprite = enemy.enemyData.enemySprite;
+        SetEnemyArt(enemy.enemyData.enemySprite);
 
         UpdateBlockDisplay();
         UpdateIntentDisplay();
+    }
+
+    private void SetEnemyArt(Sprite sprite)
+    {
+        if (enemySprite.sprite == sprite) return;
+        enemySprite.sprite = sprite;
+
+        // Preserve Aspect leaves empty space above and below wide sprites.
+        // Move the UI inward by that space, retaining the prefab's margins.
+        var box = enemySprite.rectTransform.rect;
+        float inset = 0f;
+        if (sprite != null && enemySprite.preserveAspect && sprite.rect.width > 0f)
+        {
+            float fittedHeight = box.width * sprite.rect.height / sprite.rect.width;
+            inset = Mathf.Max(0f, box.height - fittedHeight) * 0.5f;
+        }
+
+        var shift = Vector2.up * (inset - _verticalInset);
+        intentRow.anchoredPosition -= shift;
+        feedbackPoint.anchoredPosition -= shift;
+        healthBar.rectTransform.anchoredPosition += shift;
+        statusRow.anchoredPosition += shift;
+        _verticalInset = inset;
     }
 
     private void UpdateBlockDisplay()

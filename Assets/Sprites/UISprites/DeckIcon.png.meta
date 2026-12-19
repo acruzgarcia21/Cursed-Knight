@@ -1,0 +1,743 @@
+fileFormatVersion: 2
+guid: 7b056f5a50ab7ad46a56188290fd30eb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8613946562746806202
+    second: DeckIcon_0
+  - first:
+      213: -2874823638002836659
+    second: DeckIcon_1
+  - first:
+      213: -7568712911574843011
+    second: DeckIcon_2
+  - first:
+      213: 2928416931229268916
+    second: DeckIcon_3
+  - first:
+      213: 5009088931855980952
+    second: DeckIcon_4
+  - first:
+      213: -809424282694183159
+    second: DeckIcon_5
+  - first:
+      213: 4048875658347909344
+    second: DeckIcon_6
+  - first:
+      213: 5757108088165297938
+    second: DeckIcon_7
+  - first:
+      213: 810743300529123720
+    second: DeckIcon_8
+  - first:
+      213: -4221809201181888088
+    second: DeckIcon_9
+  - first:
+      213: -4408398022385533324
+    second: DeckIcon_10
+  - first:
+      213: -7205290065138236527
+    second: DeckIcon_11
+  - first:
+      213: 6912595469655647089
+    second: DeckIcon_12
+  - first:
+      213: -6165555225578154536
+    second: DeckIcon_13
+  - first:
+      213: -3108867203698754361
+    second: DeckIcon_14
+  - first:
+      213: -8042698470001379807
+    second: DeckIcon_15
+  - first:
+      213: -9212693958451328328
+    second: DeckIcon_16
+  - first:
+      213: 8484673674319082492
+    second: DeckIcon_17
+  - first:
+      213: -5426905331557433365
+    second: DeckIcon_18
+  - first:
+      213: 2529004175250519826
+    second: DeckIcon_19
+  - first:
+      213: -1666821567902763003
+    second: DeckIcon_20
+  - first:
+      213: -6466230375409741216
+    second: DeckIcon_21
+  - first:
+      213: 2070571030590519296
+    second: DeckIcon_22
+  - first:
+      213: -789300536709786660
+    second: DeckIcon_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DeckIcon_0
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 1196
+        width: 57
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf68ba92c2ea8770800000000000000
+      internalID: 8613946562746806202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeckIcon_1
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 1204
+        width: 75
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4bd1f8f1239a18d0800000000000000
+      internalID: -2874823638002836659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeckIcon_2
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 1207
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d714baa25b786f690800000000000000
+      internalID: -7568712911574843011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeckIcon_3
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 1221
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bbf82cfea3d3a820800000000000000
+      internalID: 2928416931229268916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeckIcon_4
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 1221
+        width: 27
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 899dd9f18dbd38540800000000000000
+      internalID: 5009088931855980952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeckIcon_5
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 1221
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 907107547e854c4f0800000000000000
+      internalID: -809424282694183159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeckIcon_6
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 1220
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e09d8b95fe703830800000000000000
+      internalID: 4048875658347909344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeckIcon_7
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 1216
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21fee90cd4b55ef40800000000000000
+      internalID: 5757108088165297938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeckIcon_8
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 1209
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881f0108cb6504b00800000000000000
+      internalID: 810743300529123720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeckIcon_9
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 1229
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1f31e46ee1965c0800000000000000
+      internalID: -4221809201181888088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeckIcon_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1209
+        height: 1214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47efc27fa5932d2c0800000000000000
+      internalID: -4408398022385533324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeckIcon_11
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 1170
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 193c8cb6cdaa10c90800000000000000
+      internalID: -7205290065138236527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeckIcon_12
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 1189
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 173acc484f87eef50800000000000000
+      internalID: 6912595469655647089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeckIcon_13
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 1189
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d55c58503c8f6aa0800000000000000
+      internalID: -6165555225578154536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeckIcon_14
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 1152
+        width: 27
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc7cadefb51bd4d0800000000000000
+      internalID: -3108867203698754361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeckIcon_15
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 1185
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1267df38a58926090800000000000000
+      internalID: -8042698470001379807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeckIcon_16
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1076
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba0f1ed7afe52080800000000000000
+      internalID: -9212693958451328328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeckIcon_17
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 580
+        width: 74
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf3b5e8c0cd9fb570800000000000000
+      internalID: 8484673674319082492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeckIcon_18
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 602
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef78da9a52cfa4b0800000000000000
+      internalID: -5426905331557433365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeckIcon_19
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 515
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 217794de5e3d81320800000000000000
+      internalID: 2529004175250519826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeckIcon_20
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 409
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 508323d7d924ed8e0800000000000000
+      internalID: -1666821567902763003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeckIcon_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 304
+        width: 11
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0629cddabb55346a0800000000000000
+      internalID: -6466230375409741216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeckIcon_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 242
+        width: 25
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 008ff88c1652cbc10800000000000000
+      internalID: 2070571030590519296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeckIcon_23
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 51
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd353600857db05f0800000000000000
+      internalID: -789300536709786660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DeckIcon_0: 8613946562746806202
+      DeckIcon_1: -2874823638002836659
+      DeckIcon_10: -4408398022385533324
+      DeckIcon_11: -7205290065138236527
+      DeckIcon_12: 6912595469655647089
+      DeckIcon_13: -6165555225578154536
+      DeckIcon_14: -3108867203698754361
+      DeckIcon_15: -8042698470001379807
+      DeckIcon_16: -9212693958451328328
+      DeckIcon_17: 8484673674319082492
+      DeckIcon_18: -5426905331557433365
+      DeckIcon_19: 2529004175250519826
+      DeckIcon_2: -7568712911574843011
+      DeckIcon_20: -1666821567902763003
+      DeckIcon_21: -6466230375409741216
+      DeckIcon_22: 2070571030590519296
+      DeckIcon_23: -789300536709786660
+      DeckIcon_3: 2928416931229268916
+      DeckIcon_4: 5009088931855980952
+      DeckIcon_5: -809424282694183159
+      DeckIcon_6: 4048875658347909344
+      DeckIcon_7: 5757108088165297938
+      DeckIcon_8: 810743300529123720
+      DeckIcon_9: -4221809201181888088
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
