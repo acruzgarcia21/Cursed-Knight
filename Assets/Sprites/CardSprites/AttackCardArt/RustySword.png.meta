@@ -5,6 +5,75 @@ TextureImporter:
   - first:
       213: -3600752912788709045
     second: RustySword_0
+  - first:
+      213: -7717503994781085351
+    second: RustySword_1
+  - first:
+      213: -8969484646538713831
+    second: RustySword_2
+  - first:
+      213: 530159243687744876
+    second: RustySword_3
+  - first:
+      213: -4826405302141750106
+    second: RustySword_4
+  - first:
+      213: 2876816942218369746
+    second: RustySword_5
+  - first:
+      213: -4905478747507199009
+    second: RustySword_6
+  - first:
+      213: -4955602400443107040
+    second: RustySword_7
+  - first:
+      213: 2210843588903274765
+    second: RustySword_8
+  - first:
+      213: -6563731950917107210
+    second: RustySword_9
+  - first:
+      213: -3174155258784427955
+    second: RustySword_10
+  - first:
+      213: 1035578139353543808
+    second: RustySword_11
+  - first:
+      213: 2537292341656393990
+    second: RustySword_12
+  - first:
+      213: 2708662639519240392
+    second: RustySword_13
+  - first:
+      213: -5342576479117043123
+    second: RustySword_14
+  - first:
+      213: -538352306313431807
+    second: RustySword_15
+  - first:
+      213: -3003706783341644151
+    second: RustySword_16
+  - first:
+      213: -6663147964904071358
+    second: RustySword_17
+  - first:
+      213: 837532064165403858
+    second: RustySword_18
+  - first:
+      213: 336484816308343547
+    second: RustySword_19
+  - first:
+      213: 890135981669425283
+    second: RustySword_20
+  - first:
+      213: 111516680054962370
+    second: RustySword_21
+  - first:
+      213: 5570305749389030495
+    second: RustySword_22
+  - first:
+      213: 3960940405083396259
+    second: RustySword_23
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -106,9 +175,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 0
-        width: 543
-        height: 374
+        y: 19
+        width: 1385
+        height: 1001
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -119,6 +188,512 @@ TextureImporter:
       bones: []
       spriteID: b41a64dad4e870ec0800000000000000
       internalID: -3600752912788709045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RustySword_1
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 1007
+        width: 72
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9515a6e710be5e490800000000000000
+      internalID: -7717503994781085351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RustySword_2
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 992
+        width: 51
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9156db08c3df58380800000000000000
+      internalID: -8969484646538713831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RustySword_3
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 999
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c65d562f5018b5700800000000000000
+      internalID: 530159243687744876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RustySword_4
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 971
+        width: 77
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a477c7f2f9250db0800000000000000
+      internalID: -4826405302141750106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RustySword_5
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 1017
+        width: 161
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da50c454c18ce720800000000000000
+      internalID: 2876816942218369746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RustySword_6
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 971
+        width: 187
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd3fa99c11d3cebb0800000000000000
+      internalID: -4905478747507199009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RustySword_7
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 995
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 029f3896fd92a3bb0800000000000000
+      internalID: -4955602400443107040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RustySword_8
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 975
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d098782d78e7eae10800000000000000
+      internalID: 2210843588903274765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RustySword_9
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 969
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f144b81190f8e4a0800000000000000
+      internalID: -6563731950917107210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RustySword_10
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 921
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d40573a0c9223f3d0800000000000000
+      internalID: -3174155258784427955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RustySword_11
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 947
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 084f35db4dc1f5e00800000000000000
+      internalID: 1035578139353543808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RustySword_12
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 912
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6099fbb01f5463320800000000000000
+      internalID: 2537292341656393990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RustySword_13
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 897
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c09aecc15a179520800000000000000
+      internalID: 2708662639519240392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RustySword_14
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 895
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a1fd89ffa5bd5b0800000000000000
+      internalID: -5342576479117043123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RustySword_15
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 886
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105fc220e636788f0800000000000000
+      internalID: -538352306313431807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RustySword_16
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 894
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9867d794890b056d0800000000000000
+      internalID: -3003706783341644151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RustySword_17
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 876
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f96029a3eb783a0800000000000000
+      internalID: -6663147964904071358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RustySword_18
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 235
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dc149499f28f9b00800000000000000
+      internalID: 837532064165403858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RustySword_19
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 214
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf21f5c582f6ba400800000000000000
+      internalID: 336484816308343547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RustySword_20
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 190
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380233d85f56a5c00800000000000000
+      internalID: 890135981669425283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RustySword_21
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 159
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8f43564df2c8100800000000000000
+      internalID: 111516680054962370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RustySword_22
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 143
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5436aaf093bd4d40800000000000000
+      internalID: 5570305749389030495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RustySword_23
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 65
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a8dc7dff4618f630800000000000000
+      internalID: 3960940405083396259
       vertices: []
       indices: 
       edges: []
@@ -138,6 +713,29 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       RustySword_0: -3600752912788709045
+      RustySword_1: -7717503994781085351
+      RustySword_10: -3174155258784427955
+      RustySword_11: 1035578139353543808
+      RustySword_12: 2537292341656393990
+      RustySword_13: 2708662639519240392
+      RustySword_14: -5342576479117043123
+      RustySword_15: -538352306313431807
+      RustySword_16: -3003706783341644151
+      RustySword_17: -6663147964904071358
+      RustySword_18: 837532064165403858
+      RustySword_19: 336484816308343547
+      RustySword_2: -8969484646538713831
+      RustySword_20: 890135981669425283
+      RustySword_21: 111516680054962370
+      RustySword_22: 5570305749389030495
+      RustySword_23: 3960940405083396259
+      RustySword_3: 530159243687744876
+      RustySword_4: -4826405302141750106
+      RustySword_5: 2876816942218369746
+      RustySword_6: -4905478747507199009
+      RustySword_7: -4955602400443107040
+      RustySword_8: 2210843588903274765
+      RustySword_9: -6563731950917107210
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

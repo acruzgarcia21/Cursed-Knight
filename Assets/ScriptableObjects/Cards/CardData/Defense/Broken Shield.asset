@@ -17,7 +17,7 @@ MonoBehaviour:
   cardID: broken_shield
   cardType: 1
   targetType: 3
-  cardSprite: {fileID: 0}
+  cardSprite: {fileID: 21300000, guid: 043aa840f77c6954abe70c388a617d2b, type: 3}
   cardEnergyCost: 1
   cardCorruptionGain: 0
   cardsToDraw: 0

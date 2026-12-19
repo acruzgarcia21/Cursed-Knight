@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Royal Executioner
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
   enemyName: Royal Executioner
-  enemySprite: {fileID: 0}
+  enemySprite: {fileID: 21300000, guid: b8e6bde1913a2c04bb60b154c61308e7, type: 3}
   enemyType: 0
   actionSelectionType: 0
   enemyMaxHealth: 80

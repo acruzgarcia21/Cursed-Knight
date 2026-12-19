@@ -17,7 +17,7 @@ MonoBehaviour:
   cardID: blood_curse
   cardType: 3
   targetType: 3
-  cardSprite: {fileID: 0}
+  cardSprite: {fileID: 21300000, guid: 84b2c9d84ba68384da9df59145264229, type: 3}
   cardEnergyCost: 1
   cardCorruptionGain: 0
   cardsToDraw: 0

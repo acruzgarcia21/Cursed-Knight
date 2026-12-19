@@ -1,0 +1,717 @@
+fileFormatVersion: 2
+guid: ec5a58d3a38d1424ebcb4f9c0c06f90e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7588507058973284862
+    second: BattleTrance_0
+  - first:
+      213: 9183597228674234545
+    second: BattleTrance_1
+  - first:
+      213: 2825725194386329054
+    second: BattleTrance_2
+  - first:
+      213: 7456078660966350684
+    second: BattleTrance_3
+  - first:
+      213: -6835852074306233894
+    second: BattleTrance_4
+  - first:
+      213: -4164814253093852127
+    second: BattleTrance_5
+  - first:
+      213: 3341341363749510173
+    second: BattleTrance_6
+  - first:
+      213: -4567006953699965599
+    second: BattleTrance_7
+  - first:
+      213: -299077225874005387
+    second: BattleTrance_8
+  - first:
+      213: -5346738397992753790
+    second: BattleTrance_9
+  - first:
+      213: 916249314624170024
+    second: BattleTrance_10
+  - first:
+      213: 9009704199420694066
+    second: BattleTrance_11
+  - first:
+      213: -5717739285303333233
+    second: BattleTrance_12
+  - first:
+      213: -2827530570382375538
+    second: BattleTrance_13
+  - first:
+      213: -2092829909989697572
+    second: BattleTrance_14
+  - first:
+      213: -5639215952549373730
+    second: BattleTrance_15
+  - first:
+      213: 7151622659527817649
+    second: BattleTrance_16
+  - first:
+      213: 1886861466038485092
+    second: BattleTrance_17
+  - first:
+      213: 7426342158216644406
+    second: BattleTrance_18
+  - first:
+      213: 2767437438247463927
+    second: BattleTrance_19
+  - first:
+      213: -7475253504128687794
+    second: BattleTrance_20
+  - first:
+      213: -5079840050988260664
+    second: BattleTrance_21
+  - first:
+      213: -2736791452154517075
+    second: BattleTrance_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BattleTrance_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 19
+        width: 1239
+        height: 1195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2066a56190530b690800000000000000
+      internalID: -7588507058973284862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTrance_1
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 1208
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b8b36fc501b27f70800000000000000
+      internalID: 9183597228674234545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTrance_2
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 1183
+        width: 38
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eddc44cc71ef63720800000000000000
+      internalID: 2825725194386329054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTrance_3
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 1082
+        width: 194
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ff444c900597760800000000000000
+      internalID: 7456078660966350684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTrance_4
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 681
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad91cdd91cc2221a0800000000000000
+      internalID: -6835852074306233894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTrance_5
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 624
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c6bd0c08b9336c0800000000000000
+      internalID: -4164814253093852127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTrance_6
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 594
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1cdb936444de5e20800000000000000
+      internalID: 3341341363749510173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTrance_7
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 523
+        width: 90
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16589f56f5bbe90c0800000000000000
+      internalID: -4567006953699965599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTrance_8
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 542
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 572ee5ff8d679dbf0800000000000000
+      internalID: -299077225874005387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTrance_9
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 546
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28563b851c19cc5b0800000000000000
+      internalID: -5346738397992753790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTrance_10
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 514
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8286edba5eb27bc00800000000000000
+      internalID: 916249314624170024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTrance_11
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 262
+        width: 128
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23ec0d1eb36e80d70800000000000000
+      internalID: 9009704199420694066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTrance_12
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 393
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8ee235f96286a0b0800000000000000
+      internalID: -5717739285303333233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTrance_13
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 379
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e850dc85de792c8d0800000000000000
+      internalID: -2827530570382375538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTrance_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 324
+        width: 5
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd750cff846c4f2e0800000000000000
+      internalID: -2092829909989697572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTrance_15
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 347
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed8149018fa7db1b0800000000000000
+      internalID: -5639215952549373730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTrance_16
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 324
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b93accfaeaaf3360800000000000000
+      internalID: 7151622659527817649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTrance_17
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 328
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 460c89f918a7f2a10800000000000000
+      internalID: 1886861466038485092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTrance_18
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 34
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 637c201b8daaf0760800000000000000
+      internalID: 7426342158216644406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTrance_19
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 35
+        width: 33
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb6bd400b9e76620800000000000000
+      internalID: 2767437438247463927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTrance_20
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 49
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e416a682b80924890800000000000000
+      internalID: -7475253504128687794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTrance_21
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 15
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2ea054368c089b0800000000000000
+      internalID: -5079840050988260664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTrance_22
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 30
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da92106aca6f40ad0800000000000000
+      internalID: -2736791452154517075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BattleTrance_0: -7588507058973284862
+      BattleTrance_1: 9183597228674234545
+      BattleTrance_10: 916249314624170024
+      BattleTrance_11: 9009704199420694066
+      BattleTrance_12: -5717739285303333233
+      BattleTrance_13: -2827530570382375538
+      BattleTrance_14: -2092829909989697572
+      BattleTrance_15: -5639215952549373730
+      BattleTrance_16: 7151622659527817649
+      BattleTrance_17: 1886861466038485092
+      BattleTrance_18: 7426342158216644406
+      BattleTrance_19: 2767437438247463927
+      BattleTrance_2: 2825725194386329054
+      BattleTrance_20: -7475253504128687794
+      BattleTrance_21: -5079840050988260664
+      BattleTrance_22: -2736791452154517075
+      BattleTrance_3: 7456078660966350684
+      BattleTrance_4: -6835852074306233894
+      BattleTrance_5: -4164814253093852127
+      BattleTrance_6: 3341341363749510173
+      BattleTrance_7: -4567006953699965599
+      BattleTrance_8: -299077225874005387
+      BattleTrance_9: -5346738397992753790
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

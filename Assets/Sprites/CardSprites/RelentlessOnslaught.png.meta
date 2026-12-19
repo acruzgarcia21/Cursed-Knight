@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: ff956d6c4ff5c1c4fb4a2473874797c8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8404656830579996845
+    second: RelentlessOnslaught_0
+  - first:
+      213: 6997683208471743011
+    second: RelentlessOnslaught_1
+  - first:
+      213: 4539484914829748243
+    second: RelentlessOnslaught_2
+  - first:
+      213: 5941791992680886516
+    second: RelentlessOnslaught_3
+  - first:
+      213: 2329517033772057841
+    second: RelentlessOnslaught_4
+  - first:
+      213: 4870737356121717791
+    second: RelentlessOnslaught_5
+  - first:
+      213: 5039049947454550779
+    second: RelentlessOnslaught_6
+  - first:
+      213: 1989533324391231861
+    second: RelentlessOnslaught_7
+  - first:
+      213: 3723085834249540078
+    second: RelentlessOnslaught_8
+  - first:
+      213: -2308546622635890943
+    second: RelentlessOnslaught_9
+  - first:
+      213: -7066369661364332662
+    second: RelentlessOnslaught_10
+  - first:
+      213: 4923177380678230552
+    second: RelentlessOnslaught_11
+  - first:
+      213: 7457537220329295881
+    second: RelentlessOnslaught_12
+  - first:
+      213: 4840618494401510233
+    second: RelentlessOnslaught_13
+  - first:
+      213: -9178370249556959943
+    second: RelentlessOnslaught_14
+  - first:
+      213: -7867588523623282632
+    second: RelentlessOnslaught_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RelentlessOnslaught_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 551
+        width: 821
+        height: 703
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da8f7cd8bd653a470800000000000000
+      internalID: 8404656830579996845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RelentlessOnslaught_1
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 0
+        width: 1240
+        height: 1063
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a8ca38dc3cc1160800000000000000
+      internalID: 6997683208471743011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RelentlessOnslaught_2
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 682
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318eba39a7d7ffe30800000000000000
+      internalID: 4539484914829748243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RelentlessOnslaught_3
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 165
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0310d165c757250800000000000000
+      internalID: 5941791992680886516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RelentlessOnslaught_4
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 100
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f48430666b145020800000000000000
+      internalID: 2329517033772057841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RelentlessOnslaught_5
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 97
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c3cd1b1d5589340800000000000000
+      internalID: 4870737356121717791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RelentlessOnslaught_6
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 82
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf2ba7baa3d4ee540800000000000000
+      internalID: 5039049947454550779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RelentlessOnslaught_7
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 81
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571342d740e3c9b10800000000000000
+      internalID: 1989533324391231861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RelentlessOnslaught_8
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 82
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee19bba27de0ba330800000000000000
+      internalID: 3723085834249540078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RelentlessOnslaught_9
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 79
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1072c52f31566ffd0800000000000000
+      internalID: -2308546622635890943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RelentlessOnslaught_10
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 47
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8718c27b363fed90800000000000000
+      internalID: -7066369661364332662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RelentlessOnslaught_11
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 33
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 812609d5eb3a25440800000000000000
+      internalID: 4923177380678230552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RelentlessOnslaught_12
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 34
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9005bf4179e7e7760800000000000000
+      internalID: 7457537220329295881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RelentlessOnslaught_13
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 17
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95bfcfbbfd45d2340800000000000000
+      internalID: 4840618494401510233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RelentlessOnslaught_14
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 15
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93dd42a13e0ef9080800000000000000
+      internalID: -9178370249556959943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RelentlessOnslaught_15
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 7
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8388e7a0ce5b0d290800000000000000
+      internalID: -7867588523623282632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RelentlessOnslaught_0: 8404656830579996845
+      RelentlessOnslaught_1: 6997683208471743011
+      RelentlessOnslaught_10: -7066369661364332662
+      RelentlessOnslaught_11: 4923177380678230552
+      RelentlessOnslaught_12: 7457537220329295881
+      RelentlessOnslaught_13: 4840618494401510233
+      RelentlessOnslaught_14: -9178370249556959943
+      RelentlessOnslaught_15: -7867588523623282632
+      RelentlessOnslaught_2: 4539484914829748243
+      RelentlessOnslaught_3: 5941791992680886516
+      RelentlessOnslaught_4: 2329517033772057841
+      RelentlessOnslaught_5: 4870737356121717791
+      RelentlessOnslaught_6: 5039049947454550779
+      RelentlessOnslaught_7: 1989533324391231861
+      RelentlessOnslaught_8: 3723085834249540078
+      RelentlessOnslaught_9: -2308546622635890943
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

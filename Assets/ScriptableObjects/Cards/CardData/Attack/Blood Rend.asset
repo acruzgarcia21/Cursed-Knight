@@ -17,7 +17,7 @@ MonoBehaviour:
   cardID: blood_rend
   cardType: 0
   targetType: 0
-  cardSprite: {fileID: 0}
+  cardSprite: {fileID: 21300000, guid: f8d1adbfde40ce14eafabb27a34f0239, type: 3}
   cardEnergyCost: 1
   cardCorruptionGain: 1
   cardsToDraw: 0

@@ -1,0 +1,2745 @@
+fileFormatVersion: 2
+guid: 808f5919be41f0a4ba729fb8bd573e92
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4021402795771064603
+    second: EndlessAssault_0
+  - first:
+      213: -4075720518933748551
+    second: EndlessAssault_1
+  - first:
+      213: -8613219987160574313
+    second: EndlessAssault_2
+  - first:
+      213: 1660686249728361694
+    second: EndlessAssault_3
+  - first:
+      213: -5010037958909602554
+    second: EndlessAssault_4
+  - first:
+      213: -6686015619956331377
+    second: EndlessAssault_5
+  - first:
+      213: -6678443498368401528
+    second: EndlessAssault_6
+  - first:
+      213: 8792987929561230773
+    second: EndlessAssault_7
+  - first:
+      213: 8907362174977658112
+    second: EndlessAssault_8
+  - first:
+      213: 2021808995587920048
+    second: EndlessAssault_9
+  - first:
+      213: 1849728576374432595
+    second: EndlessAssault_10
+  - first:
+      213: -6799098803882855150
+    second: EndlessAssault_11
+  - first:
+      213: 904613906836057470
+    second: EndlessAssault_12
+  - first:
+      213: 5258691780154410158
+    second: EndlessAssault_13
+  - first:
+      213: -2528104884346826827
+    second: EndlessAssault_14
+  - first:
+      213: 3389199664274513473
+    second: EndlessAssault_15
+  - first:
+      213: 8500956972967029542
+    second: EndlessAssault_16
+  - first:
+      213: -6797736525828461143
+    second: EndlessAssault_17
+  - first:
+      213: 6735376421748230258
+    second: EndlessAssault_18
+  - first:
+      213: 7233263340859639964
+    second: EndlessAssault_19
+  - first:
+      213: 3286298157608731728
+    second: EndlessAssault_20
+  - first:
+      213: -8452148849882728835
+    second: EndlessAssault_21
+  - first:
+      213: 5816966672073565220
+    second: EndlessAssault_22
+  - first:
+      213: 4549780737421225718
+    second: EndlessAssault_23
+  - first:
+      213: -6582655629471701356
+    second: EndlessAssault_24
+  - first:
+      213: 2058983242886471714
+    second: EndlessAssault_25
+  - first:
+      213: -3310455518875525991
+    second: EndlessAssault_26
+  - first:
+      213: 4001492790050875310
+    second: EndlessAssault_27
+  - first:
+      213: 3955379023773728584
+    second: EndlessAssault_28
+  - first:
+      213: -5150847141137273187
+    second: EndlessAssault_29
+  - first:
+      213: -5270386859777867940
+    second: EndlessAssault_30
+  - first:
+      213: -3465395565624345659
+    second: EndlessAssault_31
+  - first:
+      213: 1917392448658550362
+    second: EndlessAssault_32
+  - first:
+      213: 6443575939475348798
+    second: EndlessAssault_33
+  - first:
+      213: -450699678882303146
+    second: EndlessAssault_34
+  - first:
+      213: -2801554941079943785
+    second: EndlessAssault_35
+  - first:
+      213: -7245581410937390916
+    second: EndlessAssault_36
+  - first:
+      213: 7156816036514142392
+    second: EndlessAssault_37
+  - first:
+      213: -4041192254158005684
+    second: EndlessAssault_38
+  - first:
+      213: -7188627043798969892
+    second: EndlessAssault_39
+  - first:
+      213: -5756688804661723381
+    second: EndlessAssault_40
+  - first:
+      213: 5198056881348665754
+    second: EndlessAssault_41
+  - first:
+      213: 8357893772559849725
+    second: EndlessAssault_42
+  - first:
+      213: 3664208005225800480
+    second: EndlessAssault_43
+  - first:
+      213: -5335317085586786628
+    second: EndlessAssault_44
+  - first:
+      213: 6629657635645498457
+    second: EndlessAssault_45
+  - first:
+      213: -5292559975404976571
+    second: EndlessAssault_46
+  - first:
+      213: -2890697506377571789
+    second: EndlessAssault_47
+  - first:
+      213: 4746883830829099185
+    second: EndlessAssault_48
+  - first:
+      213: -8288600097243556119
+    second: EndlessAssault_49
+  - first:
+      213: -2655040383579500059
+    second: EndlessAssault_50
+  - first:
+      213: 5323530519788745311
+    second: EndlessAssault_51
+  - first:
+      213: 7627646020599427308
+    second: EndlessAssault_52
+  - first:
+      213: -1139769379463993068
+    second: EndlessAssault_53
+  - first:
+      213: 7065039014562171909
+    second: EndlessAssault_54
+  - first:
+      213: -1093816412430217712
+    second: EndlessAssault_55
+  - first:
+      213: -162048853487835796
+    second: EndlessAssault_56
+  - first:
+      213: -590546335291691783
+    second: EndlessAssault_57
+  - first:
+      213: -2284760975607478073
+    second: EndlessAssault_58
+  - first:
+      213: 5409527134800725054
+    second: EndlessAssault_59
+  - first:
+      213: 2957879223443330574
+    second: EndlessAssault_60
+  - first:
+      213: 6439244461472821803
+    second: EndlessAssault_61
+  - first:
+      213: 9114653803608587437
+    second: EndlessAssault_62
+  - first:
+      213: 5228310305934418032
+    second: EndlessAssault_63
+  - first:
+      213: -6020231679967116994
+    second: EndlessAssault_64
+  - first:
+      213: -3908559020073287348
+    second: EndlessAssault_65
+  - first:
+      213: -5667028387672515419
+    second: EndlessAssault_66
+  - first:
+      213: 7174957461026739177
+    second: EndlessAssault_67
+  - first:
+      213: 3732001294890299397
+    second: EndlessAssault_68
+  - first:
+      213: -6761607674840365916
+    second: EndlessAssault_69
+  - first:
+      213: 3360798609006951309
+    second: EndlessAssault_70
+  - first:
+      213: 1074741697130135252
+    second: EndlessAssault_71
+  - first:
+      213: 9158026084372661260
+    second: EndlessAssault_72
+  - first:
+      213: -4503793174262014526
+    second: EndlessAssault_73
+  - first:
+      213: 198584037519185355
+    second: EndlessAssault_74
+  - first:
+      213: -2679666309953772956
+    second: EndlessAssault_75
+  - first:
+      213: -3690516095259355685
+    second: EndlessAssault_76
+  - first:
+      213: -3404939042162539288
+    second: EndlessAssault_77
+  - first:
+      213: 5609036359631030730
+    second: EndlessAssault_78
+  - first:
+      213: 5734724022647316485
+    second: EndlessAssault_79
+  - first:
+      213: -1316477670545581999
+    second: EndlessAssault_80
+  - first:
+      213: -2870377554209473525
+    second: EndlessAssault_81
+  - first:
+      213: -5793181811418390026
+    second: EndlessAssault_82
+  - first:
+      213: 4649296192688173214
+    second: EndlessAssault_83
+  - first:
+      213: 8049915367692598215
+    second: EndlessAssault_84
+  - first:
+      213: 6497773106576011851
+    second: EndlessAssault_85
+  - first:
+      213: 145245357956462834
+    second: EndlessAssault_86
+  - first:
+      213: -6764961781563576174
+    second: EndlessAssault_87
+  - first:
+      213: 8328539634744002763
+    second: EndlessAssault_88
+  - first:
+      213: 189007951196053929
+    second: EndlessAssault_89
+  - first:
+      213: 424774582594242872
+    second: EndlessAssault_90
+  - first:
+      213: 5939018869312054692
+    second: EndlessAssault_91
+  - first:
+      213: 2056742711739195657
+    second: EndlessAssault_92
+  - first:
+      213: -6062993701680948539
+    second: EndlessAssault_93
+  - first:
+      213: -8998915199046174491
+    second: EndlessAssault_94
+  - first:
+      213: 8059011330059369385
+    second: EndlessAssault_95
+  - first:
+      213: 1607994952118110481
+    second: EndlessAssault_96
+  - first:
+      213: -7585632925090828975
+    second: EndlessAssault_97
+  - first:
+      213: 2082608503359872616
+    second: EndlessAssault_98
+  - first:
+      213: 1826375042117806232
+    second: EndlessAssault_99
+  - first:
+      213: 1451977824632957766
+    second: EndlessAssault_100
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EndlessAssault_0
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 962
+        width: 277
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1172b45984eec730800000000000000
+      internalID: 4021402795771064603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_1
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 957
+        width: 200
+        height: 278
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b4ee2938c12077c0800000000000000
+      internalID: -4075720518933748551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_2
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 879
+        width: 413
+        height: 357
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 796dff47e02b77880800000000000000
+      internalID: -8613219987160574313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_3
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 1152
+        width: 57
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed44f6e6851fb0710800000000000000
+      internalID: 1660686249728361694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_4
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 1181
+        width: 62
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60558fb4505c87ab0800000000000000
+      internalID: -5010037958909602554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_5
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 1217
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c2ac9b7308633a0800000000000000
+      internalID: -6686015619956331377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_6
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 917
+        width: 86
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ffb3ba5076153a0800000000000000
+      internalID: -6678443498368401528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_7
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 915
+        width: 148
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bd6bc74fe7f60a70800000000000000
+      internalID: 8792987929561230773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_8
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 1169
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d4b4574be4d9b70800000000000000
+      internalID: 8907362174977658112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_9
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 1185
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b015b9c198ee0c10800000000000000
+      internalID: 2021808995587920048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_10
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 1136
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353efa5075e8ba910800000000000000
+      internalID: 1849728576374432595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_11
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 1148
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21577c939afb4a1a0800000000000000
+      internalID: -6799098803882855150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_12
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 1120
+        width: 47
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7d67df2e85dd8c00800000000000000
+      internalID: 904613906836057470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_13
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1144
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea4ce53ff40aaf840800000000000000
+      internalID: 5258691780154410158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_14
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 1129
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bfc39d800e5aecd0800000000000000
+      internalID: -2528104884346826827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_15
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 1091
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e94fd432bd80f20800000000000000
+      internalID: 3389199664274513473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_16
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 1100
+        width: 38
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b6490b35779f570800000000000000
+      internalID: 8500956972967029542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_17
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 1114
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9adeb4d45a699a1a0800000000000000
+      internalID: -6797736525828461143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_18
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 819
+        width: 138
+        height: 282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27848d68b2dd87d50800000000000000
+      internalID: 6735376421748230258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_19
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 1091
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c984bce5fa6b16460800000000000000
+      internalID: 7233263340859639964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_20
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1030
+        width: 25
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0540a4643c64b9d20800000000000000
+      internalID: 3286298157608731728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_21
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 955
+        width: 47
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d767306076fe3ba80800000000000000
+      internalID: -8452148849882728835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_22
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 807
+        width: 152
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4242b3f5e540ab050800000000000000
+      internalID: 5816966672073565220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_23
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 1056
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe28e39971142f30800000000000000
+      internalID: 4549780737421225718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_24
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 1050
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4962d96d495b5a4a0800000000000000
+      internalID: -6582655629471701356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_25
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 664
+        width: 240
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 220eab6b95af29c10800000000000000
+      internalID: 2058983242886471714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_26
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 1010
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c51b0ce36ee02d0800000000000000
+      internalID: -3310455518875525991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_27
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 674
+        width: 156
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea7e442ed78288730800000000000000
+      internalID: 4001492790050875310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_28
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 1014
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84f7010044454e630800000000000000
+      internalID: 3955379023773728584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_29
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 987
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9e2d24c0d38488b0800000000000000
+      internalID: -5150847141137273187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_30
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 988
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5fbd022313dbd6b0800000000000000
+      internalID: -5270386859777867940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_31
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 674
+        width: 204
+        height: 298
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb3fb0f71178efc0800000000000000
+      internalID: -3465395565624345659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_32
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 925
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e2f45f542fb9a10800000000000000
+      internalID: 1917392448658550362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_33
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 867
+        width: 65
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d9eab6d2e2c6950800000000000000
+      internalID: 6443575939475348798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_34
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 897
+        width: 37
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65376dba70bceb9f0800000000000000
+      internalID: -450699678882303146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_35
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 907
+        width: 21
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7958036df90ee19d0800000000000000
+      internalID: -2801554941079943785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_36
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 891
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb837e17816827b90800000000000000
+      internalID: -7245581410937390916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_37
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 659
+        width: 156
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b89e3b444e125360800000000000000
+      internalID: 7156816036514142392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_38
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 850
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a1ad55e0dcae7c0800000000000000
+      internalID: -4041192254158005684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_39
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 626
+        width: 123
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd198976acddc3c90800000000000000
+      internalID: -7188627043798969892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_40
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 596
+        width: 189
+        height: 285
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f7bab48022c10b0800000000000000
+      internalID: -5756688804661723381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_41
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 803
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91ef0f6135332840800000000000000
+      internalID: 5198056881348665754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_42
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 789
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df811e7aa143df370800000000000000
+      internalID: 8357893772559849725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_43
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 825
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02360a654c1e9d230800000000000000
+      internalID: 3664208005225800480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_44
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 813
+        width: 66
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6f68dd06525f5b0800000000000000
+      internalID: -5335317085586786628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_45
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 738
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9542b138e76410c50800000000000000
+      internalID: 6629657635645498457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_46
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 730
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54649895ebc0d86b0800000000000000
+      internalID: -5292559975404976571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_47
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 710
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 332e14bfeed22e7d0800000000000000
+      internalID: -2890697506377571789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_48
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 712
+        width: 69
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b82d9ea1b150e140800000000000000
+      internalID: 4746883830829099185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_49
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 730
+        width: 33
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e6978e502af8fc80800000000000000
+      internalID: -8288600097243556119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_50
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 720
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e15d6096d6672bd0800000000000000
+      internalID: -2655040383579500059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_51
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 753
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5275fe6dcaf0e940800000000000000
+      internalID: 5323530519788745311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_52
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 727
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0304a84a7dad960800000000000000
+      internalID: 7627646020599427308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_53
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 740
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4196e23c9c9be20f0800000000000000
+      internalID: -1139769379463993068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_54
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 718
+        width: 35
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c01433d8f0c0260800000000000000
+      internalID: 7065039014562171909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_55
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1169
+        height: 676
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01eca97a4cbf1d0f0800000000000000
+      internalID: -1093816412430217712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_56
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 578
+        width: 47
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6529932d6940cdf0800000000000000
+      internalID: -162048853487835796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_57
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 710
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fca785ac35fdc7f0800000000000000
+      internalID: -590546335291691783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_58
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 608
+        width: 99
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c8cd347ff5ea40e0800000000000000
+      internalID: -2284760975607478073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_59
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 708
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3442a8a440821b40800000000000000
+      internalID: 5409527134800725054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_60
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 704
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0619d17b7f7c0920800000000000000
+      internalID: 2957879223443330574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_61
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 676
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b223dfb98bacc5950800000000000000
+      internalID: 6439244461472821803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_62
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 680
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dacb0c6c751cd7e70800000000000000
+      internalID: 9114653803608587437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_63
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 698
+        width: 13
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0702cb0c580be8840800000000000000
+      internalID: 5228310305934418032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_64
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 662
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e31c1020f27d37ca0800000000000000
+      internalID: -6020231679967116994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_65
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 680
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4102e8974202c9c0800000000000000
+      internalID: -3908559020073287348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_66
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 658
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ac99b4e4bbaa51b0800000000000000
+      internalID: -5667028387672515419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_67
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 580
+        width: 86
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e39907dbc1929360800000000000000
+      internalID: 7174957461026739177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_68
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 584
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500fb3b976bbac330800000000000000
+      internalID: 3732001294890299397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_69
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 369
+        width: 73
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a4c59ee4a1f922a0800000000000000
+      internalID: -6761607674840365916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_70
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 529
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b7c735784f3ae20800000000000000
+      internalID: 3360798609006951309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_71
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 481
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4defdba11ef3aee00800000000000000
+      internalID: 1074741697130135252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_72
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 466
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c044bc2d338d71f70800000000000000
+      internalID: 9158026084372661260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_73
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 457
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd984a58ff4f71c0800000000000000
+      internalID: -4503793174262014526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_74
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 465
+        width: 53
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5d466412381c200800000000000000
+      internalID: 198584037519185355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_75
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 385
+        width: 48
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 462af9640b9efcad0800000000000000
+      internalID: -2679666309953772956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_76
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 383
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd554302a27a8ccc0800000000000000
+      internalID: -3690516095259355685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_77
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 377
+        width: 44
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e40b063bf93fb0d0800000000000000
+      internalID: -3404939042162539288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_78
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 351
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac9ce04e9dc47dd40800000000000000
+      internalID: 5609036359631030730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_79
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 343
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500eace5d15d59f40800000000000000
+      internalID: 5734724022647316485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_80
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 255
+        width: 80
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 158956c988eeabde0800000000000000
+      internalID: -1316477670545581999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_81
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 328
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0cf61682de5a28d0800000000000000
+      internalID: -2870377554209473525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_82
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 319
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f1272b06db7a9fa0800000000000000
+      internalID: -5793181811418390026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_83
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 324
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9031c4114e958040800000000000000
+      internalID: 4649296192688173214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_84
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 304
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb764b606b07bf60800000000000000
+      internalID: 8049915367692598215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_85
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 326
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b42bc88b63abc2a50800000000000000
+      internalID: 6497773106576011851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_86
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 316
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8f44e22e3040200800000000000000
+      internalID: 145245357956462834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_87
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 296
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2903fca1a170e12a0800000000000000
+      internalID: -6764961781563576174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_88
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 224
+        width: 82
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc88daadbaae49370800000000000000
+      internalID: 8328539634744002763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_89
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 246
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a1e3ceeabd7f9200800000000000000
+      internalID: 189007951196053929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_90
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 234
+        width: 41
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83905297b3a15e500800000000000000
+      internalID: 424774582594242872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_91
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 230
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a5efa30232ab6250800000000000000
+      internalID: 5939018869312054692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_92
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 226
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 901a69769940b8c10800000000000000
+      internalID: 2056742711739195657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_93
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 192
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca50e7f95bebdba0800000000000000
+      internalID: -6062993701680948539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_94
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 135
+        width: 86
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e83df40e4e6d1380800000000000000
+      internalID: -8998915199046174491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_95
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 176
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab79013b1c57df60800000000000000
+      internalID: 8059011330059369385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_96
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 115
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1190f91b3eeb05610800000000000000
+      internalID: 1607994952118110481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_97
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 113
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d24778b0b6ab690800000000000000
+      internalID: -7585632925090828975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_98
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 73
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e19f05669e6ec10800000000000000
+      internalID: 2082608503359872616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_99
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 65
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 898221c9c66985910800000000000000
+      internalID: 1826375042117806232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EndlessAssault_100
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 0
+        width: 56
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64bedfa7326762410800000000000000
+      internalID: 1451977824632957766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EndlessAssault_0: 4021402795771064603
+      EndlessAssault_1: -4075720518933748551
+      EndlessAssault_10: 1849728576374432595
+      EndlessAssault_100: 1451977824632957766
+      EndlessAssault_11: -6799098803882855150
+      EndlessAssault_12: 904613906836057470
+      EndlessAssault_13: 5258691780154410158
+      EndlessAssault_14: -2528104884346826827
+      EndlessAssault_15: 3389199664274513473
+      EndlessAssault_16: 8500956972967029542
+      EndlessAssault_17: -6797736525828461143
+      EndlessAssault_18: 6735376421748230258
+      EndlessAssault_19: 7233263340859639964
+      EndlessAssault_2: -8613219987160574313
+      EndlessAssault_20: 3286298157608731728
+      EndlessAssault_21: -8452148849882728835
+      EndlessAssault_22: 5816966672073565220
+      EndlessAssault_23: 4549780737421225718
+      EndlessAssault_24: -6582655629471701356
+      EndlessAssault_25: 2058983242886471714
+      EndlessAssault_26: -3310455518875525991
+      EndlessAssault_27: 4001492790050875310
+      EndlessAssault_28: 3955379023773728584
+      EndlessAssault_29: -5150847141137273187
+      EndlessAssault_3: 1660686249728361694
+      EndlessAssault_30: -5270386859777867940
+      EndlessAssault_31: -3465395565624345659
+      EndlessAssault_32: 1917392448658550362
+      EndlessAssault_33: 6443575939475348798
+      EndlessAssault_34: -450699678882303146
+      EndlessAssault_35: -2801554941079943785
+      EndlessAssault_36: -7245581410937390916
+      EndlessAssault_37: 7156816036514142392
+      EndlessAssault_38: -4041192254158005684
+      EndlessAssault_39: -7188627043798969892
+      EndlessAssault_4: -5010037958909602554
+      EndlessAssault_40: -5756688804661723381
+      EndlessAssault_41: 5198056881348665754
+      EndlessAssault_42: 8357893772559849725
+      EndlessAssault_43: 3664208005225800480
+      EndlessAssault_44: -5335317085586786628
+      EndlessAssault_45: 6629657635645498457
+      EndlessAssault_46: -5292559975404976571
+      EndlessAssault_47: -2890697506377571789
+      EndlessAssault_48: 4746883830829099185
+      EndlessAssault_49: -8288600097243556119
+      EndlessAssault_5: -6686015619956331377
+      EndlessAssault_50: -2655040383579500059
+      EndlessAssault_51: 5323530519788745311
+      EndlessAssault_52: 7627646020599427308
+      EndlessAssault_53: -1139769379463993068
+      EndlessAssault_54: 7065039014562171909
+      EndlessAssault_55: -1093816412430217712
+      EndlessAssault_56: -162048853487835796
+      EndlessAssault_57: -590546335291691783
+      EndlessAssault_58: -2284760975607478073
+      EndlessAssault_59: 5409527134800725054
+      EndlessAssault_6: -6678443498368401528
+      EndlessAssault_60: 2957879223443330574
+      EndlessAssault_61: 6439244461472821803
+      EndlessAssault_62: 9114653803608587437
+      EndlessAssault_63: 5228310305934418032
+      EndlessAssault_64: -6020231679967116994
+      EndlessAssault_65: -3908559020073287348
+      EndlessAssault_66: -5667028387672515419
+      EndlessAssault_67: 7174957461026739177
+      EndlessAssault_68: 3732001294890299397
+      EndlessAssault_69: -6761607674840365916
+      EndlessAssault_7: 8792987929561230773
+      EndlessAssault_70: 3360798609006951309
+      EndlessAssault_71: 1074741697130135252
+      EndlessAssault_72: 9158026084372661260
+      EndlessAssault_73: -4503793174262014526
+      EndlessAssault_74: 198584037519185355
+      EndlessAssault_75: -2679666309953772956
+      EndlessAssault_76: -3690516095259355685
+      EndlessAssault_77: -3404939042162539288
+      EndlessAssault_78: 5609036359631030730
+      EndlessAssault_79: 5734724022647316485
+      EndlessAssault_8: 8907362174977658112
+      EndlessAssault_80: -1316477670545581999
+      EndlessAssault_81: -2870377554209473525
+      EndlessAssault_82: -5793181811418390026
+      EndlessAssault_83: 4649296192688173214
+      EndlessAssault_84: 8049915367692598215
+      EndlessAssault_85: 6497773106576011851
+      EndlessAssault_86: 145245357956462834
+      EndlessAssault_87: -6764961781563576174
+      EndlessAssault_88: 8328539634744002763
+      EndlessAssault_89: 189007951196053929
+      EndlessAssault_9: 2021808995587920048
+      EndlessAssault_90: 424774582594242872
+      EndlessAssault_91: 5939018869312054692
+      EndlessAssault_92: 2056742711739195657
+      EndlessAssault_93: -6062993701680948539
+      EndlessAssault_94: -8998915199046174491
+      EndlessAssault_95: 8059011330059369385
+      EndlessAssault_96: 1607994952118110481
+      EndlessAssault_97: -7585632925090828975
+      EndlessAssault_98: 2082608503359872616
+      EndlessAssault_99: 1826375042117806232
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

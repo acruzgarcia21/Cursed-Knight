@@ -17,7 +17,7 @@ MonoBehaviour:
   cardID: second_wind
   cardType: 2
   targetType: 3
-  cardSprite: {fileID: 0}
+  cardSprite: {fileID: 21300000, guid: cc5ddcf703aebdc43922ff86bebbd188, type: 3}
   cardEnergyCost: 2
   cardCorruptionGain: 0
   cardsToDraw: 0

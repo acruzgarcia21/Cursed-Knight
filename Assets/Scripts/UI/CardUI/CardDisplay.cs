@@ -25,6 +25,12 @@ public class CardDisplay : MonoBehaviour
     [SerializeField] private Sprite utilityCardFrame;
     [SerializeField] private Sprite powerCardFrame;
 
+    [SerializeField] private Image cardBackground;
+    [SerializeField] private Sprite attackBackground;
+    [SerializeField] private Sprite defenseBackground;
+    [SerializeField] private Sprite utilityBackground;
+    [SerializeField] private Sprite powerBackground;
+
     private DisplayState _displayState = DisplayState.Current;
 
     private enum DisplayState
@@ -80,7 +86,20 @@ public class CardDisplay : MonoBehaviour
             };
         }
 
+        if (cardBackground != null)
+        {
+            cardBackground.sprite = cardData.cardType switch
+            {
+                Card.CardType.Attack => attackBackground,
+                Card.CardType.Defense => defenseBackground,
+                Card.CardType.Utility => utilityBackground,
+                Card.CardType.Power => powerBackground,
+                _ => cardBackground.sprite
+            };
+        }
+
         cardArt.sprite = cardData.cardSprite;
+        cardArt.enabled = cardData.cardSprite != null;
     }
 
     private string GetCardDescription(Card cardData, bool isUpgraded)

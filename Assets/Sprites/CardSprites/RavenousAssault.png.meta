@@ -1,0 +1,1159 @@
+fileFormatVersion: 2
+guid: c5cf12dee10475a44b4fc9f8f22fa368
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8877531981893280280
+    second: RavenousAssault_0
+  - first:
+      213: -1769354214174838696
+    second: RavenousAssault_1
+  - first:
+      213: -8089166291782770658
+    second: RavenousAssault_2
+  - first:
+      213: -772244844099634888
+    second: RavenousAssault_3
+  - first:
+      213: -6299024673002725789
+    second: RavenousAssault_4
+  - first:
+      213: -710628860222890420
+    second: RavenousAssault_5
+  - first:
+      213: -1403412392294330250
+    second: RavenousAssault_6
+  - first:
+      213: -3115619660954602301
+    second: RavenousAssault_7
+  - first:
+      213: 6408491711990700408
+    second: RavenousAssault_8
+  - first:
+      213: -6897816803281318523
+    second: RavenousAssault_9
+  - first:
+      213: 3993707598174201698
+    second: RavenousAssault_10
+  - first:
+      213: -7456386599350263006
+    second: RavenousAssault_11
+  - first:
+      213: -1460240024525856962
+    second: RavenousAssault_12
+  - first:
+      213: 3600432240158523052
+    second: RavenousAssault_13
+  - first:
+      213: 3005440006942569338
+    second: RavenousAssault_14
+  - first:
+      213: -5949824610530779166
+    second: RavenousAssault_15
+  - first:
+      213: 7137667900842847398
+    second: RavenousAssault_16
+  - first:
+      213: 6427620361933436367
+    second: RavenousAssault_17
+  - first:
+      213: -7114819784148638144
+    second: RavenousAssault_18
+  - first:
+      213: 8689529837374869593
+    second: RavenousAssault_19
+  - first:
+      213: 5366132375593524933
+    second: RavenousAssault_20
+  - first:
+      213: 9154162141853346192
+    second: RavenousAssault_21
+  - first:
+      213: -3792983308845722758
+    second: RavenousAssault_22
+  - first:
+      213: -8201934714205431398
+    second: RavenousAssault_23
+  - first:
+      213: 4666402104174364584
+    second: RavenousAssault_24
+  - first:
+      213: -7327589837406778296
+    second: RavenousAssault_25
+  - first:
+      213: -8284418618612746351
+    second: RavenousAssault_26
+  - first:
+      213: 6927316574070527121
+    second: RavenousAssault_27
+  - first:
+      213: -1968018619225147822
+    second: RavenousAssault_28
+  - first:
+      213: -6380777899877706994
+    second: RavenousAssault_29
+  - first:
+      213: 2654329199812479827
+    second: RavenousAssault_30
+  - first:
+      213: 7382741685878268580
+    second: RavenousAssault_31
+  - first:
+      213: 4200484070138839652
+    second: RavenousAssault_32
+  - first:
+      213: -6903683904574389473
+    second: RavenousAssault_33
+  - first:
+      213: -722647565145562606
+    second: RavenousAssault_34
+  - first:
+      213: -8356647026912580520
+    second: RavenousAssault_35
+  - first:
+      213: 4087745449486583586
+    second: RavenousAssault_36
+  - first:
+      213: -8038901010467676405
+    second: RavenousAssault_37
+  - first:
+      213: 3785083771509601533
+    second: RavenousAssault_38
+  - first:
+      213: -8928640382764943491
+    second: RavenousAssault_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RavenousAssault_0
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 1003
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8122be66d44533b70800000000000000
+      internalID: 8877531981893280280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_1
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 991
+        width: 47
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850b44677bdf177e0800000000000000
+      internalID: -1769354214174838696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_2
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 1017
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e106939ad128dbf80800000000000000
+      internalID: -8089166291782770658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_3
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 961
+        width: 65
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83970d3e76f6845f0800000000000000
+      internalID: -772244844099634888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_4
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 975
+        width: 41
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e504efe6e5598a0800000000000000
+      internalID: -6299024673002725789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_5
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 1010
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e164311d65326f0800000000000000
+      internalID: -710628860222890420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_6
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 989
+        width: 47
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6705ae36dd3168ce0800000000000000
+      internalID: -1403412392294330250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_7
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 997
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4f395fc6813c4d0800000000000000
+      internalID: -3115619660954602301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_8
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 989
+        width: 27
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8799d3722498fe850800000000000000
+      internalID: 6408491711990700408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_9
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 977
+        width: 37
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d42b2e9280640a0800000000000000
+      internalID: -6897816803281318523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_10
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 989
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 267a3f5a6ef7c6730800000000000000
+      internalID: 3993707598174201698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_11
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 982
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223aebdb4e7958890800000000000000
+      internalID: -7456386599350263006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_12
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 989
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f14533f6f2cbbe0800000000000000
+      internalID: -1460240024525856962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_13
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 991
+        width: 43
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cae3388eb0e47f130800000000000000
+      internalID: 3600432240158523052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1515
+        height: 992
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a733f8743c775b920800000000000000
+      internalID: 3005440006942569338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_15
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 977
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef9f6d4a0afd6da0800000000000000
+      internalID: -5949824610530779166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_16
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 975
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac227a83271e0360800000000000000
+      internalID: 7137667900842847398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_17
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 982
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc53c180aae733950800000000000000
+      internalID: 6427620361933436367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_18
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 979
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04626ec2a15134d90800000000000000
+      internalID: -7114819784148638144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_19
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 977
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95013e51959679870800000000000000
+      internalID: 8689529837374869593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_20
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 931
+        width: 15
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce99f0f6f4587a40800000000000000
+      internalID: 5366132375593524933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_21
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 951
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0996f7997fd1a0f70800000000000000
+      internalID: 9154162141853346192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_22
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 958
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a73d345d6cd9c5bc0800000000000000
+      internalID: -3792983308845722758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_23
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 959
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9917d845dfdc2e80800000000000000
+      internalID: -8201934714205431398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_24
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 947
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a7c2767df362c040800000000000000
+      internalID: 4666402104174364584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_25
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 919
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c4b99bddb2f4a90800000000000000
+      internalID: -7327589837406778296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_26
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 935
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19774fab825d70d80800000000000000
+      internalID: -8284418618612746351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_27
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 917
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 194562cb8b5c22060800000000000000
+      internalID: 6927316574070527121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_28
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 909
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256fab92e7130b4e0800000000000000
+      internalID: -1968018619225147822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_29
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 915
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e03502f8e4ce277a0800000000000000
+      internalID: -6380777899877706994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_30
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 911
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b05cf085216d420800000000000000
+      internalID: 2654329199812479827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_31
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 77
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a22e37a274c47660800000000000000
+      internalID: 7382741685878268580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_32
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 77
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4620055b10e1b4a30800000000000000
+      internalID: 4200484070138839652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_33
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 53
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f13034ae0103130a0800000000000000
+      internalID: -6903683904574389473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_34
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 47
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 212a2b54ed3a8f5f0800000000000000
+      internalID: -722647565145562606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_35
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 33
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c2d8fedc9370c80800000000000000
+      internalID: -8356647026912580520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_36
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 37
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2270ed814d69ab830800000000000000
+      internalID: 4087745449486583586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_37
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 39
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f9b867f16107090800000000000000
+      internalID: -8038901010467676405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_38
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 45
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df4fcedc2a1578430800000000000000
+      internalID: 3785083771509601533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RavenousAssault_39
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 2
+        width: 28
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d77761ab0e8171480800000000000000
+      internalID: -8928640382764943491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RavenousAssault_0: 8877531981893280280
+      RavenousAssault_1: -1769354214174838696
+      RavenousAssault_10: 3993707598174201698
+      RavenousAssault_11: -7456386599350263006
+      RavenousAssault_12: -1460240024525856962
+      RavenousAssault_13: 3600432240158523052
+      RavenousAssault_14: 3005440006942569338
+      RavenousAssault_15: -5949824610530779166
+      RavenousAssault_16: 7137667900842847398
+      RavenousAssault_17: 6427620361933436367
+      RavenousAssault_18: -7114819784148638144
+      RavenousAssault_19: 8689529837374869593
+      RavenousAssault_2: -8089166291782770658
+      RavenousAssault_20: 5366132375593524933
+      RavenousAssault_21: 9154162141853346192
+      RavenousAssault_22: -3792983308845722758
+      RavenousAssault_23: -8201934714205431398
+      RavenousAssault_24: 4666402104174364584
+      RavenousAssault_25: -7327589837406778296
+      RavenousAssault_26: -8284418618612746351
+      RavenousAssault_27: 6927316574070527121
+      RavenousAssault_28: -1968018619225147822
+      RavenousAssault_29: -6380777899877706994
+      RavenousAssault_3: -772244844099634888
+      RavenousAssault_30: 2654329199812479827
+      RavenousAssault_31: 7382741685878268580
+      RavenousAssault_32: 4200484070138839652
+      RavenousAssault_33: -6903683904574389473
+      RavenousAssault_34: -722647565145562606
+      RavenousAssault_35: -8356647026912580520
+      RavenousAssault_36: 4087745449486583586
+      RavenousAssault_37: -8038901010467676405
+      RavenousAssault_38: 3785083771509601533
+      RavenousAssault_39: -8928640382764943491
+      RavenousAssault_4: -6299024673002725789
+      RavenousAssault_5: -710628860222890420
+      RavenousAssault_6: -1403412392294330250
+      RavenousAssault_7: -3115619660954602301
+      RavenousAssault_8: 6408491711990700408
+      RavenousAssault_9: -6897816803281318523
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -17,7 +17,7 @@ MonoBehaviour:
   cardID: soul_reaver
   cardType: 0
   targetType: 0
-  cardSprite: {fileID: 0}
+  cardSprite: {fileID: 21300000, guid: 077d48ca72fde0043bc12eea98702348, type: 3}
   cardEnergyCost: 2
   cardCorruptionGain: 0
   cardsToDraw: 0

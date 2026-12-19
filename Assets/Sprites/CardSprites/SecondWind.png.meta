@@ -1,0 +1,1757 @@
+fileFormatVersion: 2
+guid: cc5ddcf703aebdc43922ff86bebbd188
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4440232420012255624
+    second: SecondWind_0
+  - first:
+      213: -6494305069808026761
+    second: SecondWind_1
+  - first:
+      213: 7413630632769950730
+    second: SecondWind_2
+  - first:
+      213: -4407806709418438209
+    second: SecondWind_3
+  - first:
+      213: 4394652709851583215
+    second: SecondWind_4
+  - first:
+      213: -3293614134570215869
+    second: SecondWind_5
+  - first:
+      213: -8410778966409653877
+    second: SecondWind_6
+  - first:
+      213: -3174806542175224159
+    second: SecondWind_7
+  - first:
+      213: -4851073909186623024
+    second: SecondWind_8
+  - first:
+      213: 9108882034179236557
+    second: SecondWind_9
+  - first:
+      213: 2071103212710299885
+    second: SecondWind_10
+  - first:
+      213: -610926731523583159
+    second: SecondWind_11
+  - first:
+      213: -2869088112111548100
+    second: SecondWind_12
+  - first:
+      213: 2903953454988148634
+    second: SecondWind_13
+  - first:
+      213: 7567732044515301974
+    second: SecondWind_14
+  - first:
+      213: -159920556060646826
+    second: SecondWind_15
+  - first:
+      213: 5268446540087167174
+    second: SecondWind_16
+  - first:
+      213: 7835890514235303604
+    second: SecondWind_17
+  - first:
+      213: 8007015786799533169
+    second: SecondWind_18
+  - first:
+      213: 49954095618753737
+    second: SecondWind_19
+  - first:
+      213: -2255918143807053121
+    second: SecondWind_20
+  - first:
+      213: -242635509287993583
+    second: SecondWind_21
+  - first:
+      213: 4614637777838030299
+    second: SecondWind_22
+  - first:
+      213: 4558685717186866304
+    second: SecondWind_23
+  - first:
+      213: 2117478138877399107
+    second: SecondWind_24
+  - first:
+      213: 2358231831245499438
+    second: SecondWind_25
+  - first:
+      213: -5680272702070305528
+    second: SecondWind_26
+  - first:
+      213: -3863760550940155055
+    second: SecondWind_27
+  - first:
+      213: 8618285579660753913
+    second: SecondWind_28
+  - first:
+      213: 2433230721730714764
+    second: SecondWind_29
+  - first:
+      213: 6692703683640949053
+    second: SecondWind_30
+  - first:
+      213: -3761021779119321885
+    second: SecondWind_31
+  - first:
+      213: 2154775913447113819
+    second: SecondWind_32
+  - first:
+      213: 8997875759788766990
+    second: SecondWind_33
+  - first:
+      213: 4071410950126551140
+    second: SecondWind_34
+  - first:
+      213: 347738938245296209
+    second: SecondWind_35
+  - first:
+      213: -6170436186361768377
+    second: SecondWind_36
+  - first:
+      213: -4728086781231653438
+    second: SecondWind_37
+  - first:
+      213: 2890510752157117239
+    second: SecondWind_38
+  - first:
+      213: 5969095124531688395
+    second: SecondWind_39
+  - first:
+      213: 976208135541498907
+    second: SecondWind_40
+  - first:
+      213: -6742834803314574532
+    second: SecondWind_41
+  - first:
+      213: 6860079636683053956
+    second: SecondWind_42
+  - first:
+      213: -7180513759021023195
+    second: SecondWind_43
+  - first:
+      213: -5413226465802658687
+    second: SecondWind_44
+  - first:
+      213: -8389842341455733389
+    second: SecondWind_45
+  - first:
+      213: -2567039572836400127
+    second: SecondWind_46
+  - first:
+      213: -1908395152417582216
+    second: SecondWind_47
+  - first:
+      213: 5172216224700408220
+    second: SecondWind_48
+  - first:
+      213: -4764430513465232996
+    second: SecondWind_49
+  - first:
+      213: -1286399972132705823
+    second: SecondWind_50
+  - first:
+      213: 3660559955678295571
+    second: SecondWind_51
+  - first:
+      213: 1168453851074384833
+    second: SecondWind_52
+  - first:
+      213: -7621920938115191532
+    second: SecondWind_53
+  - first:
+      213: 5866556902846898496
+    second: SecondWind_54
+  - first:
+      213: -8539796773152131995
+    second: SecondWind_55
+  - first:
+      213: -5443186630009488836
+    second: SecondWind_56
+  - first:
+      213: -6307435907048461483
+    second: SecondWind_57
+  - first:
+      213: -8333837132451260728
+    second: SecondWind_58
+  - first:
+      213: 6055922708157059270
+    second: SecondWind_59
+  - first:
+      213: -8626762760602400026
+    second: SecondWind_60
+  - first:
+      213: 3796427256490777922
+    second: SecondWind_61
+  - first:
+      213: -5686117139398564662
+    second: SecondWind_62
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SecondWind_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 710
+        width: 233
+        height: 442
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8761ffca3202162c0800000000000000
+      internalID: -4440232420012255624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_1
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 1001
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77bf21382f79fd5a0800000000000000
+      internalID: -6494305069808026761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_2
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 1018
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a04153a08c182e660800000000000000
+      internalID: 7413630632769950730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_3
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 1003
+        width: 55
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb1d78eb62354d2c0800000000000000
+      internalID: -4407806709418438209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_4
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1054
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe259e11b51fcfc30800000000000000
+      internalID: 4394652709851583215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_5
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 372
+        width: 861
+        height: 764
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3469cb9156bba42d0800000000000000
+      internalID: -3293614134570215869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_6
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1093
+        width: 39
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8153de9719e64b80800000000000000
+      internalID: -8410778966409653877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_7
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 1072
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ae3f0f4542d0f3d0800000000000000
+      internalID: -3174806542175224159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_8
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 1093
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d904cf4bf58dacb0800000000000000
+      internalID: -4851073909186623024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_9
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 1024
+        width: 55
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc2e03cf2ff396e70800000000000000
+      internalID: 9108882034179236557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_10
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 1006
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de884c616690ebc10800000000000000
+      internalID: 2071103212710299885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_11
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 914
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9431fbfdf5d8587f0800000000000000
+      internalID: -610926731523583159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_12
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 935
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c398b482093fe28d0800000000000000
+      internalID: -2869088112111548100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_13
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 941
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f36d0184aec4820800000000000000
+      internalID: 2903953454988148634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_14
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 967
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65adcace23cf50960800000000000000
+      internalID: 7567732044515301974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_15
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 967
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 652e8bff919d7cdf0800000000000000
+      internalID: -159920556060646826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_16
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 922
+        width: 43
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c8080cf6384d1940800000000000000
+      internalID: 5268446540087167174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_17
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 801
+        width: 159
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b629d708ecaebc60800000000000000
+      internalID: 7835890514235303604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_18
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 955
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17c81236f62ae1f60800000000000000
+      internalID: 8007015786799533169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_19
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 931
+        width: 53
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c48e6c3cf871b000800000000000000
+      internalID: 49954095618753737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_20
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 799
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2a50c866e51b0e0800000000000000
+      internalID: -2255918143807053121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_21
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 783
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f3ef23a4cf1acf0800000000000000
+      internalID: -242635509287993583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_22
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 741
+        width: 71
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd322b0c9c7a0040800000000000000
+      internalID: 4614637777838030299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_23
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 703
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08ce19fb184b34f30800000000000000
+      internalID: 4558685717186866304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_24
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 669
+        width: 126
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340517ff52bc26d10800000000000000
+      internalID: 2117478138877399107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_25
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 676
+        width: 53
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c28672b5f1ab020800000000000000
+      internalID: 2358231831245499438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_26
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 677
+        width: 29
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d40c5a21e9b21b0800000000000000
+      internalID: -5680272702070305528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_27
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 685
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1536b00004a216ac0800000000000000
+      internalID: -3863760550940155055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_28
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 686
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fbfc84b21d4a9770800000000000000
+      internalID: 8618285579660753913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_29
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 675
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8c9359137294c120800000000000000
+      internalID: 2433230721730714764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_30
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 0
+        width: 1177
+        height: 683
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d39fd527a8241ec50800000000000000
+      internalID: 6692703683640949053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_31
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 663
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ecc51f5e9a2ecbc0800000000000000
+      internalID: -3761021779119321885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_32
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 675
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b54459bd64d47ed10800000000000000
+      internalID: 2154775913447113819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_33
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 669
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07be4ba450eedc70800000000000000
+      internalID: 8997875759788766990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_34
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 513
+        width: 115
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 460cde810be808830800000000000000
+      internalID: 4071410950126551140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_35
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 637
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 150bea0d8ba63d400800000000000000
+      internalID: 347738938245296209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_36
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 584
+        width: 39
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 746d0ba1bf43e5aa0800000000000000
+      internalID: -6170436186361768377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_37
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 588
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd97797f16726eb0800000000000000
+      internalID: -4728086781231653438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_38
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 423
+        width: 89
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73ba5c9e6382d1820800000000000000
+      internalID: 2890510752157117239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_39
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 485
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc33a30e36c76d250800000000000000
+      internalID: 5969095124531688395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_40
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 491
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b142cc980203c8d00800000000000000
+      internalID: 976208135541498907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_41
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 491
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b3b41b873ac62a0800000000000000
+      internalID: -6742834803314574532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_42
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 461
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48b52635516e33f50800000000000000
+      internalID: 6860079636683053956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_43
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 475
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5204fb8b7c0b95c90800000000000000
+      internalID: -7180513759021023195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_44
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 453
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18cd619b53b50e4b0800000000000000
+      internalID: -5413226465802658687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_45
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 380
+        width: 25
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ddffb77da419b80800000000000000
+      internalID: -8389842341455733389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_46
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 427
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10447b8fb1b006cd0800000000000000
+      internalID: -2567039572836400127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_47
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 416
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 873921158b40485e0800000000000000
+      internalID: -1908395152417582216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_48
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 403
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91a7c6b04767c740800000000000000
+      internalID: 5172216224700408220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_49
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 347
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c917fd7e0b751edb0800000000000000
+      internalID: -4764430513465232996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_50
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 204
+        width: 37
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e925fd7a0ac52ee0800000000000000
+      internalID: -1286399972132705823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_51
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 167
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 316793d92ebecc230800000000000000
+      internalID: 3660559955678295571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_52
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 175
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c3d9b9369e273010800000000000000
+      internalID: 1168453851074384833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_53
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 74
+        width: 101
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41d28891a4f793690800000000000000
+      internalID: -7621920938115191532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_54
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 70
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0412ec8bb623a6150800000000000000
+      internalID: 5866556902846898496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_55
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 80
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5647d32a41c8c7980800000000000000
+      internalID: -8539796773152131995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_56
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 72
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3af028699ae574b0800000000000000
+      internalID: -5443186630009488836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_57
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 48
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b25d4f57c7778a0800000000000000
+      internalID: -6307435907048461483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_58
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 17
+        width: 63
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c658485843485c80800000000000000
+      internalID: -8333837132451260728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_59
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 48
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c05cee0e95fa0450800000000000000
+      internalID: 6055922708157059270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_60
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 33
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eac9bcc9f4974880800000000000000
+      internalID: -8626762760602400026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_61
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 21
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d5eb6b97e9fa430800000000000000
+      internalID: 3796427256490777922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecondWind_62
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 17
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac463ea869ad611b0800000000000000
+      internalID: -5686117139398564662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SecondWind_0: -4440232420012255624
+      SecondWind_1: -6494305069808026761
+      SecondWind_10: 2071103212710299885
+      SecondWind_11: -610926731523583159
+      SecondWind_12: -2869088112111548100
+      SecondWind_13: 2903953454988148634
+      SecondWind_14: 7567732044515301974
+      SecondWind_15: -159920556060646826
+      SecondWind_16: 5268446540087167174
+      SecondWind_17: 7835890514235303604
+      SecondWind_18: 8007015786799533169
+      SecondWind_19: 49954095618753737
+      SecondWind_2: 7413630632769950730
+      SecondWind_20: -2255918143807053121
+      SecondWind_21: -242635509287993583
+      SecondWind_22: 4614637777838030299
+      SecondWind_23: 4558685717186866304
+      SecondWind_24: 2117478138877399107
+      SecondWind_25: 2358231831245499438
+      SecondWind_26: -5680272702070305528
+      SecondWind_27: -3863760550940155055
+      SecondWind_28: 8618285579660753913
+      SecondWind_29: 2433230721730714764
+      SecondWind_3: -4407806709418438209
+      SecondWind_30: 6692703683640949053
+      SecondWind_31: -3761021779119321885
+      SecondWind_32: 2154775913447113819
+      SecondWind_33: 8997875759788766990
+      SecondWind_34: 4071410950126551140
+      SecondWind_35: 347738938245296209
+      SecondWind_36: -6170436186361768377
+      SecondWind_37: -4728086781231653438
+      SecondWind_38: 2890510752157117239
+      SecondWind_39: 5969095124531688395
+      SecondWind_4: 4394652709851583215
+      SecondWind_40: 976208135541498907
+      SecondWind_41: -6742834803314574532
+      SecondWind_42: 6860079636683053956
+      SecondWind_43: -7180513759021023195
+      SecondWind_44: -5413226465802658687
+      SecondWind_45: -8389842341455733389
+      SecondWind_46: -2567039572836400127
+      SecondWind_47: -1908395152417582216
+      SecondWind_48: 5172216224700408220
+      SecondWind_49: -4764430513465232996
+      SecondWind_5: -3293614134570215869
+      SecondWind_50: -1286399972132705823
+      SecondWind_51: 3660559955678295571
+      SecondWind_52: 1168453851074384833
+      SecondWind_53: -7621920938115191532
+      SecondWind_54: 5866556902846898496
+      SecondWind_55: -8539796773152131995
+      SecondWind_56: -5443186630009488836
+      SecondWind_57: -6307435907048461483
+      SecondWind_58: -8333837132451260728
+      SecondWind_59: 6055922708157059270
+      SecondWind_6: -8410778966409653877
+      SecondWind_60: -8626762760602400026
+      SecondWind_61: 3796427256490777922
+      SecondWind_62: -5686117139398564662
+      SecondWind_7: -3174806542175224159
+      SecondWind_8: -4851073909186623024
+      SecondWind_9: 9108882034179236557
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

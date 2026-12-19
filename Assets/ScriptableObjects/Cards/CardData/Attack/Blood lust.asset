@@ -17,7 +17,7 @@ MonoBehaviour:
   cardID: blood_lust
   cardType: 0
   targetType: 2
-  cardSprite: {fileID: 0}
+  cardSprite: {fileID: 21300000, guid: 463cc6f742212764297d38b3ada2f77c, type: 3}
   cardEnergyCost: 1
   cardCorruptionGain: 2
   cardsToDraw: 0
