@@ -8,7 +8,17 @@ public class EnemyManager : MonoBehaviour
 
     public Transform enemyContainer;
     
-    public List<Transform> enemySpawnPositions = new();
+    [Header("Formations (children in spawn order)")]
+    [SerializeField] private Transform singleFormation;
+    [SerializeField] private Transform doubleFormation;
+    [SerializeField] private Transform tripleFormation;
+    [SerializeField] private Transform quadFormation;
+    [SerializeField] private Transform bossSummonFormation;
+    
+    [SerializeField, Min(1f)] private float eliteScale = 1.25f;
+    [SerializeField, Min(1f)] private float bossScale = 1.35f;
+
+    private Transform _activeFormation;
     
     private readonly List<Enemy> _currentEnemies = new();
     
@@ -28,25 +38,53 @@ public class EnemyManager : MonoBehaviour
         _turnManager = FindAnyObjectByType<TurnManager>();
     }
 
+    // Previewing a map encounter must never change a running battle's slots.
+    private Transform GetFormation(EncounterData encounter)
+    {
+        if (encounter.formation == EncounterData.Formation.Automatic)
+        {
+            return encounter.enemies.Count switch
+            {
+                1 => singleFormation,
+                2 => doubleFormation,
+                3 => tripleFormation,
+                4 => quadFormation,
+                _ => null
+            };
+        }
+
+        return encounter.formation switch
+        {
+            EncounterData.Formation.Single => singleFormation,
+            EncounterData.Formation.Double => doubleFormation,
+            EncounterData.Formation.Triple => tripleFormation,
+            EncounterData.Formation.Quad => quadFormation,
+            EncounterData.Formation.BossSummon => bossSummonFormation,
+            _ => null
+        };
+    }
+
     public bool CanSpawnEncounter(EncounterData encounter)
     {
         if (encounter == null || encounter.enemies == null || encounter.enemies.Count == 0) return false;
         if (enemyPrefab == null || !enemyPrefab.TryGetComponent<Enemy>(out _)) return false;
-        if (enemySpawnPositions == null || encounter.enemies.Count > enemySpawnPositions.Count) return false;
+        var formation = GetFormation(encounter);
+        if (enemyContainer == null || formation == null || formation.childCount < encounter.enemies.Count)
+            return false;
 
-        for (var i = 0; i < encounter.enemies.Count; i++)
-        {
-            if (encounter.enemies[i] == null || enemySpawnPositions[i] == null) return false;
-        }
-
-        return true;
+        return !encounter.enemies.Contains(null);
     }
 
-    public void BattleSetup(EncounterData encounter)
+    public void BattleSetup(EncounterData encounter, bool isBossBattle)
     {
         enemiesKilled = 0;
-        
-        SpawnEncounter(encounter);
+        _activeFormation = GetFormation(encounter);
+
+        for (int i = 0; i < encounter.enemies.Count; i++)
+        {
+            bool isBoss = isBossBattle && i == 0;
+            SpawnEnemy(encounter.enemies[i], _activeFormation.GetChild(i), isBoss);
+        }
 
         foreach (var enemy in _currentEnemies)
         {
@@ -59,26 +97,18 @@ public class EnemyManager : MonoBehaviour
         return pendingEnemyDeaths > 0;
     }
 
-    private void SpawnEncounter(EncounterData encounter)
+    private Enemy SpawnEnemy(EnemyData enemyData, Transform spawnPosition, bool isBoss = false)
     {
-        if (encounter == null) return;
-
-        var actualEnemyCount = Mathf.Min(encounter.enemies.Count, enemySpawnPositions.Count);
-
-        for (var i = 0; i < actualEnemyCount; i++)
-        {
-            SpawnEnemy(encounter.enemies[i], enemySpawnPositions[i]);
-        }
-    }
-
-    private Enemy SpawnEnemy(EnemyData enemyData, Transform spawnPosition)
-    {
-        var enemyObject = Instantiate(enemyPrefab,  spawnPosition.position, spawnPosition.rotation);
-        enemyObject.transform.SetParent(enemyContainer, false);
-        enemyObject.transform.localPosition = spawnPosition.localPosition;
+        // Markers live inside formation groups. Spawned enemies stay siblings of those groups.
+        var enemyObject = Instantiate(enemyPrefab, enemyContainer, false);
+        enemyObject.transform.position = spawnPosition.position;
         enemyObject.transform.localRotation = Quaternion.identity;
         enemyObject.transform.localScale = Vector3.one;
-        
+
+        float artScale = enemyData.enemyType == EnemyData.EnemyType.Elite ? eliteScale : 1f;
+        if (isBoss || enemyData.enemyType == EnemyData.EnemyType.Boss) artScale = bossScale;
+        enemyObject.GetComponent<EnemyDisplay>().SetArtScale(artScale);
+
         var enemy = enemyObject.GetComponent<Enemy>();
         
         enemy.enemyData = enemyData;
@@ -344,11 +374,13 @@ public class EnemyManager : MonoBehaviour
     {
         var availableSpawnSlots = new List<Transform>();
 
-        foreach (var position in enemySpawnPositions)
+        if (_activeFormation == null) return availableSpawnSlots;
+
+        foreach (Transform position in _activeFormation)
         {
             var isOccupied = false;
             
-            foreach (var enemy in GetLivingEnemies())
+            foreach (var enemy in _currentEnemies)
             {
                 if (enemy.spawnPoint != position) continue;
 

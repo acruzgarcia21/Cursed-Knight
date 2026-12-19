@@ -34,29 +34,37 @@ public class TooltipTrigger : MonoBehaviour, IPointerEnterHandler, IPointerExitH
 
     private void OnDisable()
     {
-        if (tooltipDisplay == null) return;
-
-        tooltipDisplay.HideTooltip();
+        StopHover();
     }
 
     public void OnPointerEnter(PointerEventData eventData)
     {
-        if (_tooltipProvider != null)
-        {
-            var tooltipProviderData = _tooltipProvider.GetTooltipData();
+        ArcRenderer.TargetingChanged -= RefreshTooltip;
+        ArcRenderer.TargetingChanged += RefreshTooltip;
+        RefreshTooltip();
+    }
 
-            if (tooltipProviderData == null) return;
-            
-            tooltipDisplay.ShowTooltip(tooltipProviderData, _sourceRectTransform);
-        }
-        else
+    private void RefreshTooltip()
+    {
+        if (tooltipDisplay == null) return;
+        if (ArcRenderer.IsTargeting)
         {
-            tooltipDisplay.ShowTooltip(tooltipData, _sourceRectTransform);
+            tooltipDisplay.HideTooltip();
+            return;
         }
+
+        var data = _tooltipProvider != null ? _tooltipProvider.GetTooltipData() : tooltipData;
+        if (data != null) tooltipDisplay.ShowTooltip(data, _sourceRectTransform);
     }
 
     public void OnPointerExit(PointerEventData eventData)
     {
-        tooltipDisplay.HideTooltip();
+        StopHover();
+    }
+
+    private void StopHover()
+    {
+        ArcRenderer.TargetingChanged -= RefreshTooltip;
+        if (tooltipDisplay != null) tooltipDisplay.HideTooltip();
     }
 }

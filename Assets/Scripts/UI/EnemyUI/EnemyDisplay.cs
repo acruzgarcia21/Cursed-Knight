@@ -15,7 +15,15 @@ public class EnemyDisplay : MonoBehaviour
     [SerializeField] private RectTransform statusRow;
     [SerializeField] private RectTransform feedbackPoint;
 
+    [SerializeField] private RectTransform targetArea;
+
+    private Vector2 _artBounds;
     private float _verticalInset;
+
+    public void SetArtScale(float scale)
+    {
+        _artBounds = enemySprite.rectTransform.rect.size * scale;
+    }
 
     [SerializeField] private GameObject blockDisplay;
     
@@ -35,6 +43,7 @@ public class EnemyDisplay : MonoBehaviour
     private void Awake()
     {
         enemy   = GetComponent<Enemy>();
+        _artBounds = enemySprite.rectTransform.rect.size;
         
         _player = FindAnyObjectByType<Player>();
     }
@@ -59,16 +68,24 @@ public class EnemyDisplay : MonoBehaviour
         if (enemySprite.sprite == sprite) return;
         enemySprite.sprite = sprite;
 
-        // Preserve Aspect leaves empty space above and below wide sprites.
-        // Move the UI inward by that space, retaining the prefab's margins.
-        var box = enemySprite.rectTransform.rect;
-        float inset = 0f;
-        if (sprite != null && enemySprite.preserveAspect && sprite.rect.width > 0f)
+        // The formation marker is the floor. Fit the art before raising its center,
+        // so different aspect ratios and scales share the same foot position.
+        var art = enemySprite.rectTransform;
+        var size = _artBounds;
+        if (sprite != null && sprite.rect.width > 0f && sprite.rect.height > 0f)
         {
-            float fittedHeight = box.width * sprite.rect.height / sprite.rect.width;
-            inset = Mathf.Max(0f, box.height - fittedHeight) * 0.5f;
+            var dimensions = sprite.rect.size;
+            size = dimensions * Mathf.Min(size.x / dimensions.x, size.y / dimensions.y);
         }
 
+        art.sizeDelta = size;
+        targetArea.sizeDelta = size;
+        var canvas = (RectTransform)art.parent;
+        if (enemy.spawnPoint != null)
+            transform.position = enemy.spawnPoint.position + canvas.TransformVector(Vector3.up * (size.y * 0.5f));
+
+        // The surrounding UI keeps its authored size and margins.
+        float inset = (canvas.rect.height - size.y) * 0.5f;
         var shift = Vector2.up * (inset - _verticalInset);
         intentRow.anchoredPosition -= shift;
         feedbackPoint.anchoredPosition -= shift;

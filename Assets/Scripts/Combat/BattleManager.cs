@@ -75,7 +75,7 @@ public class BattleManager : MonoBehaviour
         _player.BattleSetup();
         
         _deckManager.BattleSetup();
-        EnemyManager.BattleSetup(encounter);
+        EnemyManager.BattleSetup(encounter, currentNodeType == Map.MapNodeType.Boss);
         _turnManager.StartCombat();
     }
 

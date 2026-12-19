@@ -380,10 +380,6 @@ PrefabInstance:
       propertyPath: encounter
       value: 
       objectReference: {fileID: 11400000, guid: 74297a597a4e74d4ebb51973ebc65322, type: 2}
-    - target: {fileID: 513848127095228993, guid: 0cce1db4a1e138846a158cdade076aaa, type: 3}
-      propertyPath: enemySpawnPositions.Array.size
-      value: 4
-      objectReference: {fileID: 0}
     - target: {fileID: 2011847720623454975, guid: 0cce1db4a1e138846a158cdade076aaa, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0

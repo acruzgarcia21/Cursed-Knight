@@ -12,5 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0739fa9d6f117f5498f95c795f347f6c, type: 3}
   m_Name: Blighted_Treant
   m_EditorClassIdentifier: Assembly-CSharp::EncounterData
+  formation: 5
   enemies:
   - {fileID: 11400000, guid: 3b4c06f7e23c3ba4ab4775df187c61da, type: 2}

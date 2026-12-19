@@ -1030,6 +1030,28 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 1764737364213232239, guid: b1b48aa69722c884fa22cae32bb0996d, type: 3}
   m_PrefabInstance: {fileID: 255966898}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &255966901 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1468775479452160494, guid: b1b48aa69722c884fa22cae32bb0996d, type: 3}
+  m_PrefabInstance: {fileID: 255966898}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9de3626f8edd7d547817970d562d22b6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MapDisplay
+--- !u!114 &255966903 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1841986168759061098, guid: b1b48aa69722c884fa22cae32bb0996d, type: 3}
+  m_PrefabInstance: {fileID: 255966898}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0872af7ea6effe142800d5cd2dbbd84a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DefeatScreenDisplay
 --- !u!114 &255966910 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 8573468621774943978, guid: b1b48aa69722c884fa22cae32bb0996d, type: 3}
@@ -1074,28 +1096,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e13364bbe2e9c5241bfa33715c1f8164, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ExhaustPileViewTrigger
---- !u!114 &255966901 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 1468775479452160494, guid: b1b48aa69722c884fa22cae32bb0996d, type: 3}
-  m_PrefabInstance: {fileID: 255966898}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9de3626f8edd7d547817970d562d22b6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MapDisplay
---- !u!114 &255966903 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 1841986168759061098, guid: b1b48aa69722c884fa22cae32bb0996d, type: 3}
-  m_PrefabInstance: {fileID: 255966898}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0872af7ea6effe142800d5cd2dbbd84a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DefeatScreenDisplay
 --- !u!114 &257773069 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 4663958677458440949, guid: b1b48aa69722c884fa22cae32bb0996d, type: 3}
@@ -2059,6 +2059,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5963630b67e3c114bbc6a6daaae6c36f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MapNode
+--- !u!224 &1967701220 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 7904601034000000001, guid: b1b48aa69722c884fa22cae32bb0996d, type: 3}
+  m_PrefabInstance: {fileID: 255966898}
+  m_PrefabAsset: {fileID: 0}
 --- !u!114 &1973777525 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 6136266072895492035, guid: b1b48aa69722c884fa22cae32bb0996d, type: 3}
@@ -2394,6 +2399,34 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1995897564336810599, guid: 26e7f9560b4018e418823ab932ebd595, type: 3}
+      propertyPath: uiManager
+      value: 
+      objectReference: {fileID: 1226077229}
+    - target: {fileID: 1995897564336810599, guid: 26e7f9560b4018e418823ab932ebd595, type: 3}
+      propertyPath: mapDisplay
+      value: 
+      objectReference: {fileID: 255966901}
+    - target: {fileID: 1995897564336810599, guid: 26e7f9560b4018e418823ab932ebd595, type: 3}
+      propertyPath: cardViewDisplay
+      value: 
+      objectReference: {fileID: 507571991}
+    - target: {fileID: 1995897564336810599, guid: 26e7f9560b4018e418823ab932ebd595, type: 3}
+      propertyPath: deckViewTrigger
+      value: 
+      objectReference: {fileID: 255966910}
+    - target: {fileID: 1995897564336810599, guid: 26e7f9560b4018e418823ab932ebd595, type: 3}
+      propertyPath: drawPileViewTrigger
+      value: 
+      objectReference: {fileID: 255966911}
+    - target: {fileID: 1995897564336810599, guid: 26e7f9560b4018e418823ab932ebd595, type: 3}
+      propertyPath: discardPileViewTrigger
+      value: 
+      objectReference: {fileID: 255966912}
+    - target: {fileID: 1995897564336810599, guid: 26e7f9560b4018e418823ab932ebd595, type: 3}
+      propertyPath: exhaustPileViewTrigger
+      value: 
+      objectReference: {fileID: 255966913}
     - target: {fileID: 3421797473351448394, guid: 26e7f9560b4018e418823ab932ebd595, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2090.5293
@@ -2434,34 +2467,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 1995897564336810599, guid: 26e7f9560b4018e418823ab932ebd595, type: 3}
-      propertyPath: mapDisplay
-      value: 
-      objectReference: {fileID: 255966901}
-    - target: {fileID: 1995897564336810599, guid: 26e7f9560b4018e418823ab932ebd595, type: 3}
-      propertyPath: cardViewDisplay
-      value: 
-      objectReference: {fileID: 507571991}
-    - target: {fileID: 1995897564336810599, guid: 26e7f9560b4018e418823ab932ebd595, type: 3}
-      propertyPath: deckViewTrigger
-      value: 
-      objectReference: {fileID: 255966910}
-    - target: {fileID: 1995897564336810599, guid: 26e7f9560b4018e418823ab932ebd595, type: 3}
-      propertyPath: drawPileViewTrigger
-      value: 
-      objectReference: {fileID: 255966911}
-    - target: {fileID: 1995897564336810599, guid: 26e7f9560b4018e418823ab932ebd595, type: 3}
-      propertyPath: discardPileViewTrigger
-      value: 
-      objectReference: {fileID: 255966912}
-    - target: {fileID: 1995897564336810599, guid: 26e7f9560b4018e418823ab932ebd595, type: 3}
-      propertyPath: exhaustPileViewTrigger
-      value: 
-      objectReference: {fileID: 255966913}
-    - target: {fileID: 1995897564336810599, guid: 26e7f9560b4018e418823ab932ebd595, type: 3}
-      propertyPath: uiManager
-      value: 
-      objectReference: {fileID: 1226077229}
     - target: {fileID: 3571579469288664071, guid: 26e7f9560b4018e418823ab932ebd595, type: 3}
       propertyPath: m_Name
       value: ShortcutManager
@@ -2734,6 +2739,10 @@ PrefabInstance:
       propertyPath: deckCount
       value: 
       objectReference: {fileID: 388706843}
+    - target: {fileID: 6639876307019848380, guid: 5a0dbc3fe1f9d9d4cbefdf0da9ed3f7c, type: 3}
+      propertyPath: startingDeck
+      value: 
+      objectReference: {fileID: 11400000, guid: afe2c0b5cb8397448879f7c975532e02, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3132,25 +3141,29 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1519689807}
     - target: {fileID: 3064942670328895587, guid: 32da3d5058a3e9c4c9de9370bae55014, type: 3}
+      propertyPath: quadFormation
+      value: 
+      objectReference: {fileID: 1455403557}
+    - target: {fileID: 3064942670328895587, guid: 32da3d5058a3e9c4c9de9370bae55014, type: 3}
       propertyPath: enemyContainer
       value: 
       objectReference: {fileID: 255966899}
     - target: {fileID: 3064942670328895587, guid: 32da3d5058a3e9c4c9de9370bae55014, type: 3}
-      propertyPath: 'enemySpawnPositions.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2074218211}
-    - target: {fileID: 3064942670328895587, guid: 32da3d5058a3e9c4c9de9370bae55014, type: 3}
-      propertyPath: 'enemySpawnPositions.Array.data[1]'
+      propertyPath: doubleFormation
       value: 
       objectReference: {fileID: 828952937}
     - target: {fileID: 3064942670328895587, guid: 32da3d5058a3e9c4c9de9370bae55014, type: 3}
-      propertyPath: 'enemySpawnPositions.Array.data[2]'
+      propertyPath: singleFormation
+      value: 
+      objectReference: {fileID: 2074218211}
+    - target: {fileID: 3064942670328895587, guid: 32da3d5058a3e9c4c9de9370bae55014, type: 3}
+      propertyPath: tripleFormation
       value: 
       objectReference: {fileID: 353007379}
     - target: {fileID: 3064942670328895587, guid: 32da3d5058a3e9c4c9de9370bae55014, type: 3}
-      propertyPath: 'enemySpawnPositions.Array.data[3]'
+      propertyPath: bossSummonFormation
       value: 
-      objectReference: {fileID: 1455403557}
+      objectReference: {fileID: 1967701220}
     - target: {fileID: 3110133188978741105, guid: 32da3d5058a3e9c4c9de9370bae55014, type: 3}
       propertyPath: startingMapNode
       value: 

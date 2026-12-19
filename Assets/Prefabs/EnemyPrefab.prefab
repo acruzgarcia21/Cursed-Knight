@@ -146,6 +146,7 @@ MonoBehaviour:
   enemyHealth: {fileID: 8711910759067693423}
   enemyBlock: {fileID: 7551062527987560670}
   enemySprite: {fileID: 774962218624582638}
+  targetArea: {fileID: 3115518788143565174}
   intentRow: {fileID: 1360100642817570680}
   statusRow: {fileID: 4703968665629930713}
   feedbackPoint: {fileID: 2584768435673813534}

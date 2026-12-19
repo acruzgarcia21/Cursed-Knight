@@ -882,7 +882,6 @@ MonoBehaviour:
   poolSize: 50
   spacing: 50
   arrowAngleAdjustment: 180
-  dotsToSkip: 4
 --- !u!1 &4650561461479942123
 GameObject:
   m_ObjectHideFlags: 0

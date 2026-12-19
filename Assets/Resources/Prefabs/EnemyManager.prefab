@@ -48,5 +48,4 @@ MonoBehaviour:
   playerPrefab: {fileID: 3894402963841512277, guid: 404bedb6efb2e474cb60307b2621680b, type: 3}
   enemiesToSpawn: 4
   enemyStorage: []
-  enemySpawnPositions: []
   currentEnemies: []
