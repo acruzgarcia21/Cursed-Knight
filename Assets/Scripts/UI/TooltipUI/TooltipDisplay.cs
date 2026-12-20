@@ -19,7 +19,10 @@ public class TooltipDisplay : MonoBehaviour
     [SerializeField] private RectTransform borderTransform;
     [SerializeField] private RectTransform mainBackgroundTransform;
     
+    private const float EdgeInset = 18f;
     private RectTransform _tooltipPanelRectTransform;
+    private RectTransform _source;
+    private Rect _lastCanvasRect;
 
     private void Awake()
     {
@@ -41,10 +44,6 @@ public class TooltipDisplay : MonoBehaviour
         Canvas.ForceUpdateCanvases();
         LayoutRebuilder.ForceRebuildLayoutImmediate(contentTransform);
 
-        var sourcePointInCanvas = canvasTransform.InverseTransformPoint(sourcePoint.position);
-
-        var sourceHalfWidth  = sourcePoint.rect.width / 2f;
-        var tooltipHalfWidth = _tooltipPanelRectTransform.rect.width / 2f;
         var backgroundWidth  = contentTransform.rect.width + backgroundPadding;
         var backgroundHeight = contentTransform.rect.height + backgroundPadding + bottomPadding;
 
@@ -65,25 +64,47 @@ public class TooltipDisplay : MonoBehaviour
             borderTransform.anchoredPosition.x,
             backgroundOffsetY
         );
-        
-        if (sourcePointInCanvas.x < 0)
-        {
-            var tooltipX = 
-                sourcePointInCanvas.x + sourceHalfWidth + tooltipHalfWidth + tooltipOffsetX;
-            
-            toolTipPanel.transform.localPosition = new Vector3(tooltipX, sourcePointInCanvas.y, 0);
-        }
-        else
-        {
-            var tooltipX = 
-                sourcePointInCanvas.x - sourceHalfWidth - tooltipHalfWidth - tooltipOffsetX;
-            
-            toolTipPanel.transform.localPosition = new Vector3(tooltipX, sourcePointInCanvas.y, 0);
-        }
+
+        _source = sourcePoint;
+        PositionTooltip();
     }
 
-    public void HideTooltip()
+    private void LateUpdate()
     {
+        if (toolTipPanel.activeSelf && _source != null && canvasTransform.rect != _lastCanvasRect)
+            PositionTooltip();
+    }
+
+    private void PositionTooltip()
+    {
+        var panel = _tooltipPanelRectTransform;
+        var area = canvasTransform.rect;
+        _lastCanvasRect = area;
+        panel.localScale = Vector3.one;
+        panel.localPosition = Vector3.zero;
+
+        // The root is only an anchor. Include the resized frame and all child graphics.
+        var bounds = RectTransformUtility.CalculateRelativeRectTransformBounds(canvasTransform, panel);
+        var scale = Mathf.Min(1f, Mathf.Min(
+            (area.width - 2f * EdgeInset) / bounds.size.x,
+            (area.height - 2f * EdgeInset) / bounds.size.y));
+        panel.localScale = Vector3.one * scale;
+
+        var source = canvasTransform.InverseTransformPoint(_source.position);
+        var direction = source.x < area.center.x ? 1f : -1f;
+        var x = source.x + direction * (_source.rect.width * 0.5f + tooltipOffsetX + bounds.extents.x * scale);
+        var half = bounds.extents * scale;
+        var center = new Vector3(
+            Mathf.Clamp(x, area.xMin + EdgeInset + half.x, area.xMax - EdgeInset - half.x),
+            Mathf.Clamp(source.y, area.yMin + EdgeInset + half.y, area.yMax - EdgeInset - half.y),
+            0f);
+        panel.localPosition = center - bounds.center * scale;
+    }
+
+    public void HideTooltip(RectTransform source)
+    {
+        if (_source != source) return;
+        _source = null;
         toolTipPanel.SetActive(false);
     }
 }

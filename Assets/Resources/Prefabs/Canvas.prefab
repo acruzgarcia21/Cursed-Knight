@@ -221,9 +221,9 @@ RectTransform:
   - {fileID: 389471096686018254}
   m_Father: {fileID: 6892807619614968781}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 640, y: -490}
+  m_AnchorMin: {x: 1, y: 0}
+  m_AnchorMax: {x: 1, y: 0}
+  m_AnchoredPosition: {x: -182, y: 44}
   m_SizeDelta: {x: 180, y: 200}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2205055739322809468
@@ -239,10 +239,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TooltipTrigger
   tooltipData:
-    title: Discard Pile
-    description: Cards discarded or played during combat are placed here.
+    title: Discard Pile (S)
+    description: Played and discarded cards go here until they are shuffled back into the draw pile.
   tooltipDisplay: {fileID: 0}
-  tooltipAnchor: {fileID: 389471096686018254}
+  tooltipAnchor: {fileID: 7381509307741301021}
+  hoverIcon: {fileID: 7381509307741301023}
 --- !u!114 &6334787897118765252
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3132,9 +3133,9 @@ RectTransform:
   - {fileID: 5144831832710065499}
   m_Father: {fileID: 6892807619614968781}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 592, y: -315}
+  m_AnchorMin: {x: 1, y: 0}
+  m_AnchorMax: {x: 1, y: 0}
+  m_AnchoredPosition: {x: -127, y: 188}
   m_SizeDelta: {x: 200, y: 75}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &4882241929063823615
@@ -3206,7 +3207,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TooltipTrigger
   tooltipData:
-    title: End Turn
+    title: End Turn (E)
     description: Ends your turn and allows enemies to act.
   tooltipDisplay: {fileID: 0}
   tooltipAnchor: {fileID: 0}
@@ -3449,7 +3450,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &9210354695680746137
 RectTransform:
   m_ObjectHideFlags: 0
@@ -6485,9 +6486,9 @@ RectTransform:
   - {fileID: 3278417443594889764}
   m_Father: {fileID: 6892807619614968781}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 1}
-  m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: -884.5, y: -1006.3}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 61, y: 72}
   m_SizeDelta: {x: 150, y: 147.5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &7923627974677954331
@@ -6503,10 +6504,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TooltipTrigger
   tooltipData:
-    title: Draw Pile
-    description: Contains cards that can be drawn. When empty, your Discard Pile is shuffled into your Draw Pile.
+    title: Draw Pile (A)
+    description: Draw cards from here. When empty, your discard pile is shuffled back in.
   tooltipDisplay: {fileID: 0}
-  tooltipAnchor: {fileID: 3278417443594889764}
+  tooltipAnchor: {fileID: 7381509307741301011}
+  hoverIcon: {fileID: 7381509307741301013}
 --- !u!114 &7582269998487402776
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7532,7 +7534,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &5544495601102615750
 RectTransform:
   m_ObjectHideFlags: 0
@@ -14227,7 +14229,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &2645106832538541456
 RectTransform:
   m_ObjectHideFlags: 0
@@ -19986,7 +19988,7 @@ MonoBehaviour:
   toolTipPanel: {fileID: 1367551099630962760}
   titleText: {fileID: 6604575450239477590}
   descriptionText: {fileID: 4052221124051888535}
-  tooltipOffsetX: 160
+  tooltipOffsetX: 32
   backgroundPadding: 56
   bottomPadding: 0
   borderPadding: 5
@@ -20935,9 +20937,9 @@ RectTransform:
   - {fileID: 8246868318255889578}
   m_Father: {fileID: 6892807619614968781}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 856, y: -490}
+  m_AnchorMin: {x: 1, y: 0}
+  m_AnchorMax: {x: 1, y: 0}
+  m_AnchoredPosition: {x: -72, y: 44}
   m_SizeDelta: {x: 200, y: 180}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2089453352959911763
@@ -20953,10 +20955,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TooltipTrigger
   tooltipData:
-    title: Exhaust Pile
-    description: Contains cards that have been Exhausted. Exhausted cards cannot be drawn again this combat.
+    title: Exhaust Pile (X)
+    description: Exhausted cards stay here for the rest of this combat.
   tooltipDisplay: {fileID: 0}
-  tooltipAnchor: {fileID: 8246868318255889578}
+  tooltipAnchor: {fileID: 7381509307741301031}
+  hoverIcon: {fileID: 7381509307741301033}
 --- !u!114 &36763038168594445
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21724,7 +21727,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 395.99994, y: -78.99994}
+  m_AnchoredPosition: {x: 350, y: -54}
   m_SizeDelta: {x: 820, y: 50}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &3020020206292812314
@@ -22610,7 +22613,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -205, y: -75}
+  m_AnchoredPosition: {x: -158, y: -68}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &208547817636816586
@@ -22626,10 +22629,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TooltipTrigger
   tooltipData:
-    title: Deck View
-    description: A viewable list when clicked on to display the current deck.
+    title: Deck (D)
+    description: View all cards in your deck.
   tooltipDisplay: {fileID: 0}
-  tooltipAnchor: {fileID: 2378675821313076937}
+  tooltipAnchor: {fileID: 7381509307741301001}
+  hoverIcon: {fileID: 7381509307741301003}
 --- !u!114 &8573468621774943978
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22871,7 +22875,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1755623920828497450
 RectTransform:
   m_ObjectHideFlags: 0
@@ -27789,7 +27793,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &8202481626353795340
 RectTransform:
   m_ObjectHideFlags: 0
@@ -36018,7 +36022,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &3932172750713098108
 RectTransform:
   m_ObjectHideFlags: 0
@@ -36824,6 +36828,7 @@ GameObject:
   - component: {fileID: 8713376333299853792}
   - component: {fileID: 4331927274558485846}
   - component: {fileID: 79735584749491197}
+  - component: {fileID: 7510448630216503006}
   m_Layer: 5
   m_Name: MapButton
   m_TagString: Untagged
@@ -36848,9 +36853,27 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -340, y: -65}
+  m_AnchoredPosition: {x: -260, y: -58}
   m_SizeDelta: {x: 86, y: 86}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &7510448630216503006
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8416434488259118404}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a104fcee0ff56d4998e5b46c36b26b1, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::TooltipTrigger
+  tooltipData:
+    title: Map (M)
+    description: View your route and upcoming encounters.
+  tooltipDisplay: {fileID: 0}
+  tooltipAnchor: {fileID: 0}
+  hoverIcon: {fileID: 4331927274558485846}
 --- !u!222 &8713376333299853792
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -36911,7 +36934,7 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
@@ -38836,9 +38859,9 @@ RectTransform:
   - {fileID: 6369876349758763172}
   m_Father: {fileID: 6892807619614968781}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -833, y: 456}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 127, y: -54}
   m_SizeDelta: {x: 200, y: 75}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &6701574625314341889
@@ -39178,9 +39201,9 @@ RectTransform:
   - {fileID: 4995659772065862281}
   m_Father: {fileID: 6892807619614968781}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -738.3, y: -463.1}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 179, y: 68}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &7835559261648201872
@@ -50453,6 +50476,7 @@ GameObject:
   - component: {fileID: 7510448630216503002}
   - component: {fileID: 7510448630216503003}
   - component: {fileID: 7510448630216503004}
+  - component: {fileID: 7510448630216503005}
   m_Layer: 5
   m_Name: SettingsCog
   m_TagString: Untagged
@@ -50476,9 +50500,27 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -70, y: -65}
+  m_AnchoredPosition: {x: -54, y: -58}
   m_SizeDelta: {x: 72, y: 72}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &7510448630216503005
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7510448630216503000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a104fcee0ff56d4998e5b46c36b26b1, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::TooltipTrigger
+  tooltipData:
+    title: Settings
+    description: Pause the game and adjust your settings.
+  tooltipDisplay: {fileID: 0}
+  tooltipAnchor: {fileID: 0}
+  hoverIcon: {fileID: 7510448630216503003}
 --- !u!222 &7510448630216503002
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -50539,7 +50581,7 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 0.83, b: 0.5, a: 1}
+    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 1}
     m_PressedColor: {r: 0.75, g: 0.55, b: 0.35, a: 1}
     m_SelectedColor: {r: 1, g: 1, b: 1, a: 1}
     m_DisabledColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
