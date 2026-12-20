@@ -22,6 +22,17 @@ public class SettingsDisplay : MonoBehaviour
         _optionsManager = FindAnyObjectByType<OptionsManager>();
     }
 
+    private PauseManager _hudPause;
+
+    public void ShowSettingsFromHud()
+    {
+        var pause = FindAnyObjectByType<PauseManager>();
+        if (pause == null || !pause.PauseForSettings()) return;
+
+        _hudPause = pause;
+        ShowSettingsScreen();
+    }
+
     public void ShowSettingsScreen()
     {
         gameObject.SetActive(true);
@@ -32,6 +43,11 @@ public class SettingsDisplay : MonoBehaviour
     {
         _optionsManager.SaveSettings();
         gameObject.SetActive(false);
+        if (_hudPause != null)
+        {
+            _hudPause.ResumeGame();
+            _hudPause = null;
+        }
     }
 
     public bool IsSettingsScreenOpen()

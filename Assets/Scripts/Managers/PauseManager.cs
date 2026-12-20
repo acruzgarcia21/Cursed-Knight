@@ -115,6 +115,15 @@ public class PauseManager : MonoBehaviour
     }
     
 
+    public bool PauseForSettings()
+    {
+        if (_isGamePaused || _runManager.HasRunEnded()) return false;
+
+        _isGamePaused = true;
+        Time.timeScale = 0;
+        return true;
+    }
+
     public void PauseGame()
     {
         if (_runManager.HasRunEnded()) return;

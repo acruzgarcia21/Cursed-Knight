@@ -9,6 +9,10 @@ public class CardViewDisplay : MonoBehaviour
     
     [Header("Card View Screen")] [SerializeField]
     private GameObject cardViewScreen;
+    [SerializeField] private GameObject viewerCloseButton;
+    [SerializeField] private GameObject restHealButton;
+    [SerializeField] private GameObject restRemovalButton;
+    [SerializeField] private GameObject restUpgradeButton;
 
     [SerializeField] private GameObject cardContainer;
     [SerializeField] private GameObject cardPrefab;
@@ -66,8 +70,7 @@ public class CardViewDisplay : MonoBehaviour
 
         cardViewScreen.SetActive(false);
         cardPreviewPopup.SetActive(false);
-        cardManipulationPopup.SetActive(false);
-        backgroundDim.SetActive(false);
+        SetConfirmationVisible(false);
     }
 
     public void DisplayCards(IReadOnlyList<RuntimeCard> cardsToDisplay)
@@ -98,6 +101,7 @@ public class CardViewDisplay : MonoBehaviour
         }
 
         if (!cardViewScreen.activeSelf) _audioManager.PlayCardViewOpenSound();
+        SetRestActionsVisible(false);
         cardViewScreen.SetActive(true);
     }
 
@@ -126,9 +130,11 @@ public class CardViewDisplay : MonoBehaviour
 
     public void OnExitButton()
     {
+        if (cardManipulationPopup.activeSelf) OnCardManipulationCancel();
         if (cardPreviewPopup.activeSelf) OnCardPopupExitButton();
         if (cardViewScreen.activeSelf) _audioManager.PlayCardViewCloseSound();
         cardViewScreen.SetActive(false);
+        SetRestActionsVisible(true);
     }
 
     public void OnCardPopupExitButton()
@@ -174,10 +180,24 @@ public class CardViewDisplay : MonoBehaviour
         _currentViewer = CurrentViewer.CardUpgrade;
     }
 
+    private void SetRestActionsVisible(bool visible)
+    {
+        restHealButton.SetActive(visible);
+        restRemovalButton.SetActive(visible);
+        restUpgradeButton.SetActive(visible);
+    }
+
+    private void SetConfirmationVisible(bool visible)
+    {
+        cardManipulationPopup.SetActive(visible);
+        viewerCloseButton.SetActive(!visible);
+        if (!visible) backgroundDim.SetActive(false);
+    }
+
     private void ShowCardManipulationPopup(System.Action confirmationAction)
     {
         _pendingCardManipulation = confirmationAction;
-        cardManipulationPopup.SetActive(true);
+        SetConfirmationVisible(true);
     }
     
     public void OnCardManipulationConfirm()
@@ -223,7 +243,7 @@ public class CardViewDisplay : MonoBehaviour
 
     public void OnCardManipulationCancel()
     {
-        cardManipulationPopup.SetActive(false);
+        SetConfirmationVisible(false);
 
         if (_currentCard != null)
         {
@@ -317,10 +337,10 @@ public class CardViewDisplay : MonoBehaviour
     {
         ClearUpgradePreview();
 
-        cardManipulationPopup.SetActive(false);
+        SetConfirmationVisible(false);
         if (cardViewScreen.activeSelf) _audioManager.PlayCardViewCloseSound();
         cardViewScreen.SetActive(false);
-        backgroundDim.SetActive(false);
+        SetRestActionsVisible(true);
 
         _currentCard = null;
         _pendingCardManipulation = null;

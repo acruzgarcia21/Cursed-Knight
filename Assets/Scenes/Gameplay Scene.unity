@@ -1945,6 +1945,26 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 1857417528121676675, guid: b1b48aa69722c884fa22cae32bb0996d, type: 3}
   m_PrefabInstance: {fileID: 255966898}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1856134121 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1823497763803838946, guid: b1b48aa69722c884fa22cae32bb0996d, type: 3}
+  m_PrefabInstance: {fileID: 255966898}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1856134122 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4626858969466412940, guid: b1b48aa69722c884fa22cae32bb0996d, type: 3}
+  m_PrefabInstance: {fileID: 255966898}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1856134123 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2031658534366383843, guid: b1b48aa69722c884fa22cae32bb0996d, type: 3}
+  m_PrefabInstance: {fileID: 255966898}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1856134124 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5663708643502325199, guid: b1b48aa69722c884fa22cae32bb0996d, type: 3}
+  m_PrefabInstance: {fileID: 255966898}
+  m_PrefabAsset: {fileID: 0}
 --- !u!114 &1674749371 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 8237020894514640969, guid: 32da3d5058a3e9c4c9de9370bae55014, type: 3}
@@ -3014,6 +3034,22 @@ PrefabInstance:
       propertyPath: cardViewScreen
       value: 
       objectReference: {fileID: 1657582884}
+    - target: {fileID: 6950094849409193039, guid: 480247e7a1f9d784188d600077f9eb8a, type: 3}
+      propertyPath: viewerCloseButton
+      value:
+      objectReference: {fileID: 1856134121}
+    - target: {fileID: 6950094849409193039, guid: 480247e7a1f9d784188d600077f9eb8a, type: 3}
+      propertyPath: restHealButton
+      value:
+      objectReference: {fileID: 1856134122}
+    - target: {fileID: 6950094849409193039, guid: 480247e7a1f9d784188d600077f9eb8a, type: 3}
+      propertyPath: restRemovalButton
+      value:
+      objectReference: {fileID: 1856134123}
+    - target: {fileID: 6950094849409193039, guid: 480247e7a1f9d784188d600077f9eb8a, type: 3}
+      propertyPath: restUpgradeButton
+      value:
+      objectReference: {fileID: 1856134124}
     - target: {fileID: 6950094849409193039, guid: 480247e7a1f9d784188d600077f9eb8a, type: 3}
       propertyPath: cardPreviewPopup
       value: 
