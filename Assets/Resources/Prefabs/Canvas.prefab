@@ -8782,6 +8782,7 @@ GameObject:
   - component: {fileID: 7679252050909573915}
   - component: {fileID: 4994047897923271695}
   - component: {fileID: 8651697619969038935}
+  - component: {fileID: 4994047897923395151}
   m_Layer: 5
   m_Name: CardRemoval
   m_TagString: Untagged
@@ -8806,8 +8807,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -640, y: -48}
-  m_SizeDelta: {x: 400, y: 76}
+  m_AnchoredPosition: {x: -960, y: -102}
+  m_SizeDelta: {x: 1000, y: 125}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7416585556123922668
 CanvasRenderer:
@@ -8915,6 +8916,18 @@ MonoBehaviour:
           m_StringArgument:
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &4994047897923395151
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2031658534366383843}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 762a1b632ed8490094137647330f7652, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::RestButtonSlide
 --- !u!114 &8651697619969038935
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13004,14 +13017,14 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 30
-  m_fontSizeBase: 30
+  m_fontSize: 60
+  m_fontSizeBase: 60
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 2
+  m_HorizontalAlignment: 4
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -13043,7 +13056,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: 15, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -18305,14 +18318,14 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 30
-  m_fontSizeBase: 30
+  m_fontSize: 60
+  m_fontSizeBase: 60
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 2
+  m_HorizontalAlignment: 4
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -18344,7 +18357,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: 15, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -20739,6 +20752,7 @@ GameObject:
   - component: {fileID: 1090867986694928560}
   - component: {fileID: 8345755752825793895}
   - component: {fileID: 2792090864020950470}
+  - component: {fileID: 2792090864021073926}
   m_Layer: 5
   m_Name: Heal
   m_TagString: Untagged
@@ -20763,8 +20777,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -640, y: 48}
-  m_SizeDelta: {x: 400, y: 76}
+  m_AnchoredPosition: {x: -960, y: 49}
+  m_SizeDelta: {x: 1000, y: 125}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1090867986694928560
 CanvasRenderer:
@@ -20872,6 +20886,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &2792090864021073926
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4626858969466412940}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 762a1b632ed8490094137647330f7652, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::RestButtonSlide
 --- !u!1 &4636883903576877163
 GameObject:
   m_ObjectHideFlags: 0
@@ -23927,6 +23953,7 @@ GameObject:
   - component: {fileID: 4503231272238007782}
   - component: {fileID: 2749097445617997240}
   - component: {fileID: 8199950413559458526}
+  - component: {fileID: 2749097445618120696}
   m_Layer: 5
   m_Name: CardUpgrade
   m_TagString: Untagged
@@ -23951,8 +23978,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -640, y: -144}
-  m_SizeDelta: {x: 400, y: 76}
+  m_AnchoredPosition: {x: -960, y: -250}
+  m_SizeDelta: {x: 1000, y: 125}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6159251461233917047
 CanvasRenderer:
@@ -24060,6 +24087,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &2749097445618120696
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5663708643502325199}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 762a1b632ed8490094137647330f7652, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::RestButtonSlide
 --- !u!114 &8199950413559458526
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -30837,14 +30876,14 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 30
-  m_fontSizeBase: 30
+  m_fontSize: 75
+  m_fontSizeBase: 75
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 2
+  m_HorizontalAlignment: 4
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -30876,7 +30915,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: 25, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -35313,6 +35352,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe74ac6bb86e6c34fa5e053afb2b4821, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SettingsDisplay
+  pauseMenu: {fileID: 7829307649374274020}
   audioSettingsDisplay: {fileID: 7555618367896762674}
   graphicsSettingsDisplay: {fileID: 9192282846005821414}
   accessibilitySettingsDisplay: {fileID: 1155031665382387883}
@@ -36506,7 +36546,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 4663958677458440949}
         m_TargetAssemblyTypeName: SettingsDisplay, Assembly-CSharp
-        m_MethodName: ShowSettingsScreen
+        m_MethodName: ShowSettingsFromPause
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
