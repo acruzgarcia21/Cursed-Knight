@@ -1,12 +1,20 @@
+using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class RelicRewardDisplay : MonoBehaviour, ITooltipProvider
 {
+    [SerializeField] private Image relicIcon;
+    [SerializeField] private TMP_Text relicNameText;
+
     private RelicData _relicData;
+
     public void DisplayRelic(RelicData relicData)
     {
-        if (relicData == null) return;
         _relicData = relicData;
+        relicIcon.sprite = relicData != null ? relicData.GetRelicSprite() : null;
+        relicIcon.enabled = relicIcon.sprite != null;
+        relicNameText.text = relicData != null ? relicData.GetRelicName() : string.Empty;
     }
     public TooltipData GetTooltipData()
     {

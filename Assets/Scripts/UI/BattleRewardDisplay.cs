@@ -9,6 +9,7 @@ public class BattleRewardDisplay : MonoBehaviour
     
     [Header("Reward Screen Attributes")]
     [SerializeField] private GameObject victoryScreen;
+    [SerializeField] private GameObject combatHand;
     [SerializeField] private GameObject rewardsContainer;
     [SerializeField] private GameObject continueButton;
     [SerializeField] private GameObject victoryText;
@@ -44,12 +45,20 @@ public class BattleRewardDisplay : MonoBehaviour
 
     public void DisplayVictoryScreen(RelicData relicData)
     {
+        combatHand.SetActive(false);
         victoryScreen.SetActive(true);
-        cardRewardsButton.SetActive(true);
-        cardsRewardScreen.SetActive(false);
-
         relicRewardsButton.SetActive(relicData != null);
         relicRewardDisplay.DisplayRelic(relicData);
+        ShowRewardSummary(true);
+    }
+
+    private void ShowRewardSummary(bool offerCard)
+    {
+        cardsRewardScreen.SetActive(false);
+        victoryText.SetActive(true);
+        rewardsContainer.SetActive(true);
+        continueButton.SetActive(true);
+        cardRewardsButton.SetActive(offerCard);
     }
     
     public void DisplayCardRewardsScreen()
@@ -79,6 +88,10 @@ public class BattleRewardDisplay : MonoBehaviour
             CompleteCardRewardSelection();
             return;
         }
+
+        // Only occupied slots should participate in the centered layout group.
+        for (int i = 0; i < rewardCardPoints.Count; i++)
+            if (rewardCardPoints[i] != null) rewardCardPoints[i].gameObject.SetActive(i < cardPool.Count);
 
         _pendingCardReveals = cardPool.Count;
         
@@ -168,11 +181,7 @@ public class BattleRewardDisplay : MonoBehaviour
 
     public void CompleteCardRewardSelection()
     {
-        cardsRewardScreen.SetActive(false);
-        rewardsContainer.SetActive(true);
-        continueButton.SetActive(true);
-        victoryText.SetActive(true);
-        cardRewardsButton.SetActive(false);
+        ShowRewardSummary(false);
 
         CleanUpCardSelection();
     }
@@ -193,6 +202,7 @@ public class BattleRewardDisplay : MonoBehaviour
     public void HideVictoryScreen()
     {
         victoryScreen.SetActive(false);
+        combatHand.SetActive(true);
     }
 
     private void CleanUpCardSelection()

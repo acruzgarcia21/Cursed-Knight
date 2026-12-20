@@ -14,7 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
   enemyName: Briarhorn
   enemySprite: {fileID: 21300000, guid: c04f214be35f17c4d8ef7818832285ae, type: 3}
-  visualScale: 1.65
+  visualScale: 3
+  quadScaleLimit: 1.269
   enemyType: 0
   actionSelectionType: 0
   enemyMaxHealth: 70
