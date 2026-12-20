@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
   enemyName: Wolf
   enemySprite: {fileID: 21300000, guid: 5969774951ca3ee4caa8790d5b31a893, type: 3}
+  visualScale: 0.88
   enemyType: 0
   actionSelectionType: 0
   enemyMaxHealth: 45

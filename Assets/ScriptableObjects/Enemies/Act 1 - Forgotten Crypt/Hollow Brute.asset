@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
   enemyName: Hollow Brute
   enemySprite: {fileID: 21300000, guid: 17af4566e5ec48d40a4ab7ca216b858b, type: 3}
+  visualScale: 1.12
   enemyType: 1
   actionSelectionType: 0
   enemyMaxHealth: 50

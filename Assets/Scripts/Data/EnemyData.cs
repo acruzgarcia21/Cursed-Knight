@@ -9,6 +9,9 @@ public class EnemyData : ScriptableObject
     [Header("General")] 
     public string enemyName;
     public Sprite enemySprite;
+    [Min(0.1f), Tooltip("Sprite size multiplier before elite, boss and formation adjustments.")]
+    public float visualScale = 1f;
+    [Range(0.1f, 1.46f)] public float quadScaleLimit = 1.23f;
     public EnemyType enemyType;
     public ActionSelectionType actionSelectionType;
     

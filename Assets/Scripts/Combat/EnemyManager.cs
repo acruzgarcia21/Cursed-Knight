@@ -107,6 +107,19 @@ public class EnemyManager : MonoBehaviour
 
         float artScale = enemyData.enemyType == EnemyData.EnemyType.Elite ? eliteScale : 1f;
         if (isBoss || enemyData.enemyType == EnemyData.EnemyType.Boss) artScale = bossScale;
+        artScale *= enemyData.visualScale;
+
+        // The base sprite box is 200 canvas units wide. Leave clearance between adjacent targets.
+        if (_activeFormation == doubleFormation) artScale = Mathf.Min(artScale, 1.72f);
+        else if (_activeFormation == tripleFormation) artScale = Mathf.Min(artScale, 1.55f);
+        else if (_activeFormation == quadFormation) artScale = Mathf.Min(artScale, enemyData.quadScaleLimit);
+        else if (_activeFormation == bossSummonFormation)
+        {
+            // Reserve the center slot for a 490-wide boss and 124-wide summons on either side.
+            bool bossSlot = spawnPosition == _activeFormation.GetChild(0);
+            artScale = Mathf.Min(artScale, bossSlot ? 2.45f : 0.62f);
+        }
+
         enemyObject.GetComponent<EnemyDisplay>().SetArtScale(artScale);
 
         var enemy = enemyObject.GetComponent<Enemy>();
