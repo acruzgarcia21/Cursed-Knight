@@ -83,7 +83,9 @@ public class BattleManager : MonoBehaviour
     {
         if (!_turnManager.IsCombatActive()) return;
         
-        if (_currentNodeType == Map.MapNodeType.Boss && _runManager.GetCurrentAct() == RunManager.CurrentAct.ActThree)
+        bool finalBoss = _currentNodeType == Map.MapNodeType.Boss &&
+                         _runManager.GetCurrentAct() == RunManager.CurrentAct.ActThree;
+        if (finalBoss)
         {
             _runManager.EndRun();
         }
@@ -92,6 +94,12 @@ public class BattleManager : MonoBehaviour
         
         _turnManager.EndCombat();
         
+        if (finalBoss)
+        {
+            _runManager.FadeToRunComplete();
+            return;
+        }
+
         _rewardManager.StartRewards(_currentNodeType, isFinalStage);
     }
 

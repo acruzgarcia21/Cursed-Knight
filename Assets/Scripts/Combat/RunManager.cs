@@ -425,6 +425,21 @@ public class RunManager : MonoBehaviour
         }
     }
 
+    public void FadeToRunComplete()
+    {
+        StartCoroutine(ResolveRunComplete());
+    }
+
+    private IEnumerator ResolveRunComplete()
+    {
+        // An immediate kill can happen while the encounter is still fading in.
+        while (_isMovingToNode) yield return null;
+
+        yield return screenTransitionDisplay.FadeToBlack();
+        runCompleteScreenDisplay.DisplayRunCompleteScreen();
+        yield return screenTransitionDisplay.FadeToInvisible();
+    }
+
     private void MoveToNextAct()
     {
         switch (_currentAct)
@@ -449,9 +464,6 @@ public class RunManager : MonoBehaviour
                 _rewardManager.ActSetup(_currentAct);
 
                 StartAct();
-                break;
-            case CurrentAct.ActThree:
-                runCompleteScreenDisplay.DisplayRunCompleteScreen();
                 break;
         }
     }
