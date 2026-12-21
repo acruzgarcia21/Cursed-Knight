@@ -153,7 +153,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 21300000, guid: 820966317c469bf42bb51a837c996b80, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -239,8 +239,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -150}
-  m_SizeDelta: {x: 360, y: 64}
+  m_AnchoredPosition: {x: 0, y: -108}
+  m_SizeDelta: {x: 340, y: 82}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7695905016963042337
 CanvasRenderer:
@@ -301,10 +301,10 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 0.09019608, g: 0.09803922, b: 0.13725491, a: 1}
-    m_HighlightedColor: {r: 0.44313726, g: 0.1882353, b: 0.2784314, a: 1}
-    m_PressedColor: {r: 0.29411766, g: 0.1254902, b: 0.1882353, a: 1}
-    m_SelectedColor: {r: 0.44313726, g: 0.1882353, b: 0.2784314, a: 1}
+    m_NormalColor: {r: 1.000000, g: 1.000000, b: 1.000000, a: 1}
+    m_HighlightedColor: {r: 1.000000, g: 0.858824, b: 0.666667, a: 1}
+    m_PressedColor: {r: 0.756863, g: 0.607843, b: 0.501961, a: 1}
+    m_SelectedColor: {r: 1.000000, g: 0.858824, b: 0.666667, a: 1}
     m_DisabledColor: {r: 0.33333334, g: 0.31764707, b: 0.35686275, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.15
@@ -371,7 +371,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 70}
+  m_AnchoredPosition: {x: 0, y: 52}
   m_SizeDelta: {x: 1500, y: 200}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8677708707377364893
@@ -429,8 +429,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 120
-  m_fontSizeBase: 120
+  m_fontSize: 114
+  m_fontSizeBase: 114
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -439,7 +439,7 @@ MonoBehaviour:
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
-  m_characterSpacing: 14
+  m_characterSpacing: 6
   m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0

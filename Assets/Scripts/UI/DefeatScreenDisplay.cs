@@ -25,39 +25,41 @@ public class DefeatScreenDisplay : MonoBehaviour
         if (_isLeaving) return;
 
         _isLeaving = true;
+        returnButtonGroup.interactable = false;
+        returnButtonGroup.blocksRaycasts = false;
+        StartCoroutine(ReturnToMenu());
+    }
+
+    private IEnumerator ReturnToMenu()
+    {
+        yield return Fade(defeatTextGroup, returnButtonFadeDuration, 0f, returnButtonGroup);
         Time.timeScale = 1f;
         Loader.Load(Loader.Scene.MainMenuScene);
     }
-    
-    private IEnumerator FadeIn(CanvasGroup canvasGroup, float fadeDuration)
+
+    private static IEnumerator Fade(CanvasGroup group, float duration, float target, CanvasGroup companion = null)
     {
-        canvasGroup.alpha = 0;
-
-        var elapsedTime = 0f;
-
-        while (elapsedTime < fadeDuration)
+        float start = group.alpha;
+        for (float elapsed = 0f; elapsed < duration; elapsed += Time.unscaledDeltaTime)
         {
-            elapsedTime += Time.unscaledDeltaTime;
-            var progress = fadeDuration > 0f ? Mathf.Clamp01(elapsedTime / fadeDuration) : 1f;
-
-            canvasGroup.alpha = Mathf.Lerp(0f, 1f, progress);
-
+            group.alpha = Mathf.SmoothStep(start, target, elapsed / duration);
+            if (companion != null) companion.alpha = group.alpha;
             yield return null;
         }
 
-        canvasGroup.alpha = 1;
+        group.alpha = target;
+        if (companion != null) companion.alpha = target;
     }
 
     private IEnumerator PlayDefeatSequence()
     {
         defeatScreen.SetActive(true);
 
-        yield return FadeIn(backgroundGroup, backgroundFadeDuration);
-        yield return FadeIn(defeatTextGroup, defeatTextFadeDuration);
-        yield return FadeIn(returnButtonGroup, returnButtonFadeDuration);
+        yield return Fade(backgroundGroup, backgroundFadeDuration, 1f);
+        yield return Fade(defeatTextGroup, defeatTextFadeDuration, 1f);
+        yield return Fade(returnButtonGroup, returnButtonFadeDuration, 1f);
 
         returnButtonGroup.interactable = true;
         returnButtonGroup.blocksRaycasts = true;
     }
 }
-                
