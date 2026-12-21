@@ -46,6 +46,7 @@ public class SettingsDisplay : MonoBehaviour
     {
         gameObject.SetActive(true);
         ShowAudioPanel();
+        backButton.GetComponent<UnityEngine.UI.Button>()?.Select();
     }
 
     public void HideSettingsScreen()

@@ -46,6 +46,9 @@ public class MapDisplay : MonoBehaviour
         _audioManager = FindAnyObjectByType<AudioManager>();
         _runManager.OnNodeChanged += HandleNodeChanged;
         
+        // Cover the combat HUD behind the transparent edges of the parchment.
+        var backdrop = mapScreen.AddComponent<Image>();
+        backdrop.color = new Color32(12, 13, 23, 255);
         mapScreen.SetActive(false);
         closeButton.SetActive(false);
     }

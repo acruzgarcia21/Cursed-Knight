@@ -51,24 +51,54 @@ public class PauseMenuDisplay : MonoBehaviour
         ? abandonRunConfirmationScreen.transform
         : pauseMenuPrefab.transform;
 
+    // Keep directional navigation inside the active menu, even over a selectable HUD.
+    private static void FocusButtons(GameObject panel, bool horizontal, string initialButton)
+    {
+        var buttons = panel.GetComponentsInChildren<Button>();
+        if (buttons.Length == 0) return;
+
+        for (int i = 0; i < buttons.Length; i++)
+        {
+            var previous = buttons[(i + buttons.Length - 1) % buttons.Length];
+            var next = buttons[(i + 1) % buttons.Length];
+            var navigation = new Navigation { mode = Navigation.Mode.Explicit };
+            if (horizontal)
+            {
+                navigation.selectOnLeft = previous;
+                navigation.selectOnRight = next;
+            }
+            else
+            {
+                navigation.selectOnUp = previous;
+                navigation.selectOnDown = next;
+            }
+            buttons[i].navigation = navigation;
+        }
+
+        System.Array.Find(buttons, button => button.name == initialButton)?.Select();
+    }
+
     public void ShowPauseScreen()
     {
         pauseMenuPrefab.SetActive(true);
+        FocusButtons(pauseMenuPrefab, false, "ResumeButton");
     }
 
     public void HidePauseScreen()
     {
         pauseMenuPrefab.SetActive(false);
-        HideAbandonRunConfirmationScreen();
+        abandonRunConfirmationScreen.SetActive(false);
     }
 
     public void ShowAbandonRunConfirmationScreen()
     {
         abandonRunConfirmationScreen.SetActive(true);
+        FocusButtons(abandonRunConfirmationScreen, true, "CancelButton");
     }
-    
+
     public void HideAbandonRunConfirmationScreen()
     {
         abandonRunConfirmationScreen.SetActive(false);
+        FocusButtons(pauseMenuPrefab, false, "GiveUpButton");
     }
 }

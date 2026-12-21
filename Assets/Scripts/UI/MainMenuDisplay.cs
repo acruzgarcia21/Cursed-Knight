@@ -18,6 +18,7 @@ namespace UI
 
         private SettingsDisplay _settings;
         private OptionsManager _optionsManager;
+        
         private bool _settingsOpen;
         private bool _settingsSaveFailed;
         private bool _isLoading;
@@ -26,7 +27,9 @@ namespace UI
         {
             _optionsManager = GameManager.Instance.OptionsManager;
             _optionsManager.OnSettingsSaveFailed += HandleSettingsSaveFailed;
+            
             continueButton.interactable = SaveManager.HasRunSave();
+            
             GameManager.Instance.AudioManager.PlayMainMenuMusic();
 
             if (GameManager.Instance.ConsumeRunLoadFailed())
@@ -72,9 +75,12 @@ namespace UI
 
             // Back and Escape both close and save through SettingsDisplay.
             if (_settings.IsSettingsScreenOpen()) return;
+            
             _settingsOpen = false;
+            
             title.SetActive(true);
             buttonContainer.SetActive(true);
+            
             if (_settingsSaveFailed)
             {
                 failureTitle.text = "Unable to Save Settings";
@@ -93,8 +99,10 @@ namespace UI
         public void OnDismissLoadFailureClicked()
         {
             loadFailurePopup.SetActive(false);
+            
             if (_settingsSaveFailed) optionsButton.Select();
             else if (continueButton.interactable) continueButton.Select();
+            
             _settingsSaveFailed = false;
         }
 
@@ -103,6 +111,7 @@ namespace UI
             if (_isLoading) return;
 
             _isLoading = true;
+            
             GameManager.Instance.SetRunStartRequest(GameManager.RunStartRequest.NewRun);
             Loader.Load(Loader.Scene.GameplayScene);
         }

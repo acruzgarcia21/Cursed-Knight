@@ -15,13 +15,14 @@ public class PauseManager : MonoBehaviour
 
     private void Awake()
     {
-        _saveManager = FindAnyObjectByType<SaveManager>();
-        _saveManager.OnSaveFailed += HandleSaveFailed;
+        _saveManager    = FindAnyObjectByType<SaveManager>();
         _optionsManager = FindAnyObjectByType<OptionsManager>();
+        _runManager     = FindAnyObjectByType<RunManager>();
+        
+        _saveManager.OnSaveFailed            += HandleSaveFailed;
         _optionsManager.OnSettingsSaveFailed += HandleSettingsSaveFailed;
-        _runManager = FindAnyObjectByType<RunManager>();
-        _runManager.OnRouteUnavailable += HandleRouteUnavailable;
-        _runManager.OnRunEnded += HandleRunEnded;
+        _runManager.OnRouteUnavailable       += HandleRouteUnavailable;
+        _runManager.OnRunEnded               += HandleRunEnded;
     }
 
     private void OnDestroy()

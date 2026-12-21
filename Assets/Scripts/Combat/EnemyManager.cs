@@ -25,8 +25,8 @@ public class EnemyManager : MonoBehaviour
     private BattleManager _battleManager;
     private TurnManager _turnManager;
 
-    private int enemiesKilled;
-    private int pendingEnemyDeaths;
+    private int _enemiesKilled;
+    private int _pendingEnemyDeaths;
     
     private void Awake()
     {
@@ -68,7 +68,9 @@ public class EnemyManager : MonoBehaviour
     {
         if (encounter == null || encounter.enemies == null || encounter.enemies.Count == 0) return false;
         if (enemyPrefab == null || !enemyPrefab.TryGetComponent<Enemy>(out _)) return false;
+        
         var formation = GetFormation(encounter);
+        
         if (enemyContainer == null || formation == null || formation.childCount < encounter.enemies.Count)
             return false;
 
@@ -77,12 +79,12 @@ public class EnemyManager : MonoBehaviour
 
     public void BattleSetup(EncounterData encounter, bool isBossBattle)
     {
-        enemiesKilled = 0;
+        _enemiesKilled = 0;
         _activeFormation = GetFormation(encounter);
 
-        for (int i = 0; i < encounter.enemies.Count; i++)
+        for (var i = 0; i < encounter.enemies.Count; i++)
         {
-            bool isBoss = isBossBattle && i == 0;
+            var isBoss = isBossBattle && i == 0;
             SpawnEnemy(encounter.enemies[i], _activeFormation.GetChild(i), isBoss);
         }
 
@@ -94,7 +96,7 @@ public class EnemyManager : MonoBehaviour
 
     public bool HasPendingDeaths()
     {
-        return pendingEnemyDeaths > 0;
+        return _pendingEnemyDeaths > 0;
     }
 
     private Enemy SpawnEnemy(EnemyData enemyData, Transform spawnPosition, bool isBoss = false)
@@ -105,18 +107,18 @@ public class EnemyManager : MonoBehaviour
         enemyObject.transform.localRotation = Quaternion.identity;
         enemyObject.transform.localScale = Vector3.one;
 
-        float artScale = enemyData.enemyType == EnemyData.EnemyType.Elite ? eliteScale : 1f;
+        var artScale = enemyData.enemyType == EnemyData.EnemyType.Elite ? eliteScale : 1f;
         if (isBoss || enemyData.enemyType == EnemyData.EnemyType.Boss) artScale = bossScale;
         artScale *= enemyData.visualScale;
 
         // The base sprite box is 200 canvas units wide. Leave clearance between adjacent targets.
-        if (_activeFormation == doubleFormation) artScale = Mathf.Min(artScale, 1.72f);
+        if (_activeFormation == doubleFormation) artScale      = Mathf.Min(artScale, 1.72f);
         else if (_activeFormation == tripleFormation) artScale = Mathf.Min(artScale, 1.55f);
-        else if (_activeFormation == quadFormation) artScale = Mathf.Min(artScale, enemyData.quadScaleLimit);
+        else if (_activeFormation == quadFormation) artScale   = Mathf.Min(artScale, enemyData.quadScaleLimit);
         else if (_activeFormation == bossSummonFormation)
         {
             // Reserve the center slot for a 490-wide boss and 124-wide summons on either side.
-            bool bossSlot = spawnPosition == _activeFormation.GetChild(0);
+            var bossSlot = spawnPosition == _activeFormation.GetChild(0);
             artScale = Mathf.Min(artScale, bossSlot ? 2.45f : 0.62f);
         }
 
@@ -171,7 +173,7 @@ public class EnemyManager : MonoBehaviour
     public IEnumerator ProcessEnemyTurn(Player player)
     {
         var currentEnemies = GetLivingEnemies();
-        var seconds = 1.5f;
+        const float seconds = 1.5f;
         
         foreach (var enemy in currentEnemies)
         {
@@ -209,8 +211,8 @@ public class EnemyManager : MonoBehaviour
     {
         if (!_currentEnemies.Remove(enemyToRemove)) return;
 
-        enemiesKilled++;
-        pendingEnemyDeaths++;
+        _enemiesKilled++;
+        _pendingEnemyDeaths++;
         
         StartCoroutine(ResolveEnemyDeath(enemyToRemove));
         
@@ -228,10 +230,10 @@ public class EnemyManager : MonoBehaviour
         
         Destroy(enemy.gameObject);
         
-        pendingEnemyDeaths--;
+        _pendingEnemyDeaths--;
         
         // Okay for now, will change later
-        if (AllEnemiesDead() && pendingEnemyDeaths == 0)
+        if (AllEnemiesDead() && _pendingEnemyDeaths == 0)
         {
             BattleManager.Instance.WinBattle();
         }
@@ -310,8 +312,8 @@ public class EnemyManager : MonoBehaviour
     {
         return GetAvailableSpawnSlots().Count >= requiredSlots;
     }
-    
-    public int GetLivingEnemyCount(EnemyData enemyData)
+
+    private int GetLivingEnemyCount(EnemyData enemyData)
     {
         if (enemyData == null)
         {
@@ -333,7 +335,7 @@ public class EnemyManager : MonoBehaviour
 
     public int GetNumEnemiesKilled()
     {
-        return enemiesKilled;
+        return _enemiesKilled;
     }
 
     public bool CanSummonToDesiredCount(EnemyData enemyToSummon, int desiredLivingCount)
