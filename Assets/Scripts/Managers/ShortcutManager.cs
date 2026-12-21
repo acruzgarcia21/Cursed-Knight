@@ -70,7 +70,7 @@ public class ShortcutManager : MonoBehaviour
 
     private bool CanUseShortcuts()
     {
-        if (_pauseManager.GetIsGamePaused()) return false;
+        if (_pauseManager.GetIsGamePaused() || uiManager.IsTransitioning) return false;
         if (uiManager.IsConfirmingEndTurn()) return false;
         if (!_turnManager.IsCombatActive()) return false;
 

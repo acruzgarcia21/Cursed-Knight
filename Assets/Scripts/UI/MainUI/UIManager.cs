@@ -4,7 +4,10 @@ public class UIManager : MonoBehaviour
 {
     private GameObject _endTurnConfirmationScreen;
 
+    private RunManager _runManager;
     private TurnManager _turnManager;
+
+    public bool IsTransitioning => _runManager.IsTransitioning;
     private MapDisplay _mapDisplay;
     private CardViewDisplay _cardViewDisplay;
     private OptionsManager _optionsManager;
@@ -12,6 +15,7 @@ public class UIManager : MonoBehaviour
     private void Awake()
     {
         _endTurnConfirmationScreen = FindAnyObjectByType<EndTurnConfirmationDisplay>(FindObjectsInactive.Include).gameObject;
+        _runManager = FindAnyObjectByType<RunManager>();
         _turnManager = FindAnyObjectByType<TurnManager>();
         _mapDisplay = FindAnyObjectByType<MapDisplay>(FindObjectsInactive.Include);
         _cardViewDisplay = FindAnyObjectByType<CardViewDisplay>(FindObjectsInactive.Include);
@@ -26,7 +30,7 @@ public class UIManager : MonoBehaviour
 
     public bool IsCombatInputBlocked()
     {
-        return Time.timeScale == 0f || _mapDisplay.IsMapOpen() ||
+        return Time.timeScale == 0f || IsTransitioning || _mapDisplay.IsMapOpen() ||
                _cardViewDisplay.IsCardViewOpen() || IsConfirmingEndTurn();
     }
 

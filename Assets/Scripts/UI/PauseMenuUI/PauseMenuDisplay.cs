@@ -47,6 +47,10 @@ public class PauseMenuDisplay : MonoBehaviour
         _warningLabel = label;
     }
 
+    public Transform ActivePanel => abandonRunConfirmationScreen.activeSelf
+        ? abandonRunConfirmationScreen.transform
+        : pauseMenuPrefab.transform;
+
     public void ShowPauseScreen()
     {
         pauseMenuPrefab.SetActive(true);

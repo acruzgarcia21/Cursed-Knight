@@ -41,6 +41,8 @@ public class RunManager : MonoBehaviour
     private SaveManager _saveManager;
     private AudioManager _audioManager;
     
+    public bool IsTransitioning => _isMovingToNode || screenTransitionDisplay.IsFading;
+
     private bool _isMovingToNode;
     private bool _runEnded;
 
@@ -319,6 +321,7 @@ public class RunManager : MonoBehaviour
         try
         {
             _audioManager.PlayMapNodeSelectSound();
+            screenTransitionDisplay.BlockInput();
             yield return clickedNode.GetComponent<MapNodeDisplay>().PlaySelectionPulse();
 
             yield return screenTransitionDisplay.FadeToBlack();

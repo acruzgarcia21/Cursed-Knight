@@ -26,14 +26,21 @@ public class MapNodeDisplay : MonoBehaviour, IPointerClickHandler
 
     private OptionsManager _optionsManager;
     private Color _currentNodeImageOriginalColor;
+    private bool _visualsInitialized;
 
     private void Awake()
     {
         _optionsManager = FindAnyObjectByType<OptionsManager>();
         UpdateNodeSprite();
-        currentNodeHighlight.SetActive(false);
+    }
 
+    // A node change can refresh an inactive map before Unity calls Awake.
+    private void InitializeVisuals()
+    {
+        if (_visualsInitialized) return;
         _currentNodeImageOriginalColor = currentNodeImage.color;
+        _visualsInitialized = true;
+        currentNodeHighlight.SetActive(false);
     }
     
     public void OnPointerClick(PointerEventData eventData)
@@ -63,24 +70,28 @@ public class MapNodeDisplay : MonoBehaviour, IPointerClickHandler
 
     public void ApplyVisitedNodeEffects()
     {
+        InitializeVisuals();
         currentNodeHighlight.SetActive(false);
         currentNodeImage.color = currentNodeImageColor;
     }
     
     public void ApplyCurrentNodeEffects()
     {
+        InitializeVisuals();
         currentNodeHighlight.SetActive(true);
         currentNodeImage.color = _currentNodeImageOriginalColor;
     }
     
     public void ApplyNormalNodeEffects()
     {
+        InitializeVisuals();
         currentNodeHighlight.SetActive(false);
         currentNodeImage.color = _currentNodeImageOriginalColor;
     }
 
     public void UpdateNodeSprite()
     {
+        InitializeVisuals();
         currentNodeImage.sprite = currentNode.nodeType switch
         {
             Map.MapNodeType.Battle => battleNodeSprite,

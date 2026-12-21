@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.EventSystems;
 
 public class PauseManager : MonoBehaviour
 {
@@ -115,10 +116,28 @@ public class PauseManager : MonoBehaviour
     }
     
 
-    public bool PauseForSettings()
+    private void LateUpdate()
     {
-        if (_isGamePaused || _runManager.HasRunEnded()) return false;
+        if (!_isGamePaused) return;
 
+        // Automatic UI navigation can move focus through a full-screen pointer blocker.
+        var events = EventSystem.current;
+        var selected = events?.currentSelectedGameObject;
+        if (selected == null) return;
+
+        var modal = settingsDisplay.IsSettingsScreenOpen()
+            ? settingsDisplay.transform
+            : pauseMenuDisplay.ActivePanel;
+        if (!selected.transform.IsChildOf(modal)) events.SetSelectedGameObject(null);
+    }
+
+    public bool PauseForSettings() => TryPause();
+
+    private bool TryPause()
+    {
+        if (_isGamePaused || _runManager.HasRunEnded() || _runManager.IsTransitioning) return false;
+
+        EventSystem.current?.SetSelectedGameObject(null);
         _isGamePaused = true;
         Time.timeScale = 0;
         return true;
@@ -126,11 +145,7 @@ public class PauseManager : MonoBehaviour
 
     public void PauseGame()
     {
-        if (_runManager.HasRunEnded()) return;
-
-        _isGamePaused = true;
-
-        Time.timeScale = 0;
+        if (!TryPause()) return;
         
         pauseMenuDisplay.ShowPauseScreen();
     }

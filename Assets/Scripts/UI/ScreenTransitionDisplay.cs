@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEngine;
+using UnityEngine.EventSystems;
 
 public class ScreenTransitionDisplay : MonoBehaviour
 {
@@ -16,6 +17,15 @@ public class ScreenTransitionDisplay : MonoBehaviour
         var overlayImage = GetComponent<UnityEngine.UI.Image>();
         overlayImage.raycastTarget = true;
         canvasGroup.blocksRaycasts = false;
+    }
+
+    public bool IsFading => canvasGroup.blocksRaycasts;
+
+    public void BlockInput()
+    {
+        canvasGroup.blocksRaycasts = true;
+        // Raycasts alone do not block Submit on a previously selected button.
+        EventSystem.current?.SetSelectedGameObject(null);
     }
 
     public IEnumerator FadeToInvisible()
@@ -40,7 +50,7 @@ public class ScreenTransitionDisplay : MonoBehaviour
     
     public IEnumerator FadeToBlack()
     {
-        canvasGroup.blocksRaycasts = true;
+        BlockInput();
         _elapsedTime = 0;
         _progress = 0;
         
@@ -59,7 +69,7 @@ public class ScreenTransitionDisplay : MonoBehaviour
 
     private void UpdateFadeProgress()
     {
-        _elapsedTime += Time.deltaTime;
+        _elapsedTime += Time.unscaledDeltaTime;
         _progress = fadeDuration > 0f ? Mathf.Clamp01(_elapsedTime / fadeDuration) : 1f;
     }
 }
