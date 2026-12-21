@@ -26,8 +26,21 @@ public class RestButtonSlide : MonoBehaviour, IPointerEnterHandler, IPointerExit
 
     private void Update()
     {
-        float target = _hovered && _button.IsInteractable() ? 1f : 0f;
-        if (_progress == target) return;
+        if (!_hovered && _progress == 0f) return;
+
+        var options = GameManager.Instance?.OptionsManager;
+        if (options != null && options.GetReduceMotion())
+        {
+            if (_progress != 0f)
+            {
+                _progress = 0f;
+                _rect.anchoredPosition = _origin;
+            }
+            return;
+        }
+
+        var target = _hovered && _button.IsInteractable() ? 1f : 0f;
+        if (Mathf.Approximately(_progress, target)) return;
 
         _progress = Mathf.MoveTowards(_progress, target, Time.unscaledDeltaTime / Duration);
         _rect.anchoredPosition = _origin + Vector2.right * Mathf.SmoothStep(0f, Distance, _progress);

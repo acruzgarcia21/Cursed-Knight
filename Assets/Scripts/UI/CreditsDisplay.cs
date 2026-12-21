@@ -3,7 +3,7 @@ using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
-public class CreditsDisplay : MonoBehaviour, IPointerClickHandler, IScrollHandler
+public class CreditsDisplay : MonoBehaviour, IPointerClickHandler, IScrollHandler, IBeginDragHandler
 {
     [SerializeField] private ScrollRect creditsScrollRect;
     [SerializeField] private TMP_Text creditsText;
@@ -45,14 +45,27 @@ public class CreditsDisplay : MonoBehaviour, IPointerClickHandler, IScrollHandle
         _wheelVelocity = 0f;
     }
 
+    public void OnBeginDrag(PointerEventData eventData)
+    {
+        if (eventData.button == PointerEventData.InputButton.Left) TakeManualControl();
+    }
+
+    private void TakeManualControl()
+    {
+        _autoRoll = false;
+        ClearWheelMotion();
+    }
+
     private void LateUpdate()
     {
         if (_isLeaving) return;
-        // Give dragging and the scrollbar priority over scripted motion.
-        if (Input.GetMouseButton(0))
+
+        // The scrollbar handles its own pointer events separately from the scroll view.
+        var scrollbar = creditsScrollRect.verticalScrollbar;
+        if (Input.GetMouseButtonDown(0) && scrollbar != null && scrollbar.isActiveAndEnabled &&
+            RectTransformUtility.RectangleContainsScreenPoint((RectTransform)scrollbar.transform, Input.mousePosition))
         {
-            _autoRoll = false;
-            ClearWheelMotion();
+            TakeManualControl();
             return;
         }
 
