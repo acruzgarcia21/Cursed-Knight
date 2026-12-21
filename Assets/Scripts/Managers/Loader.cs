@@ -27,6 +27,6 @@ public static class Loader
             _ => throw new System.ArgumentOutOfRangeException()
         };
 
-        SceneManager.LoadScene(sceneName);
+        SceneManager.LoadSceneAsync(sceneName);
     }
 }

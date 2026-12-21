@@ -1,14 +1,24 @@
 using UnityEngine;
+using UnityEngine.UI;
 
 public class LoaderCallback : MonoBehaviour
 {
-    private bool _isFirstUpdate = true;
+    [SerializeField] private Image crest;
+
+    private const float PulseSeconds = 1.8f;
+    private float _elapsed;
+
+    private void Start()
+    {
+        Loader.LoaderCallback();
+        var options = GameManager.Instance?.OptionsManager;
+        enabled = crest != null && (options == null || !options.GetReduceMotion());
+    }
 
     private void Update()
     {
-        if (!_isFirstUpdate) return;
-
-        _isFirstUpdate = false;
-        Loader.LoaderCallback();
+        _elapsed += Time.unscaledDeltaTime;
+        var alpha = 0.85f + 0.15f * Mathf.Cos(_elapsed * 2f * Mathf.PI / PulseSeconds);
+        crest.canvasRenderer.SetAlpha(alpha);
     }
 }
