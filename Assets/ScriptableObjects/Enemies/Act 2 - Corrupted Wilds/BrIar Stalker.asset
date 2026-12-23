@@ -17,7 +17,7 @@ MonoBehaviour:
   visualScale: 1.24
   enemyType: 0
   actionSelectionType: 0
-  enemyMaxHealth: 50
+  enemyMaxHealth: 40
   enemyActions:
   - actionName: Hide
     damage: 0
@@ -39,7 +39,7 @@ MonoBehaviour:
     appliesCounterAttack: 0
     counterAttackDamage: 0
   - actionName: Ambush (Heavy Attack)
-    damage: 18
+    damage: 12
     hitCount: 1
     blockAmount: 0
     healingAmount: 0

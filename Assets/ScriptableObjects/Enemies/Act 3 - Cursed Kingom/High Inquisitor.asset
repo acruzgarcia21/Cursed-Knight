@@ -18,10 +18,10 @@ MonoBehaviour:
   quadScaleLimit: 1.46
   enemyType: 0
   actionSelectionType: 1
-  enemyMaxHealth: 65
+  enemyMaxHealth: 52
   enemyActions:
   - actionName: Attack
-    damage: 16
+    damage: 10
     hitCount: 1
     blockAmount: 0
     healingAmount: 0
@@ -64,7 +64,7 @@ MonoBehaviour:
     enemiesToSummon: 0
     appliesStatus: 1
     statusType: 0
-    statusAmount: 2
+    statusAmount: 1
     statusDuration: 2
     statusTarget: 2
     selectionWeight: 2
@@ -75,7 +75,7 @@ MonoBehaviour:
     damage: 0
     hitCount: 0
     blockAmount: 0
-    healingAmount: 10
+    healingAmount: 6
     healingTarget: 1
     enemyToSummon: {fileID: 0}
     enemiesToSummon: 0

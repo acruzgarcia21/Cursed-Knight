@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Vicious Resolve
   m_EditorClassIdentifier: Assembly-CSharp::Power
   cardName: Vicious Resolve
-  cardDescription: Whenever you play an Attack, gain {powerStatusAmount} Block.
+  cardDescription: Whenever you play an Attack, gain {statusAmount} Block.
   cardID: vicious_resolve
   cardType: 3
   targetType: 3
@@ -27,7 +27,7 @@ MonoBehaviour:
   cardHealthLoss: 0
   cardEnergyGain: 0
   appliesStatus: 1
-  statusTargetType: 0
+  statusTargetType: 3
   statusType: 6
   statusAmount: 1
   statusDuration: -1

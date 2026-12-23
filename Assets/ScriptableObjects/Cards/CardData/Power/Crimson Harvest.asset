@@ -13,12 +13,12 @@ MonoBehaviour:
   m_Name: Crimson Harvest
   m_EditorClassIdentifier: Assembly-CSharp::Power
   cardName: Crimson Harvest
-  cardDescription: Whenever an enemy with Bleed dies, heal 2 HP.
+  cardDescription: Heal {statusAmount} HP when a bleeding enemy dies.
   cardID: crimson_harvest
   cardType: 3
   targetType: 3
   cardSprite: {fileID: 21300000, guid: 8087b4c39712a0b4d8fd536818c58078, type: 3}
-  cardEnergyCost: 2
+  cardEnergyCost: 1
   cardCorruptionGain: 0
   cardsToDraw: 0
   cardsToDiscardRandomly: 0
@@ -26,11 +26,11 @@ MonoBehaviour:
   cardHealthGain: 0
   cardHealthLoss: 0
   cardEnergyGain: 0
-  appliesStatus: 0
-  statusTargetType: 0
-  statusType: 0
-  statusAmount: 0
-  statusDuration: 0
+  appliesStatus: 1
+  statusTargetType: 3
+  statusType: 15
+  statusAmount: 2
+  statusDuration: -1
   retain: 0
   exhaust: 0
   spectral: 0
@@ -40,7 +40,7 @@ MonoBehaviour:
   createdCardDestination: 0
   reducesNextAttackEnergy: 0
   energyToReduce: 0
-  upgradedEnergyCost: 0
+  upgradedEnergyCost: 1
   upgradedCorruptionGain: 0
   upgradedCardsToDraw: 0
   upgradedCardsToDiscardRandomly: 0
@@ -48,8 +48,8 @@ MonoBehaviour:
   upgradedCardHealthGain: 0
   upgradedCardHealthLoss: 0
   upgradedCardEnergyGain: 0
-  upgradedStatusAmount: 0
-  upgradedStatusDuration: 0
+  upgradedStatusAmount: 4
+  upgradedStatusDuration: -1
   upgradedCardsToCreate: 0
   upgradedEnergyToReduce: 0
   statusToCreate:

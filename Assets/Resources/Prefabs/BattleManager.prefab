@@ -80,11 +80,12 @@ MonoBehaviour:
   - nodeType: 2
     selectionWeight: 15
   maxEliteNodeCount: 3
+  offerOpeningRest: 1
   battleEncounterPool:
   - {fileID: 11400000, guid: 352a8cb381966b74aac4e173aa9b95e3, type: 2}
   - {fileID: 11400000, guid: a3a7caf87c15eba47bdba03e304ca7b8, type: 2}
-  secondHalfBattleEncounterPool:
   - {fileID: 11400000, guid: a17b3ae35868d7149902a670e6756b2b, type: 2}
+  secondHalfBattleEncounterPool:
   - {fileID: 11400000, guid: 3ffa0b4cca9cfa44e854ba7a12325f3b, type: 2}
   - {fileID: 11400000, guid: 482b2dd627eacae44a6a9ab9d9fcfda7, type: 2}
   - {fileID: 11400000, guid: 1fd431a386108104b90eb716bc27827d, type: 2}
@@ -174,11 +175,12 @@ MonoBehaviour:
   - nodeType: 2
     selectionWeight: 20
   maxEliteNodeCount: 3
+  offerOpeningRest: 1
   battleEncounterPool:
   - {fileID: 11400000, guid: 3b173ad09aaeed04286ebe432b09ed3e, type: 2}
   - {fileID: 11400000, guid: 398663c73bb4738408d5ec859f8f80cb, type: 2}
-  secondHalfBattleEncounterPool:
   - {fileID: 11400000, guid: 38cfdc32ac04bb146ba482b2a14d27fd, type: 2}
+  secondHalfBattleEncounterPool:
   - {fileID: 11400000, guid: 832174460020bab44977fc31791dcc88, type: 2}
   - {fileID: 11400000, guid: 1272936c501d24e49b444025cc81d676, type: 2}
   eliteEncounterPool:

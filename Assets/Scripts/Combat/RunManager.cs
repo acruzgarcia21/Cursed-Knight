@@ -443,6 +443,12 @@ public class RunManager : MonoBehaviour
         yield return screenTransitionDisplay.FadeToInvisible();
     }
 
+    private void RecoverBetweenActs()
+    {
+        // Heal before the next act's opening checkpoint is captured.
+        _player.Heal(Mathf.CeilToInt(_player.GetMaxHealth() * 0.75f));
+    }
+
     private void MoveToNextAct()
     {
         switch (_currentAct)
@@ -455,6 +461,7 @@ public class RunManager : MonoBehaviour
                 _relicManager.LoadRelicPool(_currentAct);
                 _rewardManager.ActSetup(_currentAct);
                 
+                RecoverBetweenActs();
                 StartAct();
                 break;
             
@@ -466,6 +473,7 @@ public class RunManager : MonoBehaviour
                 _relicManager.LoadRelicPool(_currentAct);
                 _rewardManager.ActSetup(_currentAct);
 
+                RecoverBetweenActs();
                 StartAct();
                 break;
         }

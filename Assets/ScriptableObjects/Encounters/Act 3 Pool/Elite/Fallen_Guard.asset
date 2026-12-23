@@ -13,6 +13,5 @@ MonoBehaviour:
   m_Name: Fallen_Guard
   m_EditorClassIdentifier: Assembly-CSharp::EncounterData
   enemies:
-  - {fileID: 11400000, guid: bf80337a941edef4399a7dd6f0ad8032, type: 2}
-  - {fileID: 11400000, guid: bf80337a941edef4399a7dd6f0ad8032, type: 2}
   - {fileID: 11400000, guid: e6469477678118b42bd23e7e7f6ed7b1, type: 2}
+  - {fileID: 11400000, guid: bf80337a941edef4399a7dd6f0ad8032, type: 2}

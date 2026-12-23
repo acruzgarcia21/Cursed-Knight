@@ -29,7 +29,7 @@ MonoBehaviour:
   appliesStatus: 1
   statusTargetType: 0
   statusType: 2
-  statusAmount: 0
+  statusAmount: 1
   statusDuration: 2
   retain: 0
   exhaust: 0
@@ -48,14 +48,14 @@ MonoBehaviour:
   upgradedCardHealthGain: 0
   upgradedCardHealthLoss: 0
   upgradedCardEnergyGain: 0
-  upgradedStatusAmount: 0
+  upgradedStatusAmount: 1
   upgradedStatusDuration: 2
   upgradedCardsToCreate: 0
   upgradedEnergyToReduce: 0
-  cardDamage: 6
+  cardDamage: 9
   hitCount: 1
   scalesWithCorruption: 0
   corruptionDamagePerPoint: 0
-  upgradedCardDamage: 10
+  upgradedCardDamage: 13
   upgradedHitCount: 1
   upgradedCorruptionDamagePerPoint: 0

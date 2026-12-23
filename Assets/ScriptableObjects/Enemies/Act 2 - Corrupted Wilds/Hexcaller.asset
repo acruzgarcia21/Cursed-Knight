@@ -17,10 +17,10 @@ MonoBehaviour:
   visualScale: 1.08
   enemyType: 0
   actionSelectionType: 1
-  enemyMaxHealth: 50
+  enemyMaxHealth: 38
   enemyActions:
   - actionName: Attack
-    damage: 8
+    damage: 6
     hitCount: 1
     blockAmount: 0
     healingAmount: 0
@@ -48,7 +48,7 @@ MonoBehaviour:
     enemiesToSummon: 0
     appliesStatus: 1
     statusType: 1
-    statusAmount: 2
+    statusAmount: 1
     statusDuration: 2
     statusTarget: 1
     selectionWeight: 3
@@ -67,7 +67,7 @@ MonoBehaviour:
     enemiesToSummon: 0
     appliesStatus: 1
     statusType: 2
-    statusAmount: 2
+    statusAmount: 1
     statusDuration: 2
     statusTarget: 1
     selectionWeight: 1

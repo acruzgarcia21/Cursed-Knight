@@ -18,7 +18,7 @@ MonoBehaviour:
   cardType: 1
   targetType: 3
   cardSprite: {fileID: 21300000, guid: d3b0a941dd6d0474bbda1a46a77112c7, type: 3}
-  cardEnergyCost: 2
+  cardEnergyCost: 3
   cardCorruptionGain: 0
   cardsToDraw: 0
   cardsToDiscardRandomly: 0
@@ -40,7 +40,7 @@ MonoBehaviour:
   createdCardDestination: 0
   reducesNextAttackEnergy: 0
   energyToReduce: 0
-  upgradedEnergyCost: 2
+  upgradedEnergyCost: 3
   upgradedCorruptionGain: 0
   upgradedCardsToDraw: 0
   upgradedCardsToDiscardRandomly: 0
@@ -52,8 +52,8 @@ MonoBehaviour:
   upgradedStatusDuration: 0
   upgradedCardsToCreate: 0
   upgradedEnergyToReduce: 0
-  cardBlock: 20
+  cardBlock: 30
   bonusBlockIfEnemyHasBleed: 0
   appliesStatusToAllEnemies: 0
-  upgradedCardBlock: 28
+  upgradedCardBlock: 39
   upgradedBonusBlockIfEnemyHasBleed: 0

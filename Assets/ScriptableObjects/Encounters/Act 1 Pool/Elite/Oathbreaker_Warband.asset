@@ -14,6 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EncounterData
   enemies:
   - {fileID: 11400000, guid: 5b0c344a84d72594c8cb5adee0ba2630, type: 2}
-  - {fileID: 11400000, guid: edab3822c37d9bf4ebb129fde3f068b6, type: 2}
-  - {fileID: 11400000, guid: e542ee52ee60d124583d192d57e138a5, type: 2}
   - {fileID: 11400000, guid: e542ee52ee60d124583d192d57e138a5, type: 2}

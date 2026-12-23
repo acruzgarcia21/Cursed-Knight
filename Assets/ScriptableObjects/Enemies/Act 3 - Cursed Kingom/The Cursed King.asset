@@ -17,10 +17,10 @@ MonoBehaviour:
   visualScale: 2.06
   enemyType: 0
   actionSelectionType: 1
-  enemyMaxHealth: 220
+  enemyMaxHealth: 155
   enemyActions:
   - actionName: Attack
-    damage: 24
+    damage: 11
     hitCount: 1
     blockAmount: 0
     healingAmount: 0
@@ -37,7 +37,7 @@ MonoBehaviour:
     nextAttackBonusDamage: 0
     hidesEnemy: 0
   - actionName: Multi-Hit
-    damage: 8
+    damage: 4
     hitCount: 4
     blockAmount: 0
     healingAmount: 0
@@ -71,7 +71,7 @@ MonoBehaviour:
     nextAttackBonusDamage: 0
     hidesEnemy: 1
   - actionName: Heavy Attack
-    damage: 32
+    damage: 17
     hitCount: 1
     blockAmount: 0
     healingAmount: 0
@@ -80,7 +80,7 @@ MonoBehaviour:
     enemiesToSummon: 0
     appliesStatus: 1
     statusType: 4
-    statusAmount: 2
+    statusAmount: 1
     statusDuration: 2
     statusTarget: 1
     selectionWeight: 1
@@ -90,7 +90,7 @@ MonoBehaviour:
   - actionName: Royal Guard
     damage: 0
     hitCount: 0
-    blockAmount: 30
+    blockAmount: 12
     healingAmount: 0
     healingTarget: 0
     enemyToSummon: {fileID: 0}
@@ -107,14 +107,14 @@ MonoBehaviour:
   - actionName: Dark Decree
     damage: 0
     hitCount: 0
-    blockAmount: 30
+    blockAmount: 12
     healingAmount: 0
     healingTarget: 0
     enemyToSummon: {fileID: 0}
     enemiesToSummon: 0
     appliesStatus: 1
     statusType: 1
-    statusAmount: 4
+    statusAmount: 2
     statusDuration: 2
     statusTarget: 1
     selectionWeight: 1
@@ -122,15 +122,15 @@ MonoBehaviour:
     nextAttackBonusDamage: 0
     hidesEnemy: 0
   healthPhases:
-  - healthThreshold: 120
+  - healthThreshold: 75
     appliesStatus: 1
     statusType: 0
-    statusAmount: 4
+    statusAmount: 2
     statusDuration: -1
     replacesActions: 0
     replacementActions:
     - actionName: Heavy Attack
-      damage: 30
+      damage: 16
       hitCount: 1
       blockAmount: 0
       healingAmount: 0
@@ -139,7 +139,7 @@ MonoBehaviour:
       enemiesToSummon: 0
       appliesStatus: 1
       statusType: 4
-      statusAmount: 4
+      statusAmount: 1
       statusDuration: 2
       statusTarget: 1
       selectionWeight: 2
@@ -147,7 +147,7 @@ MonoBehaviour:
       nextAttackBonusDamage: 0
       hidesEnemy: 0
     - actionName: Attack
-      damage: 24
+      damage: 11
       hitCount: 1
       blockAmount: 0
       healingAmount: 0

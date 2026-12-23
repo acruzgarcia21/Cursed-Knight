@@ -40,7 +40,7 @@ MonoBehaviour:
   createdCardDestination: 0
   reducesNextAttackEnergy: 0
   energyToReduce: 0
-  upgradedEnergyCost: 1
+  upgradedEnergyCost: 2
   upgradedCorruptionGain: 0
   upgradedCardsToDraw: 0
   upgradedCardsToDiscardRandomly: 0
@@ -52,10 +52,10 @@ MonoBehaviour:
   upgradedStatusDuration: 0
   upgradedCardsToCreate: 0
   upgradedEnergyToReduce: 0
-  cardDamage: 8
+  cardDamage: 14
   hitCount: 1
   scalesWithCorruption: 0
   corruptionDamagePerPoint: 0
-  upgradedCardDamage: 12
+  upgradedCardDamage: 19
   upgradedHitCount: 1
   upgradedCorruptionDamagePerPoint: 0

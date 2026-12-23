@@ -18,7 +18,7 @@ MonoBehaviour:
   cardType: 3
   targetType: 3
   cardSprite: {fileID: 21300000, guid: 80faebcf7d5eff340934c1ac861e02ef, type: 3}
-  cardEnergyCost: 2
+  cardEnergyCost: 1
   cardCorruptionGain: 0
   cardsToDraw: 0
   cardsToDiscardRandomly: 0
@@ -27,9 +27,9 @@ MonoBehaviour:
   cardHealthLoss: 0
   cardEnergyGain: 0
   appliesStatus: 1
-  statusTargetType: 0
+  statusTargetType: 3
   statusType: 10
-  statusAmount: 0
+  statusAmount: 1
   statusDuration: -1
   retain: 0
   exhaust: 0
@@ -40,7 +40,7 @@ MonoBehaviour:
   createdCardDestination: 0
   reducesNextAttackEnergy: 0
   energyToReduce: 0
-  upgradedEnergyCost: 1
+  upgradedEnergyCost: 0
   upgradedCorruptionGain: 0
   upgradedCardsToDraw: 0
   upgradedCardsToDiscardRandomly: 0
@@ -48,7 +48,7 @@ MonoBehaviour:
   upgradedCardHealthGain: 0
   upgradedCardHealthLoss: 0
   upgradedCardEnergyGain: 0
-  upgradedStatusAmount: 0
+  upgradedStatusAmount: 1
   upgradedStatusDuration: -1
   upgradedCardsToCreate: 0
   upgradedEnergyToReduce: 0

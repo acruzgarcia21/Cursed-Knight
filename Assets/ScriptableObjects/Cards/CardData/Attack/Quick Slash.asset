@@ -56,6 +56,6 @@ MonoBehaviour:
   hitCount: 1
   scalesWithCorruption: 0
   corruptionDamagePerPoint: 0
-  upgradedCardDamage: 7
+  upgradedCardDamage: 6
   upgradedHitCount: 1
   upgradedCorruptionDamagePerPoint: 0

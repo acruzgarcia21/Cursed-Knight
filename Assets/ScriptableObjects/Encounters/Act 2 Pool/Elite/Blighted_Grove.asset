@@ -15,4 +15,4 @@ MonoBehaviour:
   formation: 4
   enemies:
   - {fileID: 11400000, guid: a117763202ededd4081e0771aba4ab84, type: 2}
-  - {fileID: 11400000, guid: 2e986f5ee7b0b8f4f8fd7f7263e6745c, type: 2}
+  - {fileID: 11400000, guid: 1c0b7d0a37093954fbb8c0ca13102958, type: 2}

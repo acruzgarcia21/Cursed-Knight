@@ -23,6 +23,9 @@ public class SettingsDisplay : MonoBehaviour
         _optionsManager = FindAnyObjectByType<OptionsManager>();
     }
 
+    private readonly MenuFocus _focus = new();
+    private void LateUpdate() => _focus.LateUpdate();
+
     private PauseManager _hudPause;
     private bool _returnToPause;
 
@@ -46,7 +49,7 @@ public class SettingsDisplay : MonoBehaviour
     {
         gameObject.SetActive(true);
         ShowAudioPanel();
-        backButton.GetComponent<UnityEngine.UI.Button>()?.Select();
+        _focus.Reset(backButton.GetComponent<UnityEngine.UI.Button>());
     }
 
     public void HideSettingsScreen()

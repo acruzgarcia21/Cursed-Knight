@@ -52,10 +52,10 @@ MonoBehaviour:
   upgradedStatusDuration: 0
   upgradedCardsToCreate: 0
   upgradedEnergyToReduce: 0
-  cardDamage: 5
+  cardDamage: 4
   hitCount: 2
   scalesWithCorruption: 0
   corruptionDamagePerPoint: 0
-  upgradedCardDamage: 5
-  upgradedHitCount: 3
+  upgradedCardDamage: 6
+  upgradedHitCount: 2
   upgradedCorruptionDamagePerPoint: 0

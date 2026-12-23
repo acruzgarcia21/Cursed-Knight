@@ -16,10 +16,10 @@ MonoBehaviour:
   enemySprite: {fileID: 21300000, guid: 985391cc7bda7234fa1f91908926afb6, type: 3}
   enemyType: 0
   actionSelectionType: 0
-  enemyMaxHealth: 25
+  enemyMaxHealth: 20
   enemyActions:
   - actionName: Bite
-    damage: 4
+    damage: 3
     hitCount: 1
     blockAmount: 0
     healingAmount: 0

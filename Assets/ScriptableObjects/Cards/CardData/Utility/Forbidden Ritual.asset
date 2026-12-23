@@ -47,7 +47,7 @@ MonoBehaviour:
   upgradedCardsToDrawFromDiscard: 0
   upgradedCardHealthGain: 0
   upgradedCardHealthLoss: 0
-  upgradedCardEnergyGain: 0
+  upgradedCardEnergyGain: 1
   upgradedStatusAmount: 0
   upgradedStatusDuration: 0
   upgradedCardsToCreate: 0

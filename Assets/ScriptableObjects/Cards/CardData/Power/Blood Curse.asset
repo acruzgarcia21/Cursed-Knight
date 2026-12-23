@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Blood Curse
   m_EditorClassIdentifier: Assembly-CSharp::Power
   cardName: Blood Curse
-  cardDescription: Whenever you apply Bleed to an enemy, deal {powerStatusAmount} damage to them.
+  cardDescription: Whenever you apply Bleed, deal {statusAmount} damage to that enemy.
   cardID: blood_curse
   cardType: 3
   targetType: 3
@@ -27,9 +27,9 @@ MonoBehaviour:
   cardHealthLoss: 0
   cardEnergyGain: 0
   appliesStatus: 1
-  statusTargetType: 0
+  statusTargetType: 3
   statusType: 11
-  statusAmount: 2
+  statusAmount: 3
   statusDuration: -1
   retain: 0
   exhaust: 0
@@ -48,7 +48,7 @@ MonoBehaviour:
   upgradedCardHealthGain: 0
   upgradedCardHealthLoss: 0
   upgradedCardEnergyGain: 0
-  upgradedStatusAmount: 3
+  upgradedStatusAmount: 5
   upgradedStatusDuration: -1
   upgradedCardsToCreate: 0
   upgradedEnergyToReduce: 0

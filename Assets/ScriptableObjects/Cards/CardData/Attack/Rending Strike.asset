@@ -48,14 +48,14 @@ MonoBehaviour:
   upgradedCardHealthGain: 0
   upgradedCardHealthLoss: 0
   upgradedCardEnergyGain: 0
-  upgradedStatusAmount: 3
+  upgradedStatusAmount: 4
   upgradedStatusDuration: 2
   upgradedCardsToCreate: 0
   upgradedEnergyToReduce: 0
-  cardDamage: 3
+  cardDamage: 7
   hitCount: 1
   scalesWithCorruption: 0
   corruptionDamagePerPoint: 0
-  upgradedCardDamage: 6
+  upgradedCardDamage: 10
   upgradedHitCount: 1
   upgradedCorruptionDamagePerPoint: 0

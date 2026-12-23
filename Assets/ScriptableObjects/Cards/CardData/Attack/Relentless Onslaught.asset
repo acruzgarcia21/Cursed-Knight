@@ -18,8 +18,8 @@ MonoBehaviour:
   cardType: 0
   targetType: 1
   cardSprite: {fileID: 21300000, guid: ff956d6c4ff5c1c4fb4a2473874797c8, type: 3}
-  cardEnergyCost: 1
-  cardCorruptionGain: 3
+  cardEnergyCost: 2
+  cardCorruptionGain: 2
   cardsToDraw: 0
   cardsToDiscardRandomly: 0
   cardsToDrawFromDiscard: 0
@@ -40,8 +40,8 @@ MonoBehaviour:
   createdCardDestination: 0
   reducesNextAttackEnergy: 0
   energyToReduce: 0
-  upgradedEnergyCost: 1
-  upgradedCorruptionGain: 3
+  upgradedEnergyCost: 2
+  upgradedCorruptionGain: 2
   upgradedCardsToDraw: 0
   upgradedCardsToDiscardRandomly: 0
   upgradedCardsToDrawFromDiscard: 0

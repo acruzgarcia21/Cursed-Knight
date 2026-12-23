@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Hold the Line
   m_EditorClassIdentifier: Assembly-CSharp::Defense
   cardName: Hold the Line
-  cardDescription: Gain {block} Block. Apply {statusAmount} Weak to all enemies.
+  cardDescription: Gain {block} Block. Apply {statusAmount} Weak to all enemies for {statusDuration} turns.
   cardID: hold_the_line
   cardType: 1
   targetType: 3
@@ -48,12 +48,12 @@ MonoBehaviour:
   upgradedCardHealthGain: 0
   upgradedCardHealthLoss: 0
   upgradedCardEnergyGain: 0
-  upgradedStatusAmount: 1
+  upgradedStatusAmount: 2
   upgradedStatusDuration: 2
   upgradedCardsToCreate: 0
   upgradedEnergyToReduce: 0
-  cardBlock: 8
+  cardBlock: 10
   bonusBlockIfEnemyHasBleed: 0
   appliesStatusToAllEnemies: 0
-  upgradedCardBlock: 12
+  upgradedCardBlock: 13
   upgradedBonusBlockIfEnemyHasBleed: 0

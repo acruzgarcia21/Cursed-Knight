@@ -16,10 +16,10 @@ MonoBehaviour:
   enemySprite: {fileID: 21300000, guid: 52c689c0cb4281a4c9387dfba3a3f3da, type: 3}
   enemyType: 0
   actionSelectionType: 0
-  enemyMaxHealth: 35
+  enemyMaxHealth: 30
   enemyActions:
   - actionName: Slash
-    damage: 6
+    damage: 5
     hitCount: 1
     blockAmount: 0
     healingAmount: 0
@@ -40,7 +40,7 @@ MonoBehaviour:
   - actionName: Shield
     damage: 0
     hitCount: 0
-    blockAmount: 6
+    blockAmount: 4
     healingAmount: 0
     healingTarget: 0
     enemyToSummon: {fileID: 0}

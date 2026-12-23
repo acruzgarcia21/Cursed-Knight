@@ -17,11 +17,11 @@ MonoBehaviour:
   visualScale: 1.55
   enemyType: 0
   actionSelectionType: 0
-  enemyMaxHealth: 70
+  enemyMaxHealth: 48
   enemyActions:
   - actionName: Attack
-    damage: 10
-    hitCount: 0
+    damage: 6
+    hitCount: 1
     blockAmount: 0
     healingAmount: 0
     healingTarget: 0
@@ -37,7 +37,7 @@ MonoBehaviour:
     nextAttackBonusDamage: 0
     hidesEnemy: 0
   - actionName: Multi-hit
-    damage: 8
+    damage: 3
     hitCount: 3
     blockAmount: 0
     healingAmount: 0
@@ -53,8 +53,25 @@ MonoBehaviour:
     maximumConsecutiveUses: 0
     nextAttackBonusDamage: 0
     hidesEnemy: 0
+  - actionName: Guard
+    damage: 0
+    hitCount: 1
+    blockAmount: 5
+    healingAmount: 0
+    healingTarget: 0
+    enemyToSummon: {fileID: 0}
+    enemiesToSummon: 0
+    appliesStatus: 0
+    statusType: 0
+    statusAmount: 0
+    statusDuration: 0
+    statusTarget: 0
+    selectionWeight: 0
+    maximumConsecutiveUses: 0
+    nextAttackBonusDamage: 0
+    hidesEnemy: 0
   - actionName: Heavy
-    damage: 32
+    damage: 12
     hitCount: 1
     blockAmount: 0
     healingAmount: 0

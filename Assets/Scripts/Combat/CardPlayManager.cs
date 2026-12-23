@@ -239,7 +239,7 @@ public class CardPlayManager : MonoBehaviour
 
             ApplyCardHealthLoss(player, runtimeCard);
             DrawCardsFromCard(runtimeCard);
-            ApplyRandomCardDiscard(runtimeCard);
+            ApplyRandomCardDiscard(runtimeCard, cardObject);
             DrawRandomCardFromDiscard(runtimeCard);
             ApplyCardBonusEnergy(player, runtimeCard);
 
@@ -445,13 +445,13 @@ public class CardPlayManager : MonoBehaviour
         }
     }
 
-    private void ApplyRandomCardDiscard(RuntimeCard runtimeCard)
+    private void ApplyRandomCardDiscard(RuntimeCard runtimeCard, GameObject cardObject)
     {
         var cardsToDiscard = runtimeCard.cardData.GetCardsToDiscardRandomly(runtimeCard.isUpgraded);
 
         if (cardsToDiscard > 0)
         {
-            _handManager.DiscardRandomCards(cardsToDiscard);
+            _handManager.DiscardRandomCards(cardsToDiscard, cardObject);
         }
     }
 

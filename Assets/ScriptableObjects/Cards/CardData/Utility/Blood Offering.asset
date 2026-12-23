@@ -24,7 +24,7 @@ MonoBehaviour:
   cardsToDiscardRandomly: 0
   cardsToDrawFromDiscard: 0
   cardHealthGain: 0
-  cardHealthLoss: 6
+  cardHealthLoss: 5
   cardEnergyGain: 1
   appliesStatus: 0
   statusTargetType: 0
@@ -46,7 +46,7 @@ MonoBehaviour:
   upgradedCardsToDiscardRandomly: 0
   upgradedCardsToDrawFromDiscard: 0
   upgradedCardHealthGain: 0
-  upgradedCardHealthLoss: 0
+  upgradedCardHealthLoss: 3
   upgradedCardEnergyGain: 1
   upgradedStatusAmount: 0
   upgradedStatusDuration: 0

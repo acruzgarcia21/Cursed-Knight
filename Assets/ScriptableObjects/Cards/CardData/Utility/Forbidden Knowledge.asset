@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: Forbidden Knowledge
   m_EditorClassIdentifier: Assembly-CSharp::UtilityCard
   cardName: Forbidden Knowledge
-  cardDescription: Draw 2 cards. Discard 1 random card. Gain 2 Corruption.
+  cardDescription: Draw {draw}. Discard {discard} random card. Gain {corruption} Corruption.
   cardID: forbidden_knowledge
   cardType: 2
   targetType: 3
   cardSprite: {fileID: 21300000, guid: 60e908d9fe69e51429c85dfe3b6a46ae, type: 3}
   cardEnergyCost: 0
   cardCorruptionGain: 2
-  cardsToDraw: 2
+  cardsToDraw: 3
   cardsToDiscardRandomly: 1
   cardsToDrawFromDiscard: 0
   cardHealthGain: 0
@@ -42,8 +42,8 @@ MonoBehaviour:
   energyToReduce: 0
   upgradedEnergyCost: 0
   upgradedCorruptionGain: 2
-  upgradedCardsToDraw: 3
-  upgradedCardsToDiscardRandomly: 0
+  upgradedCardsToDraw: 4
+  upgradedCardsToDiscardRandomly: 1
   upgradedCardsToDrawFromDiscard: 0
   upgradedCardHealthGain: 0
   upgradedCardHealthLoss: 0

@@ -55,5 +55,5 @@ MonoBehaviour:
   cardBlock: 7
   bonusBlockIfEnemyHasBleed: 0
   appliesStatusToAllEnemies: 0
-  upgradedCardBlock: 11
+  upgradedCardBlock: 10
   upgradedBonusBlockIfEnemyHasBleed: 0

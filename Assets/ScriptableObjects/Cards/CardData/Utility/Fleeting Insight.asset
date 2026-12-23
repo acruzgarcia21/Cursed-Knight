@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: Fleeting Insight
   m_EditorClassIdentifier: Assembly-CSharp::UtilityCard
   cardName: Fleeting Insight
-  cardDescription: Draw {draw} cards. Reduce the cost of your next Attack by {energyReduction}. Spectral.
+  cardDescription: Draw {draw}. Your next Attack costs {energyReduction} less. Spectral.
   cardID: fleeting_insight
   cardType: 2
   targetType: 3
   cardSprite: {fileID: 21300000, guid: 8888ede17f555734e870ada726375e64, type: 3}
   cardEnergyCost: 1
   cardCorruptionGain: 0
-  cardsToDraw: 0
+  cardsToDraw: 1
   cardsToDiscardRandomly: 0
   cardsToDrawFromDiscard: 0
   cardHealthGain: 0
@@ -40,9 +40,9 @@ MonoBehaviour:
   createdCardDestination: 0
   reducesNextAttackEnergy: 1
   energyToReduce: 1
-  upgradedEnergyCost: 0
+  upgradedEnergyCost: 1
   upgradedCorruptionGain: 0
-  upgradedCardsToDraw: 0
+  upgradedCardsToDraw: 2
   upgradedCardsToDiscardRandomly: 0
   upgradedCardsToDrawFromDiscard: 0
   upgradedCardHealthGain: 0

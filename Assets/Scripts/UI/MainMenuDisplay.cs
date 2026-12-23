@@ -16,6 +16,7 @@ namespace UI
         [SerializeField] private TMP_Text failureTitle;
         [SerializeField] private TMP_Text failureMessage;
 
+        private readonly MenuFocus _focus = new();
         private SettingsDisplay _settings;
         private OptionsManager _optionsManager;
         
@@ -29,13 +30,14 @@ namespace UI
             _optionsManager.OnSettingsSaveFailed += HandleSettingsSaveFailed;
             
             continueButton.interactable = SaveManager.HasRunSave();
+            _focus.Reset(buttonContainer.GetComponentInChildren<Button>());
             
             GameManager.Instance.AudioManager.PlayMainMenuMusic();
 
             if (GameManager.Instance.ConsumeRunLoadFailed())
             {
                 loadFailurePopup.SetActive(true);
-                dismissLoadFailureButton.Select();
+                _focus.Reset(dismissLoadFailureButton);
             }
         }
 
@@ -55,12 +57,15 @@ namespace UI
             title.SetActive(false);
             buttonContainer.SetActive(false);
             _settings.ShowSettingsScreen();
-            _settings.GetComponentInChildren<Button>()?.Select();
         }
 
         private void LateUpdate()
         {
-            if (!_settingsOpen) return;
+            if (!_settingsOpen)
+            {
+                _focus.LateUpdate();
+                return;
+            }
 
             if (_settings.IsSettingsScreenOpen() && Input.GetKeyDown(KeyCode.Escape))
             {
@@ -86,9 +91,9 @@ namespace UI
                 failureTitle.text = "Unable to Save Settings";
                 failureMessage.text = "Changes still apply for this session. Close Options again to retry.";
                 loadFailurePopup.SetActive(true);
-                dismissLoadFailureButton.Select();
+                _focus.Reset(dismissLoadFailureButton);
             }
-            else optionsButton.Select();
+            else _focus.Reset(optionsButton);
         }
 
         private void HandleSettingsSaveFailed()
@@ -100,8 +105,8 @@ namespace UI
         {
             loadFailurePopup.SetActive(false);
             
-            if (_settingsSaveFailed) optionsButton.Select();
-            else if (continueButton.interactable) continueButton.Select();
+            if (_settingsSaveFailed) _focus.Reset(optionsButton);
+            else _focus.Reset(continueButton.interactable ? continueButton : optionsButton);
             
             _settingsSaveFailed = false;
         }

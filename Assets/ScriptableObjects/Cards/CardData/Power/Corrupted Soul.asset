@@ -13,12 +13,12 @@ MonoBehaviour:
   m_Name: Corrupted Soul
   m_EditorClassIdentifier: Assembly-CSharp::Power
   cardName: Corrupted Soul
-  cardDescription: Your Attack cards deal {powerStatusAmount} additional damage for each Corruption you have.
+  cardDescription: Attacks deal {statusAmount} extra damage per Corruption.
   cardID: corrupted_soul
   cardType: 3
   targetType: 3
   cardSprite: {fileID: 21300000, guid: b43a6d2be1f7d114281920d5596d1bcb, type: 3}
-  cardEnergyCost: 0
+  cardEnergyCost: 2
   cardCorruptionGain: 0
   cardsToDraw: 0
   cardsToDiscardRandomly: 0
@@ -27,7 +27,7 @@ MonoBehaviour:
   cardHealthLoss: 0
   cardEnergyGain: 0
   appliesStatus: 1
-  statusTargetType: 0
+  statusTargetType: 3
   statusType: 9
   statusAmount: 1
   statusDuration: -1
@@ -40,7 +40,7 @@ MonoBehaviour:
   createdCardDestination: 0
   reducesNextAttackEnergy: 0
   energyToReduce: 0
-  upgradedEnergyCost: 2
+  upgradedEnergyCost: 1
   upgradedCorruptionGain: 0
   upgradedCardsToDraw: 0
   upgradedCardsToDiscardRandomly: 0
@@ -48,7 +48,7 @@ MonoBehaviour:
   upgradedCardHealthGain: 0
   upgradedCardHealthLoss: 0
   upgradedCardEnergyGain: 0
-  upgradedStatusAmount: 2
+  upgradedStatusAmount: 1
   upgradedStatusDuration: -1
   upgradedCardsToCreate: 0
   upgradedEnergyToReduce: 0

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Rusty Sword
   m_EditorClassIdentifier: Assembly-CSharp::Attack
   cardName: 'Rusty Sword '
-  cardDescription: 'Deal {damage} damage '
+  cardDescription: Deal {damage} damage.
   cardID: rusty_sword
   cardType: 0
   targetType: 0
@@ -52,7 +52,7 @@ MonoBehaviour:
   upgradedStatusDuration: 0
   upgradedCardsToCreate: 0
   upgradedEnergyToReduce: 0
-  cardDamage: 4
+  cardDamage: 5
   hitCount: 1
   scalesWithCorruption: 0
   corruptionDamagePerPoint: 0

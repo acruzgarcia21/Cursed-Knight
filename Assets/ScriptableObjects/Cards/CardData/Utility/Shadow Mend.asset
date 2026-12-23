@@ -23,7 +23,7 @@ MonoBehaviour:
   cardsToDraw: 0
   cardsToDiscardRandomly: 0
   cardsToDrawFromDiscard: 0
-  cardHealthGain: 8
+  cardHealthGain: 10
   cardHealthLoss: 0
   cardEnergyGain: 0
   appliesStatus: 0
@@ -45,7 +45,7 @@ MonoBehaviour:
   upgradedCardsToDraw: 0
   upgradedCardsToDiscardRandomly: 0
   upgradedCardsToDrawFromDiscard: 0
-  upgradedCardHealthGain: 8
+  upgradedCardHealthGain: 14
   upgradedCardHealthLoss: 0
   upgradedCardEnergyGain: 0
   upgradedStatusAmount: 0

@@ -20,7 +20,7 @@ MonoBehaviour:
   enemyMaxHealth: 100
   enemyActions:
   - actionName: Attack
-    damage: 10
+    damage: 8
     hitCount: 1
     blockAmount: 0
     healingAmount: 0
@@ -39,7 +39,7 @@ MonoBehaviour:
     appliesCounterAttack: 0
     counterAttackDamage: 0
   - actionName: Heavy Attack
-    damage: 14
+    damage: 11
     hitCount: 1
     blockAmount: 0
     healingAmount: 0
@@ -58,7 +58,7 @@ MonoBehaviour:
     appliesCounterAttack: 0
     counterAttackDamage: 0
   - actionName: Heavy Strike
-    damage: 18
+    damage: 14
     hitCount: 1
     blockAmount: 0
     healingAmount: 0

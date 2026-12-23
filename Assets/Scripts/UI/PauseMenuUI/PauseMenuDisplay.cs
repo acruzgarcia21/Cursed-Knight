@@ -51,8 +51,12 @@ public class PauseMenuDisplay : MonoBehaviour
         ? abandonRunConfirmationScreen.transform
         : pauseMenuPrefab.transform;
 
+    private readonly MenuFocus _focus = new();
+
+    private void LateUpdate() => _focus.LateUpdate();
+
     // Keep directional navigation inside the active menu, even over a selectable HUD.
-    private static void FocusButtons(GameObject panel, bool horizontal, string initialButton)
+    private void FocusButtons(GameObject panel, bool horizontal, string initialButton)
     {
         var buttons = panel.GetComponentsInChildren<Button>();
         if (buttons.Length == 0) return;
@@ -75,7 +79,7 @@ public class PauseMenuDisplay : MonoBehaviour
             buttons[i].navigation = navigation;
         }
 
-        System.Array.Find(buttons, button => button.name == initialButton)?.Select();
+        _focus.Reset(System.Array.Find(buttons, button => button.name == initialButton));
     }
 
     public void ShowPauseScreen()

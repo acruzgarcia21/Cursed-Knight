@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Reinforce
   m_EditorClassIdentifier: Assembly-CSharp::Defense
   cardName: Reinforce
-  cardDescription: Gain {block} Block.
+  cardDescription: Gain {block} Block. Retain.
   cardID: reinforce
   cardType: 1
   targetType: 3
@@ -31,7 +31,7 @@ MonoBehaviour:
   statusType: 0
   statusAmount: 0
   statusDuration: 0
-  retain: 0
+  retain: 1
   exhaust: 0
   spectral: 0
   createsCards: 0
@@ -52,8 +52,8 @@ MonoBehaviour:
   upgradedStatusDuration: 0
   upgradedCardsToCreate: 0
   upgradedEnergyToReduce: 0
-  cardBlock: 14
+  cardBlock: 12
   bonusBlockIfEnemyHasBleed: 0
   appliesStatusToAllEnemies: 0
-  upgradedCardBlock: 20
+  upgradedCardBlock: 16
   upgradedBonusBlockIfEnemyHasBleed: 0

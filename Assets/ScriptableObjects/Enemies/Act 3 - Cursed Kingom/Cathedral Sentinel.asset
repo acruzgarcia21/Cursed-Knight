@@ -18,12 +18,12 @@ MonoBehaviour:
   quadScaleLimit: 1.46
   enemyType: 0
   actionSelectionType: 0
-  enemyMaxHealth: 90
+  enemyMaxHealth: 70
   enemyActions:
   - actionName: Block
     damage: 0
     hitCount: 0
-    blockAmount: 10
+    blockAmount: 8
     healingAmount: 0
     healingTarget: 0
     enemyToSummon: {fileID: 0}
@@ -38,7 +38,7 @@ MonoBehaviour:
     nextAttackBonusDamage: 0
     hidesEnemy: 0
   - actionName: Shield Bash
-    damage: 20
+    damage: 14
     hitCount: 1
     blockAmount: 0
     healingAmount: 0
@@ -57,7 +57,7 @@ MonoBehaviour:
   - actionName: Block
     damage: 0
     hitCount: 0
-    blockAmount: 20
+    blockAmount: 12
     healingAmount: 0
     healingTarget: 0
     enemyToSummon: {fileID: 0}

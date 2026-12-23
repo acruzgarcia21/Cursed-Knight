@@ -17,10 +17,10 @@ MonoBehaviour:
   visualScale: 1.82
   enemyType: 0
   actionSelectionType: 0
-  enemyMaxHealth: 160
+  enemyMaxHealth: 115
   enemyActions:
   - actionName: Attack
-    damage: 12
+    damage: 8
     hitCount: 1
     blockAmount: 0
     healingAmount: 0
@@ -39,7 +39,7 @@ MonoBehaviour:
     appliesCounterAttack: 0
     counterAttackDamage: 0
   - actionName: Heavy
-    damage: 18
+    damage: 10
     hitCount: 1
     blockAmount: 0
     healingAmount: 0
@@ -64,7 +64,7 @@ MonoBehaviour:
     healingAmount: 0
     healingTarget: 0
     enemyToSummon: {fileID: 11400000, guid: 1c0b7d0a37093954fbb8c0ca13102958, type: 2}
-    enemiesToSummon: 3
+    enemiesToSummon: 1
     appliesStatus: 0
     statusType: 0
     statusAmount: 0
@@ -77,7 +77,7 @@ MonoBehaviour:
     appliesCounterAttack: 0
     counterAttackDamage: 0
   healthPhases:
-  - healthThreshold: 80
+  - healthThreshold: 55
     appliesStatus: 0
     statusType: 0
     statusAmount: 0
@@ -85,7 +85,7 @@ MonoBehaviour:
     replacesActions: 1
     replacementActions:
     - actionName: Heavy
-      damage: 18
+      damage: 10
       hitCount: 1
       blockAmount: 0
       healingAmount: 0
@@ -104,8 +104,8 @@ MonoBehaviour:
       appliesCounterAttack: 0
       counterAttackDamage: 0
     - actionName: Multi-Heavy
-      damage: 10
-      hitCount: 3
+      damage: 6
+      hitCount: 2
       blockAmount: 0
       healingAmount: 0
       healingTarget: 0

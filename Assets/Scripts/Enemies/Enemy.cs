@@ -201,7 +201,7 @@ public class Enemy : MonoBehaviour
     }
 
     // Chooses enemy's first action
-    public void InitializeIntent()
+    public void InitializeIntent(int patternOffset = 0)
     {
         if (enemyData == null || _availableActions == null || _availableActions.Count == 0)
         {
@@ -213,7 +213,7 @@ public class Enemy : MonoBehaviour
         switch (enemyData.actionSelectionType)
         {
             case EnemyData.ActionSelectionType.FixedPattern:
-                _currentActionIndex = -1;
+                _currentActionIndex = patternOffset % _availableActions.Count - 1;
                 SelectFixedPatternAction();
                 break;
             

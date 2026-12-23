@@ -18,6 +18,7 @@ public class Map : MonoBehaviour
     
     [Space(10)] [Header("Restrictions")]
     [SerializeField] private int maxEliteNodeCount = 5;
+    [SerializeField] private bool offerOpeningRest;
 
     [Space(10)] [Header("Pool Data")]
     [SerializeField] private List<EncounterData> battleEncounterPool;
@@ -166,6 +167,8 @@ public class Map : MonoBehaviour
 
     public void InitializeMap()
     {
+        _drawn.Clear();
+        _lastEncounter = null;
         var eliteNodeCount = 0;
 
         var totalStageCount = GetTotalStageCount();
@@ -190,6 +193,20 @@ public class Map : MonoBehaviour
             // A terminal node must still complete the act.
             node.nodeType = node.nextNodes.Count == 0 ? MapNodeType.Boss : MapNodeType.Battle;
             Debug.LogWarning($"Invalid node {node.GetMapNodeID()} defaulted to {node.nodeType}.");
+        }
+
+        // Later acts carry damage forward. Keep one recovery option at the opening fork,
+        // including maps with fixed opening battles. Never replace a terminal node.
+        if (offerOpeningRest && startingMapNode != null)
+        {
+            var choices = startingMapNode.nextNodes.FindAll(node =>
+                node.nextNodes.Count > 0 && (node.nodeType == MapNodeType.Battle || node.nodeType == MapNodeType.Rest));
+            if (choices.Count > 1)
+            {
+                var rest = choices[Random.Range(0, choices.Count)];
+                foreach (var choice in choices)
+                    choice.nodeType = choice == rest ? MapNodeType.Rest : MapNodeType.Battle;
+            }
         }
     }
 
@@ -230,11 +247,29 @@ public class Map : MonoBehaviour
         }
     }
 
-    private static EncounterData PickEncounter(List<EncounterData> pool, Predicate<EncounterData> canSpawn)
+    // Track each pool separately so an elite or rest doesn't reset battle variety.
+    private readonly Dictionary<List<EncounterData>, HashSet<EncounterData>> _drawn = new();
+    private EncounterData _lastEncounter;
+
+    private EncounterData PickEncounter(List<EncounterData> pool, Predicate<EncounterData> canSpawn)
     {
         if (pool == null) return null;
         var available = pool.FindAll(canSpawn);
-        return available.Count == 0 ? null : available[Random.Range(0, available.Count)];
+        if (available.Count == 0) return null;
+
+        if (!_drawn.TryGetValue(pool, out var drawn))
+        {
+            drawn = new HashSet<EncounterData>();
+            _drawn.Add(pool, drawn);
+        }
+
+        if (available.TrueForAll(drawn.Contains)) drawn.Clear();
+        available.RemoveAll(drawn.Contains);
+        if (available.Count > 1) available.Remove(_lastEncounter);
+
+        _lastEncounter = available[Random.Range(0, available.Count)];
+        drawn.Add(_lastEncounter);
+        return _lastEncounter;
     }
 
     public int GetTotalStageCount()

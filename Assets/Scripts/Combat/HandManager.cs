@@ -129,13 +129,17 @@ public class HandManager : MonoBehaviour
         _handDisplay.UpdateHandVisuals(_cardsInHand);
     }
 
-    public void DiscardRandomCards(int numCardsToDiscard)
+    public void DiscardRandomCards(int numCardsToDiscard, GameObject playedCard)
     {
         for (var i = 0; i < numCardsToDiscard; i++)
         {
-            if (_cardsInHand.Count == 0) break;
+            // The resolving card still occupies a hand slot until its effects finish.
+            var excludedIndex = _cardsInHand.IndexOf(playedCard);
+            var eligibleCount = _cardsInHand.Count - (excludedIndex >= 0 ? 1 : 0);
+            if (eligibleCount == 0) break;
 
-            var randomCardIndex = Random.Range(0, _cardsInHand.Count);
+            var randomCardIndex = Random.Range(0, eligibleCount);
+            if (excludedIndex >= 0 && randomCardIndex >= excludedIndex) randomCardIndex++;
             var cardObject = _cardsInHand[randomCardIndex];
             var cardDisplay = cardObject.GetComponent<CardDisplay>();
 

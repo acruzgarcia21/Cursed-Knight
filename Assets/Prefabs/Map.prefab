@@ -97,5 +97,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 88842e1dcc641ed4cbfdf1a5ae2a1488, type: 2}
   - {fileID: 11400000, guid: 2338a6a545b733e4aa3e528c3c38f2c0, type: 2}
   - {fileID: 11400000, guid: 246dcdbb49c94784da13a44882b373cc, type: 2}
+  - {fileID: 11400000, guid: 4a36bd26775b7c144a3324fc2d6d21da, type: 2}
+  - {fileID: 11400000, guid: b2cfa8b7fc50df14091d930e1a2f1eb8, type: 2}
+  - {fileID: 11400000, guid: 2462b304df76ab54c95561152294123a, type: 2}
   bossEncounterPool:
   - {fileID: 11400000, guid: 0ae2dbb346812a24e98fbba1dd1d442a, type: 2}

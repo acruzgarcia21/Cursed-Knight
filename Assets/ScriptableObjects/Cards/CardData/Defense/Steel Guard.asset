@@ -52,7 +52,7 @@ MonoBehaviour:
   upgradedStatusDuration: 0
   upgradedCardsToCreate: 0
   upgradedEnergyToReduce: 0
-  cardBlock: 7
+  cardBlock: 8
   bonusBlockIfEnemyHasBleed: 0
   appliesStatusToAllEnemies: 0
   upgradedCardBlock: 11

@@ -26,7 +26,7 @@ MonoBehaviour:
   cardHealthGain: 0
   cardHealthLoss: 0
   cardEnergyGain: 0
-  appliesStatus: 1
+  appliesStatus: 0
   statusTargetType: 0
   statusType: 0
   statusAmount: 0

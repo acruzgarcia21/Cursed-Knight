@@ -13,13 +13,13 @@ MonoBehaviour:
   m_Name: Dark Momentum
   m_EditorClassIdentifier: Assembly-CSharp::Power
   cardName: Dark Momentum
-  cardDescription: At the start of your turn, gain 1 Energy.
+  cardDescription: Gain {statusAmount} Energy at the start of your turn. Gain {corruption} Corruption on play.
   cardID: dark_momentum
   cardType: 3
   targetType: 3
   cardSprite: {fileID: 21300000, guid: 5b0d295f3b22ab74aa59d57991d3f6cb, type: 3}
   cardEnergyCost: 2
-  cardCorruptionGain: 3
+  cardCorruptionGain: 2
   cardsToDraw: 0
   cardsToDiscardRandomly: 0
   cardsToDrawFromDiscard: 0
@@ -27,7 +27,7 @@ MonoBehaviour:
   cardHealthLoss: 0
   cardEnergyGain: 0
   appliesStatus: 1
-  statusTargetType: 0
+  statusTargetType: 3
   statusType: 7
   statusAmount: 1
   statusDuration: -1
@@ -40,15 +40,15 @@ MonoBehaviour:
   createdCardDestination: 0
   reducesNextAttackEnergy: 0
   energyToReduce: 0
-  upgradedEnergyCost: 2
-  upgradedCorruptionGain: 3
+  upgradedEnergyCost: 1
+  upgradedCorruptionGain: 2
   upgradedCardsToDraw: 0
   upgradedCardsToDiscardRandomly: 0
   upgradedCardsToDrawFromDiscard: 0
   upgradedCardHealthGain: 0
   upgradedCardHealthLoss: 0
   upgradedCardEnergyGain: 0
-  upgradedStatusAmount: 2
+  upgradedStatusAmount: 1
   upgradedStatusDuration: -1
   upgradedCardsToCreate: 0
   upgradedEnergyToReduce: 0

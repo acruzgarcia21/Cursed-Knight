@@ -16,7 +16,7 @@ MonoBehaviour:
   enemySprite: {fileID: 21300000, guid: 25f3fb1d7dd7bbb4d80f6fad6fcd04d0, type: 3}
   enemyType: 0
   actionSelectionType: 0
-  enemyMaxHealth: 30
+  enemyMaxHealth: 26
   enemyActions:
   - actionName: Acid Spit
     damage: 4
@@ -28,7 +28,7 @@ MonoBehaviour:
     enemiesToSummon: 0
     appliesStatus: 1
     statusType: 3
-    statusAmount: 4
+    statusAmount: 1
     statusDuration: 2
     statusTarget: 1
     selectionWeight: 0
@@ -47,7 +47,7 @@ MonoBehaviour:
     enemiesToSummon: 0
     appliesStatus: 1
     statusType: 1
-    statusAmount: 2
+    statusAmount: 1
     statusDuration: 1
     statusTarget: 1
     selectionWeight: 0

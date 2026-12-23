@@ -25,6 +25,7 @@ public class EnemyManager : MonoBehaviour
     private BattleManager _battleManager;
     private TurnManager _turnManager;
 
+    private Player _player;
     private int _enemiesKilled;
     private int _pendingEnemyDeaths;
     
@@ -36,6 +37,7 @@ public class EnemyManager : MonoBehaviour
         }
 
         _turnManager = FindAnyObjectByType<TurnManager>();
+        _player = FindAnyObjectByType<Player>();
     }
 
     // Previewing a map encounter must never change a running battle's slots.
@@ -88,9 +90,14 @@ public class EnemyManager : MonoBehaviour
             SpawnEnemy(encounter.enemies[i], _activeFormation.GetChild(i), isBoss);
         }
 
-        foreach (var enemy in _currentEnemies)
+        // Spread duplicate enemies across their pattern without changing turn order.
+        for (int i = 0; i < _currentEnemies.Count; i++)
         {
-            enemy.InitializeIntent();
+            var enemy = _currentEnemies[i];
+            int offset = 0;
+            for (int j = 0; j < i; j++)
+                if (_currentEnemies[j].enemyData == enemy.enemyData) offset++;
+            enemy.InitializeIntent(offset);
         }
     }
 
@@ -210,6 +217,13 @@ public class EnemyManager : MonoBehaviour
     public void RemoveEnemy(Enemy enemyToRemove)
     {
         if (!_currentEnemies.Remove(enemyToRemove)) return;
+
+        // Only a confirmed kill can trigger Crimson Harvest, once per enemy.
+        if (_player != null && !_player.IsDead() && enemyToRemove.HasStatus(StatusEffect.StatusType.Bleed))
+        {
+            var healing = _player.GetStatusAmount(StatusEffect.StatusType.CrimsonHarvest);
+            if (healing > 0) _player.Heal(healing);
+        }
 
         _enemiesKilled++;
         _pendingEnemyDeaths++;
