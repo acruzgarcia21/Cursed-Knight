@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Butcher's Mark
   m_EditorClassIdentifier: Assembly-CSharp::UtilityRelic
   relicName: Butcher's Mark
-  relicDescription: At the start of combat, Apply 1 Vulnerable to all enemies.
+  relicDescription: At combat start, apply Vulnerable to all enemies for 2 turns.
   relicID: butchers_mark
   relicSprite: {fileID: 21300000, guid: 6080e61163a155343a306777fed95406, type: 3}
   triggerTime: 0
@@ -23,7 +23,7 @@ MonoBehaviour:
   appliesStatus: 1
   statusTargetType: 1
   statusType: 2
-  statusAmount: 0
+  statusAmount: 1
   statusDuration: 2
   conditionalHeal: 0
   hpToGain: 0

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Bloodletter's Fang
   m_EditorClassIdentifier: Assembly-CSharp::UtilityRelic
   relicName: Bloodletter's Fang
-  relicDescription: At the start of combat, Apply 2 Bleed to all enemies.
+  relicDescription: At combat start, apply 3 Bleed to all enemies for 2 turns.
   relicID: bloodletters_fang
   relicSprite: {fileID: 21300000, guid: a7f7909bf59797e4b80e0d99602357cb, type: 3}
   triggerTime: 0
@@ -23,7 +23,7 @@ MonoBehaviour:
   appliesStatus: 1
   statusTargetType: 1
   statusType: 4
-  statusAmount: 2
+  statusAmount: 3
   statusDuration: 2
   conditionalHeal: 0
   hpToGain: 0

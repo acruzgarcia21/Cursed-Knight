@@ -13,20 +13,20 @@ MonoBehaviour:
   m_Name: Soul Furnace
   m_EditorClassIdentifier: Assembly-CSharp::UtilityRelic
   relicName: Soul Furnace
-  relicDescription: At the start of each combat, Gain 2 Energy and Gain 2 Corruption.
+  relicDescription: Start combat with 1 extra Energy and gain 1 Corruption. Gain 3 Block each time you play an Exhaust card.
   relicID: soul_furnace
   relicSprite: {fileID: 21300000, guid: ce734e37e31f48747a18836fbb8abbd0, type: 3}
   triggerTime: 0
   relicType: 2
   targetType: 3
-  corruptionCost: 2
-  appliesStatus: 0
-  statusTargetType: 0
-  statusType: 0
-  statusAmount: 0
-  statusDuration: 0
+  corruptionCost: 1
+  appliesStatus: 1
+  statusTargetType: 3
+  statusType: 13
+  statusAmount: 3
+  statusDuration: -1
   conditionalHeal: 0
   hpToGain: 0
   conditionalEnergy: 0
-  energyToGain: 2
+  energyToGain: 1
   corruptionRequiredForEnergy: 0

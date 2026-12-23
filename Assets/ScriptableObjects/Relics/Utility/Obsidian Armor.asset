@@ -13,11 +13,11 @@ MonoBehaviour:
   m_Name: Obsidian Armor
   m_EditorClassIdentifier: Assembly-CSharp::DefenseRelic
   relicName: Obsidian Armor
-  relicDescription: On corruption overflow, Gain 10 Block.
+  relicDescription: Gain 15 Block after Corruption overflows.
   relicID: obsidian_armor
   relicSprite: {fileID: 21300000, guid: 7c92636561532b5469b7c36f646399fd, type: 3}
   triggerTime: 3
-  relicType: 2
-  targetType: 4
+  relicType: 1
+  targetType: 3
   corruptionCost: 0
-  relicBlock: 10
+  relicBlock: 15
