@@ -40,6 +40,9 @@ public class AudioManager : MonoBehaviour
     [SerializeField] private AudioClip defeatMusic;
     [SerializeField] private float battleMusicVolume = 0.3f;
 
+    private const double CardHoverInterval = 0.08;
+    private double _nextCardHoverTime;
+
     private AudioSource _musicSource;
 
     private float _musicVolume = 1f;
@@ -70,15 +73,27 @@ public class AudioManager : MonoBehaviour
         _musicSource.volume = battleMusicVolume * _musicVolume;
     }
 
+    private void PlaySoundEffect(AudioClip clip)
+    {
+        // Muting pauses the listener. Don't queue one-shots to play on unmute.
+        if (AudioListener.pause || clip == null) return;
+        sfxSource.PlayOneShot(clip);
+    }
+
     public void PlayCardHoverSound()
     {
-        sfxSource.PlayOneShot(cardHoverSound);
+        // Overlapping cards can fire several pointer entries within one audio frame.
+        var now = AudioSettings.dspTime;
+        if (AudioListener.pause || now < _nextCardHoverTime) return;
+
+        _nextCardHoverTime = now + CardHoverInterval;
+        PlaySoundEffect(cardHoverSound);
     }
 
     public void PlayRewardCardRevealSound()
     {
         if (rewardCardRevealSound == null) return;
-        sfxSource.PlayOneShot(rewardCardRevealSound);
+        PlaySoundEffect(rewardCardRevealSound);
     }
 
     public void PlayCardPlaySound(Card.CardType cardType)
@@ -86,57 +101,57 @@ public class AudioManager : MonoBehaviour
         switch (cardType)
         {
             case Card.CardType.Attack:
-                sfxSource.PlayOneShot(attackCardPlaySound);
+                PlaySoundEffect(attackCardPlaySound);
                 break;
             case Card.CardType.Defense:
-                sfxSource.PlayOneShot(blockCardPlaySound);
+                PlaySoundEffect(blockCardPlaySound);
                 break;
             case Card.CardType.Power:
             case Card.CardType.Utility:
-                sfxSource.PlayOneShot(powerCardPlaySound);
+                PlaySoundEffect(powerCardPlaySound);
                 break;
         }
     }
 
     public void PlayButtonClickedSound()
     {
-        sfxSource.PlayOneShot(buttonClickSound);
+        PlaySoundEffect(buttonClickSound);
     }
 
     public void PlayStartTurnSound()
     {
-        sfxSource.PlayOneShot(startTurnSound);
+        PlaySoundEffect(startTurnSound);
     }
 
     public void PlayEndTurnSound()
     {
-        sfxSource.PlayOneShot(endTurnSound);
+        PlaySoundEffect(endTurnSound);
     }
     
     public void PlayCardViewOpenSound()
     {
-        sfxSource.PlayOneShot(cardViewOpenSound);
+        PlaySoundEffect(cardViewOpenSound);
     }
 
     public void PlayCardViewCloseSound()
     {
-        sfxSource.PlayOneShot(cardViewCloseSound);
+        PlaySoundEffect(cardViewCloseSound);
     }
 
     public void PlayMapOpenSound()
     {
-        sfxSource.PlayOneShot(mapOpenSound);
+        PlaySoundEffect(mapOpenSound);
     }
 
     public void PlayMapCloseSound()
     {
-        sfxSource.PlayOneShot(mapCloseSound);
+        PlaySoundEffect(mapCloseSound);
     }
 
     public void PlayMapNodeSelectSound()
     {
         if (mapNodeSelectSound == null) return;
-        sfxSource.PlayOneShot(mapNodeSelectSound);
+        PlaySoundEffect(mapNodeSelectSound);
     }
 
     public void PlayActOneBattleMusic()
