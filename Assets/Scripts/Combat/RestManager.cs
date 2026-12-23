@@ -7,7 +7,7 @@ public class RestManager : MonoBehaviour
     private Player _player;
     private bool _restAvailable;
     
-    private const float RestHealScale = 0.30f;
+    private const int RestHealPercent = 35;
     
     private CardRemovalManager _cardRemovalManager;
     private CardUpgradeManager _cardUpgradeManager;
@@ -25,13 +25,18 @@ public class RestManager : MonoBehaviour
     public void OnHealSelection()
     {
         if (!_restAvailable || _player == null || Time.timeScale == 0f) return;
-        _restAvailable = false;
+        CompleteRest(heal: true);
+    }
 
-        var playerMaxHealth = _player.GetMaxHealth();
-        var healthToGain = Mathf.CeilToInt(playerMaxHealth * RestHealScale);
-        
-        _player.Heal(healthToGain);
-        
+    private void CompleteRest(bool heal)
+    {
+        if (!_restAvailable) return;
+        _restAvailable = false;
+        if (heal)
+        {
+            // Round up once, without floating-point drift at whole HP values.
+            _player.Heal((_player.GetMaxHealth() * RestHealPercent + 99) / 100);
+        }
         OnRestCompleted?.Invoke();
     }
 
@@ -55,9 +60,7 @@ public class RestManager : MonoBehaviour
 
     private void HandleCardManipulation()
     {
-        if (!_restAvailable) return;
-        _restAvailable = false;
-        OnRestCompleted?.Invoke();
+        CompleteRest(heal: false);
     }
     
     public void StartRestNode()

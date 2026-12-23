@@ -445,8 +445,9 @@ public class RunManager : MonoBehaviour
 
     private void RecoverBetweenActs()
     {
-        // Heal before the next act's opening checkpoint is captured.
-        _player.Heal(Mathf.CeilToInt(_player.GetMaxHealth() * 0.75f));
+        int missingHealth = _player.GetMaxHealth() - _player.GetPlayerCurrentHealth();
+        if (missingHealth > 0)
+            _player.Heal((missingHealth + 1) / 2); // Round half HP up.
     }
 
     private void MoveToNextAct()

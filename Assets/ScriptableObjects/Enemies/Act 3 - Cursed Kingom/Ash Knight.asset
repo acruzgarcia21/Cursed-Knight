@@ -17,7 +17,7 @@ MonoBehaviour:
   visualScale: 1.4
   enemyType: 1
   actionSelectionType: 1
-  enemyMaxHealth: 120
+  enemyMaxHealth: 108
   enemyActions:
   - actionName: Attack
     damage: 12
@@ -40,7 +40,7 @@ MonoBehaviour:
     counterAttackDamage: 0
   - actionName: Multi
     damage: 6
-    hitCount: 4
+    hitCount: 3
     blockAmount: 0
     healingAmount: 0
     healingTarget: 0
@@ -75,9 +75,9 @@ MonoBehaviour:
     nextAttackBonusDamage: 0
     hidesEnemy: 0
     appliesCounterAttack: 1
-    counterAttackDamage: 10
+    counterAttackDamage: 7
   - actionName: Heavy
-    damage: 48
+    damage: 28
     hitCount: 1
     blockAmount: 0
     healingAmount: 0

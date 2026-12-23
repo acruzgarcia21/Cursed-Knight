@@ -76,7 +76,7 @@ MonoBehaviour:
   - nodeType: 0
     selectionWeight: 65
   - nodeType: 1
-    selectionWeight: 20
+    selectionWeight: 45
   - nodeType: 2
     selectionWeight: 15
   maxEliteNodeCount: 3

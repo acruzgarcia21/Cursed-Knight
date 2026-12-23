@@ -24,7 +24,7 @@ public class RewardManager : MonoBehaviour
     [SerializeField] private float relicRewardChance = 0.2f;
 
     private int _relicsAwardedThisAct;
-    private const int MaxPossibleRelicsThisAct = 2;
+    private const int RandomRelicLimitPerAct = 2;
 
     private void Awake()
     {
@@ -66,7 +66,8 @@ public class RewardManager : MonoBehaviour
         {
             selectedRelic = _relicManager.SelectRelic();
         }
-        else if (isFinalStage && _relicsAwardedThisAct == 0 || RollRelicSelection())
+        else if (currentNode == Map.MapNodeType.Elite ||
+                 (isFinalStage && _relicsAwardedThisAct == 0) || RollRelicSelection())
         {
             selectedRelic = _relicManager.SelectRelic();
 
@@ -133,7 +134,7 @@ public class RewardManager : MonoBehaviour
 
     private bool RollRelicSelection()
     {
-        if (_relicsAwardedThisAct >= MaxPossibleRelicsThisAct) return false;
+        if (_relicsAwardedThisAct >= RandomRelicLimitPerAct) return false;
         
         var randomFloat = Random.Range(0f, 1f);
         return randomFloat < relicRewardChance;
