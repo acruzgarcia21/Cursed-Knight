@@ -71,8 +71,14 @@ public class TooltipDisplay : MonoBehaviour
 
     private void LateUpdate()
     {
-        if (toolTipPanel.activeSelf && _source != null && canvasTransform.rect != _lastCanvasRect)
-            PositionTooltip();
+        if (!toolTipPanel.activeSelf) return;
+        if (_source == null || !_source.gameObject.activeInHierarchy)
+        {
+            HideTooltip(_source);
+            return;
+        }
+
+        if (canvasTransform.rect != _lastCanvasRect) PositionTooltip();
     }
 
     private void PositionTooltip()

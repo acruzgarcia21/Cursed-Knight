@@ -180,6 +180,13 @@ public class EnemyManager : MonoBehaviour
     public IEnumerator ProcessEnemyTurn(Player player)
     {
         var currentEnemies = GetLivingEnemies();
+        // Hide lasts through the player's turn, independent of enemy action order.
+        foreach (var enemy in currentEnemies)
+        {
+            if (enemy != null && enemy.isHidden)
+                yield return enemy.RevealAfterPlayerTurn();
+        }
+
         const float seconds = 1.5f;
         
         foreach (var enemy in currentEnemies)

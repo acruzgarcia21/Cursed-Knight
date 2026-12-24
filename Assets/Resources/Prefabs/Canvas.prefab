@@ -4626,6 +4626,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PauseMenuDisplay
   pauseMenuPrefab: {fileID: 1258803404440478592}
+  pauseTitle: {fileID: 2897853940112165743}
+  pauseButtons: {fileID: 1258687167457805255}
   abandonRunConfirmationScreen: {fileID: 4259016852142684575}
 --- !u!1 &1261767569243705673
 GameObject:

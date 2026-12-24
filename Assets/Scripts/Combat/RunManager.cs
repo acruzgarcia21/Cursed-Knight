@@ -197,7 +197,7 @@ public class RunManager : MonoBehaviour
         }
 
         // Capture boss rewards and the new map before combat applies any start effects.
-        if (_currentAct != CurrentAct.ActOne) _saveManager.SaveActStart(encounter);
+        _saveManager.SaveActStart(encounter);
         EnterCurrentNode(encounter);
     }
 

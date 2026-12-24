@@ -363,14 +363,15 @@ public class SaveManager : MonoBehaviour
             if (card == null || !_deckManager.IsKnownCard(card.GetCardID())) return false;
         }
 
+        var savedRelics = new HashSet<string>();
         foreach (var relicID in runData.GetAcquiredRelicIDs())
         {
-            if (!_relicManager.IsKnownRelic(relicID)) return false;
+            if (!savedRelics.Add(relicID) || !_relicManager.IsKnownRelic(relicID)) return false;
         }
 
         // Check the saved act without selecting it or changing the live run.
         var map = _runManager.GetActMap(runData.GetCurrentAct());
-        if (map == null) return false;
+        if (map == null || mapNodes.Count != map.GetAllMapNodes().Count) return false;
 
         var savedNodeIDs = new HashSet<string>();
         var currentType = Map.MapNodeType.None;
@@ -386,14 +387,23 @@ public class SaveManager : MonoBehaviour
         if (runData.IsActStart())
         {
             var start = map.GetStartingMapNode();
+            
             if (start == null || start.GetMapNodeID() != runData.GetCurrentNodeID()) return false;
-            if (runData.GetVisitedNodeIDs().Count != 0 || savedNodeIDs.Count != map.GetAllMapNodes().Count) return false;
+            if (runData.GetVisitedNodeIDs().Count != 0) return false;
+            
             return _runManager.CanRestoreOpening(map, currentType, runData.GetOpeningEncounter());
         }
 
+        // A map checkpoint must leave a playable next step. Boss wins start a new act.
+        var current = map.GetMapNodeByID(runData.GetCurrentNodeID());
+        
+        if (currentType == Map.MapNodeType.Boss || current.nextNodes.Count == 0) return false;
+        
+        savedNodeIDs.Remove(runData.GetCurrentNodeID());
+        
         foreach (var visitedID in runData.GetVisitedNodeIDs())
         {
-            if (!savedNodeIDs.Contains(visitedID)) return false;
+            if (!savedNodeIDs.Remove(visitedID)) return false;
         }
 
         return true;

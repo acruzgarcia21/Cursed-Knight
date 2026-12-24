@@ -6,6 +6,8 @@ using UnityEngine.UI;
 public class PauseMenuDisplay : MonoBehaviour
 {
     [SerializeField] private GameObject pauseMenuPrefab;
+    [SerializeField] private GameObject pauseTitle;
+    [SerializeField] private GameObject pauseButtons;
     [SerializeField] private GameObject abandonRunConfirmationScreen;
 
     private GameObject _warning;
@@ -24,8 +26,11 @@ public class PauseMenuDisplay : MonoBehaviour
     private void CreateWarning()
     {
         var canvas = GetComponentInParent<Canvas>(true).rootCanvas;
+        
         _warning = new GameObject("RunWarning", typeof(RectTransform), typeof(Image));
+        
         var panel = _warning.GetComponent<Image>();
+        
         panel.rectTransform.SetParent(canvas.transform, false);
         panel.rectTransform.anchorMin = new Vector2(0.5f, 1f);
         panel.rectTransform.anchorMax = new Vector2(0.5f, 1f);
@@ -36,6 +41,7 @@ public class PauseMenuDisplay : MonoBehaviour
 
         var label = new GameObject("Message", typeof(RectTransform), typeof(TextMeshProUGUI))
             .GetComponent<TextMeshProUGUI>();
+        
         label.rectTransform.SetParent(panel.transform, false);
         label.rectTransform.anchorMin = Vector2.zero;
         label.rectTransform.anchorMax = Vector2.one;
@@ -61,7 +67,7 @@ public class PauseMenuDisplay : MonoBehaviour
         var buttons = panel.GetComponentsInChildren<Button>();
         if (buttons.Length == 0) return;
 
-        for (int i = 0; i < buttons.Length; i++)
+        for (var i = 0; i < buttons.Length; i++)
         {
             var previous = buttons[(i + buttons.Length - 1) % buttons.Length];
             var next = buttons[(i + 1) % buttons.Length];
@@ -84,6 +90,7 @@ public class PauseMenuDisplay : MonoBehaviour
 
     public void ShowPauseScreen()
     {
+        SetConfirmationVisible(false);
         pauseMenuPrefab.SetActive(true);
         FocusButtons(pauseMenuPrefab, false, "ResumeButton");
     }
@@ -94,15 +101,22 @@ public class PauseMenuDisplay : MonoBehaviour
         abandonRunConfirmationScreen.SetActive(false);
     }
 
+    private void SetConfirmationVisible(bool visible)
+    {
+        pauseTitle.SetActive(!visible);
+        pauseButtons.SetActive(!visible);
+        abandonRunConfirmationScreen.SetActive(visible);
+    }
+
     public void ShowAbandonRunConfirmationScreen()
     {
-        abandonRunConfirmationScreen.SetActive(true);
+        SetConfirmationVisible(true);
         FocusButtons(abandonRunConfirmationScreen, true, "CancelButton");
     }
 
     public void HideAbandonRunConfirmationScreen()
     {
-        abandonRunConfirmationScreen.SetActive(false);
+        SetConfirmationVisible(false);
         FocusButtons(pauseMenuPrefab, false, "GiveUpButton");
     }
 }

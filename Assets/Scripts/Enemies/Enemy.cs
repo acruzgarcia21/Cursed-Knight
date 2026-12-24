@@ -59,7 +59,9 @@ public class Enemy : MonoBehaviour
         
         isHidden            = false;
         counterAttackActive = false;
-
+        
+        _enemyDisplay.enemySprite.canvasRenderer.SetAlpha(1f);
+        
         actionCounterAttackDamage = 0;
         
         _availableActions = new List<EnemyActionData>(enemyData.enemyActions);
@@ -67,6 +69,12 @@ public class Enemy : MonoBehaviour
         _triggeredHealthPhases.Clear();
 
         _enemyDisplay.UpdateEnemyDisplay();
+    }
+
+    public IEnumerator RevealAfterPlayerTurn()
+    {
+        isHidden = false;
+        yield return _enemyVisualEffects.FadeArt(_enemyDisplay.enemySprite.canvasRenderer, 1f);
     }
 
     public IEnumerator TakeTurn(Player player)
@@ -180,6 +188,8 @@ public class Enemy : MonoBehaviour
         ApplyCurrentActionStatus(player);
 
         if (isNonAttackAction) yield return new WaitUntil(() => !_enemyVisualEffects.IsMoving());
+        if (isHidden)
+            yield return _enemyVisualEffects.FadeArt(_enemyDisplay.enemySprite.canvasRenderer, 0f);
 
         var hasBleed = _statusManager.HasStatus(StatusEffect.StatusType.Bleed);
         

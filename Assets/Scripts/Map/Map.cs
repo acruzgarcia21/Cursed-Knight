@@ -96,7 +96,10 @@ public class Map : MonoBehaviour
         
         var currentNodePreviousNodes = DetermineNodesLeadingToGivenNode(currentNode);
 
-        var hasPreviousRest = false;
+        // A fixed rest at a merge cannot be rerolled when its turn comes.
+        // Ignore random successors since they may still hold last run's type.
+        var blocksRest = currentNode.nextNodes.Exists(next =>
+            !next.CanRandomizeNodeType() && next.nodeType == MapNodeType.Rest);
         var hasPreviousElite = false;
 
         foreach (var previousNode in currentNodePreviousNodes)
@@ -104,7 +107,7 @@ public class Map : MonoBehaviour
             switch (previousNode.nodeType)
             {
                 case MapNodeType.Rest:
-                    hasPreviousRest = true;
+                    blocksRest = true;
                     break;
                 case MapNodeType.Elite:
                     hasPreviousElite = true;
@@ -130,7 +133,7 @@ public class Map : MonoBehaviour
                 && randomNodeType.GetNodeType() == MapNodeType.Rest) continue;
             
             if (hasPreviousElite && randomNodeType.GetNodeType() == MapNodeType.Elite) continue;
-            if (hasPreviousRest && randomNodeType.GetNodeType() == MapNodeType.Rest) continue;
+            if (blocksRest && randomNodeType.GetNodeType() == MapNodeType.Rest) continue;
             
             eligibleRandomNodeTypes.Add(randomNodeType);
             
@@ -203,7 +206,11 @@ public class Map : MonoBehaviour
                 node.nextNodes.Count > 0 && (node.nodeType == MapNodeType.Battle || node.nodeType == MapNodeType.Rest));
             if (choices.Count > 1)
             {
-                var rest = choices[Random.Range(0, choices.Count)];
+                // This late assignment must also respect the already rolled next stage.
+                var eligible = choices.FindAll(choice =>
+                    !choice.nextNodes.Exists(next => next.nodeType == MapNodeType.Rest));
+                if (eligible.Count == 0) return;
+                var rest = eligible[Random.Range(0, eligible.Count)];
                 foreach (var choice in choices)
                     choice.nodeType = choice == rest ? MapNodeType.Rest : MapNodeType.Battle;
             }

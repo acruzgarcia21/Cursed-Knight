@@ -131,6 +131,19 @@ public class EnemyVisualEffects : MonoBehaviour
         _isReturning = !_isMoving;
     }
 
+    // Hide affects only the artwork. Death still fades the entire enemy UI.
+    public IEnumerator FadeArt(CanvasRenderer art, float targetAlpha)
+    {
+        const float duration = 0.15f;
+        var startAlpha = art.GetAlpha();
+        for (var elapsed = 0f; elapsed < duration && !_optionsManager.GetReduceMotion(); elapsed += Time.deltaTime)
+        {
+            art.SetAlpha(Mathf.Lerp(startAlpha, targetAlpha, elapsed / duration));
+            yield return null;
+        }
+        art.SetAlpha(targetAlpha);
+    }
+
     public IEnumerator FadeEnemy()
     {
         _shakeTimer      = 0f;
