@@ -12,5 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0739fa9d6f117f5498f95c795f347f6c, type: 3}
   m_Name: Corrupted_Druid
   m_EditorClassIdentifier: Assembly-CSharp::EncounterData
+  formation: 3
   enemies:
   - {fileID: 11400000, guid: a117763202ededd4081e0771aba4ab84, type: 2}

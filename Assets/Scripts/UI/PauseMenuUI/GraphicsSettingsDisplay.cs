@@ -12,18 +12,7 @@ public class GraphicsSettingsDisplay : MonoBehaviour
 
     private OptionsManager _optionsManager;
 
-    private readonly int[] _fpsLimits = {30, 60, 120, -1};
-
-    private readonly Vector2Int[] _windowedResolutions =
-    {
-        new(1280, 720),
-        new (1600, 900),
-        new (1920, 1080),
-        new (2560, 1440),
-        new (3840, 2160)
-    };
-
-    private readonly List<Vector2Int> _availableWindowedResolutions = new();
+    private List<Vector2Int> _availableWindowedResolutions;
     
 
     private void Awake()
@@ -44,7 +33,9 @@ public class GraphicsSettingsDisplay : MonoBehaviour
     }
     public void OnFPSLimitChanged(int index)
     {
-        _optionsManager.SetFPSLimit(_fpsLimits[index]);
+        var limits = _optionsManager.GetFPSLimits();
+        if (index < 0 || index >= limits.Count) return;
+        _optionsManager.SetFPSLimit(limits[index]);
         RefreshDisplay();
     }
 
@@ -81,7 +72,12 @@ public class GraphicsSettingsDisplay : MonoBehaviour
         fpsLimitDropdown.interactable = !vSync;
 
         var fpsLimit = _optionsManager.GetFPSLimit();
-        var fpsLimitIndex = System.Array.IndexOf(_fpsLimits, fpsLimit);
+        var limits = _optionsManager.GetFPSLimits();
+        var fpsLimitIndex = 0;
+        for (var i = 0; i < limits.Count; i++)
+        {
+            if (limits[i] == fpsLimit) fpsLimitIndex = i;
+        }
         
         fpsLimitDropdown.SetValueWithoutNotify(fpsLimitIndex);
 
@@ -94,16 +90,11 @@ public class GraphicsSettingsDisplay : MonoBehaviour
     
     private void PopulateResolutionDropdown()
     {
-        _availableWindowedResolutions.Clear();
+        _availableWindowedResolutions = _optionsManager.GetAvailableWindowSizes();
 
         var options = new List<string>();
-        var displayResolution = Screen.currentResolution;
-
-        foreach (var resolution in _windowedResolutions)
+        foreach (var resolution in _availableWindowedResolutions)
         {
-            if (resolution.x > displayResolution.width || resolution.y > displayResolution.height) continue;
-
-            _availableWindowedResolutions.Add(resolution);
             options.Add($"{resolution.x} x {resolution.y}");
         }
 

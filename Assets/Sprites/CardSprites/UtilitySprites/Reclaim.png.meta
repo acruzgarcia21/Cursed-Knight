@@ -1,0 +1,1861 @@
+fileFormatVersion: 2
+guid: c94d875938eca0b42a3c6c854532547c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1370072818913091108
+    second: Reclaim_0
+  - first:
+      213: 1069127800547572326
+    second: Reclaim_1
+  - first:
+      213: 3900397392117134755
+    second: Reclaim_2
+  - first:
+      213: -1478524834997384979
+    second: Reclaim_3
+  - first:
+      213: 4353303218518738051
+    second: Reclaim_4
+  - first:
+      213: -4363105344372740221
+    second: Reclaim_5
+  - first:
+      213: -2064859224796901155
+    second: Reclaim_6
+  - first:
+      213: 2948788730276979627
+    second: Reclaim_7
+  - first:
+      213: -4446841100662924823
+    second: Reclaim_8
+  - first:
+      213: -8710396897882261510
+    second: Reclaim_9
+  - first:
+      213: -6816205333074165008
+    second: Reclaim_10
+  - first:
+      213: 2923763158226362742
+    second: Reclaim_11
+  - first:
+      213: -6154387227376788990
+    second: Reclaim_12
+  - first:
+      213: -6103370937207264479
+    second: Reclaim_13
+  - first:
+      213: -2476697851172255023
+    second: Reclaim_14
+  - first:
+      213: -3001371071871913098
+    second: Reclaim_15
+  - first:
+      213: 7255235508769332703
+    second: Reclaim_16
+  - first:
+      213: -6924775853344153942
+    second: Reclaim_17
+  - first:
+      213: -3926254816409859499
+    second: Reclaim_18
+  - first:
+      213: -3342360779797220047
+    second: Reclaim_19
+  - first:
+      213: 4637593593998424513
+    second: Reclaim_20
+  - first:
+      213: 340107071095620838
+    second: Reclaim_21
+  - first:
+      213: 8056074243066875009
+    second: Reclaim_22
+  - first:
+      213: -1738889994775447148
+    second: Reclaim_23
+  - first:
+      213: -6558037581775187416
+    second: Reclaim_24
+  - first:
+      213: -8654432969524681909
+    second: Reclaim_25
+  - first:
+      213: -6757216643190642396
+    second: Reclaim_26
+  - first:
+      213: 8723434056793844068
+    second: Reclaim_27
+  - first:
+      213: 6079109750484100625
+    second: Reclaim_28
+  - first:
+      213: 1081624223877137225
+    second: Reclaim_29
+  - first:
+      213: -4352191688590804363
+    second: Reclaim_30
+  - first:
+      213: 7058930151834345391
+    second: Reclaim_31
+  - first:
+      213: 8131325146448727057
+    second: Reclaim_32
+  - first:
+      213: 1146628635720015968
+    second: Reclaim_33
+  - first:
+      213: -7948765435122850650
+    second: Reclaim_34
+  - first:
+      213: -7732038598617382893
+    second: Reclaim_35
+  - first:
+      213: -7599041521257611628
+    second: Reclaim_36
+  - first:
+      213: -1678567045847632277
+    second: Reclaim_37
+  - first:
+      213: 471166694650726813
+    second: Reclaim_38
+  - first:
+      213: 796008083237229531
+    second: Reclaim_39
+  - first:
+      213: -8382210172098702371
+    second: Reclaim_40
+  - first:
+      213: -420444002526245739
+    second: Reclaim_41
+  - first:
+      213: -7972577606488327614
+    second: Reclaim_42
+  - first:
+      213: 7772628904263423341
+    second: Reclaim_43
+  - first:
+      213: -5689890956337482700
+    second: Reclaim_44
+  - first:
+      213: 2185004885151957420
+    second: Reclaim_45
+  - first:
+      213: -2130717137834187696
+    second: Reclaim_46
+  - first:
+      213: 841914145991026642
+    second: Reclaim_47
+  - first:
+      213: -5765709708887416121
+    second: Reclaim_48
+  - first:
+      213: 7098845749599232560
+    second: Reclaim_49
+  - first:
+      213: -1644275041418677990
+    second: Reclaim_50
+  - first:
+      213: 3140358388258733277
+    second: Reclaim_51
+  - first:
+      213: -3793068096747224168
+    second: Reclaim_52
+  - first:
+      213: 637328753143387897
+    second: Reclaim_53
+  - first:
+      213: 4915216480111233569
+    second: Reclaim_54
+  - first:
+      213: -6837487243913817553
+    second: Reclaim_55
+  - first:
+      213: 5146922725923800476
+    second: Reclaim_56
+  - first:
+      213: -3362651089390526725
+    second: Reclaim_57
+  - first:
+      213: 7830302055136772487
+    second: Reclaim_58
+  - first:
+      213: 5056513423239307406
+    second: Reclaim_59
+  - first:
+      213: 2716912753346818808
+    second: Reclaim_60
+  - first:
+      213: 2636339104398407709
+    second: Reclaim_61
+  - first:
+      213: -3798490955704409013
+    second: Reclaim_62
+  - first:
+      213: -4115334811272588817
+    second: Reclaim_63
+  - first:
+      213: 8450119389629147549
+    second: Reclaim_64
+  - first:
+      213: 4807468006167482893
+    second: Reclaim_65
+  - first:
+      213: 7838996764245348077
+    second: Reclaim_66
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Reclaim_0
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 1140
+        width: 57
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e9bb748f9730310800000000000000
+      internalID: 1370072818913091108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_1
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 1213
+        width: 74
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66af123f11e46de00800000000000000
+      internalID: 1069127800547572326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_2
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 483
+        width: 620
+        height: 715
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5700053cef02630800000000000000
+      internalID: 3900397392117134755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_3
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 1126
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de843620f793b7be0800000000000000
+      internalID: -1478524834997384979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_4
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 1130
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 384cf53663a0a6c30800000000000000
+      internalID: 4353303218518738051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_5
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 1136
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38fed075ec22373c0800000000000000
+      internalID: -4363105344372740221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_6
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 1126
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd0dac2a9752853e0800000000000000
+      internalID: -2064859224796901155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_7
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 1046
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba3a5d11ab33ce820800000000000000
+      internalID: 2948788730276979627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_8
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 1061
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e9116e4495a942c0800000000000000
+      internalID: -4446841100662924823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_9
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 1028
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af73019cb247e1780800000000000000
+      internalID: -8710396897882261510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_10
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 898
+        width: 61
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2cdf50d59f761a0800000000000000
+      internalID: -6816205333074165008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15
+        width: 781
+        height: 993
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 671e4750a1b439820800000000000000
+      internalID: 2923763158226362742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_12
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 964
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a510e8c69379aa0800000000000000
+      internalID: -6154387227376788990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_13
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 966
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b615b38787c4ba0800000000000000
+      internalID: -6103370937207264479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_14
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 818
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da87ec2d6001add0800000000000000
+      internalID: -2476697851172255023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_15
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 805
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673f0fd79ecf856d0800000000000000
+      internalID: -3001371071871913098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_16
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 753
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd1ffd5146cfa460800000000000000
+      internalID: 7255235508769332703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_17
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 753
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae1838ec0146ef90800000000000000
+      internalID: -6924775853344153942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_18
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 698
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a4932fb042389c0800000000000000
+      internalID: -3926254816409859499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_19
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 682
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1353df0549c8d91d0800000000000000
+      internalID: -3342360779797220047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_20
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 698
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c937ee7dca0c5040800000000000000
+      internalID: 4637593593998424513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_21
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 664
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e4c046449d48b400800000000000000
+      internalID: 340107071095620838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_22
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 663
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ccc2657dceccf60800000000000000
+      internalID: 8056074243066875009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_23
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 586
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499bde543c83ed7e0800000000000000
+      internalID: -1738889994775447148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_24
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 552
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 822d0aab09b2df4a0800000000000000
+      internalID: -6558037581775187416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_25
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 545
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b436d0f311745e780800000000000000
+      internalID: -8654432969524681909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_26
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 561
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 429a348a34b8932a0800000000000000
+      internalID: -6757216643190642396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_27
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 529
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 469edb05e0ddf0970800000000000000
+      internalID: 8723434056793844068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_28
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 533
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 116e73c0c165d5450800000000000000
+      internalID: 6079109750484100625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_29
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 535
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94387ac3083b20f00800000000000000
+      internalID: 1081624223877137225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_30
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 546
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57a3327d7b8e993c0800000000000000
+      internalID: -4352191688590804363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_31
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 491
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf5162c29b56f160800000000000000
+      internalID: 7058930151834345391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_32
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 304
+        width: 130
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c074b932548d070800000000000000
+      internalID: 8131325146448727057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_33
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 515
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 060e1694ba4a9ef00800000000000000
+      internalID: 1146628635720015968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_34
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 279
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a4699c73ff40b190800000000000000
+      internalID: -7948765435122850650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_35
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 288
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3104dc35cd742b490800000000000000
+      internalID: -7732038598617382893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_36
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 280
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49efef37ff7ca8690800000000000000
+      internalID: -7599041521257611628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_37
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 240
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b66339c4a2884b8e0800000000000000
+      internalID: -1678567045847632277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_38
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 355
+        width: 76
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d99c6a8cc9be98600800000000000000
+      internalID: 471166694650726813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_39
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 324
+        width: 53
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3d1bf522dfb0b00800000000000000
+      internalID: 796008083237229531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_40
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 273
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd3146362486cab80800000000000000
+      internalID: -8382210172098702371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_41
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 449
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59cca7548684a2af0800000000000000
+      internalID: -420444002526245739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_42
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 246
+        width: 133
+        height: 268
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a770d48e6bb5190800000000000000
+      internalID: -7972577606488327614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_43
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 451
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d651e89aecceddb60800000000000000
+      internalID: 7772628904263423341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_44
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 230
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 434fbc052527901b0800000000000000
+      internalID: -5689890956337482700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_45
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 222
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1c9fbcd52b25e10800000000000000
+      internalID: 2185004885151957420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_46
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 196
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0546e8a5d0c2e62e0800000000000000
+      internalID: -2130717137834187696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_47
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 144
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d7eb2384741fab00800000000000000
+      internalID: 841914145991026642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_48
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 194
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c2aebb51951cffa0800000000000000
+      internalID: -5765709708887416121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_49
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 184
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0326724199a248260800000000000000
+      internalID: 7098845749599232560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_50
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 186
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a11f233cf8c5e29e0800000000000000
+      internalID: -1644275041418677990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_51
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 140
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc7497d05bc49b20800000000000000
+      internalID: 3140358388258733277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_52
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 101
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893c38c99a05c5bc0800000000000000
+      internalID: -3793068096747224168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_53
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 77
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f61140df1f38d800800000000000000
+      internalID: 637328753143387897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_54
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 80
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a0d23c85b563440800000000000000
+      internalID: 4915216480111233569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_55
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 63
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f229046049d5c11a0800000000000000
+      internalID: -6837487243913817553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_56
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 57
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95c21d13fa8d6740800000000000000
+      internalID: 5146922725923800476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_57
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 63
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe1c4976a67551d0800000000000000
+      internalID: -3362651089390526725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_58
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 69
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78140708b32daac60800000000000000
+      internalID: 7830302055136772487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_59
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 15
+        width: 28
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e806c2afa285c2640800000000000000
+      internalID: 5056513423239307406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_60
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 55
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f237fc11c964b520800000000000000
+      internalID: 2716912753346818808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_61
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 33
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1873219278269420800000000000000
+      internalID: 2636339104398407709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_62
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 30
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4464bed99c094bc0800000000000000
+      internalID: -3798490955704409013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_63
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 10
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe15c4a0bc463e6c0800000000000000
+      internalID: -4115334811272588817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_64
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 17
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d996c7070dad44570800000000000000
+      internalID: 8450119389629147549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_65
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 0
+        width: 54
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d021ba83eae87b240800000000000000
+      internalID: 4807468006167482893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reclaim_66
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 7
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deec7483606b9cc60800000000000000
+      internalID: 7838996764245348077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Reclaim_0: 1370072818913091108
+      Reclaim_1: 1069127800547572326
+      Reclaim_10: -6816205333074165008
+      Reclaim_11: 2923763158226362742
+      Reclaim_12: -6154387227376788990
+      Reclaim_13: -6103370937207264479
+      Reclaim_14: -2476697851172255023
+      Reclaim_15: -3001371071871913098
+      Reclaim_16: 7255235508769332703
+      Reclaim_17: -6924775853344153942
+      Reclaim_18: -3926254816409859499
+      Reclaim_19: -3342360779797220047
+      Reclaim_2: 3900397392117134755
+      Reclaim_20: 4637593593998424513
+      Reclaim_21: 340107071095620838
+      Reclaim_22: 8056074243066875009
+      Reclaim_23: -1738889994775447148
+      Reclaim_24: -6558037581775187416
+      Reclaim_25: -8654432969524681909
+      Reclaim_26: -6757216643190642396
+      Reclaim_27: 8723434056793844068
+      Reclaim_28: 6079109750484100625
+      Reclaim_29: 1081624223877137225
+      Reclaim_3: -1478524834997384979
+      Reclaim_30: -4352191688590804363
+      Reclaim_31: 7058930151834345391
+      Reclaim_32: 8131325146448727057
+      Reclaim_33: 1146628635720015968
+      Reclaim_34: -7948765435122850650
+      Reclaim_35: -7732038598617382893
+      Reclaim_36: -7599041521257611628
+      Reclaim_37: -1678567045847632277
+      Reclaim_38: 471166694650726813
+      Reclaim_39: 796008083237229531
+      Reclaim_4: 4353303218518738051
+      Reclaim_40: -8382210172098702371
+      Reclaim_41: -420444002526245739
+      Reclaim_42: -7972577606488327614
+      Reclaim_43: 7772628904263423341
+      Reclaim_44: -5689890956337482700
+      Reclaim_45: 2185004885151957420
+      Reclaim_46: -2130717137834187696
+      Reclaim_47: 841914145991026642
+      Reclaim_48: -5765709708887416121
+      Reclaim_49: 7098845749599232560
+      Reclaim_5: -4363105344372740221
+      Reclaim_50: -1644275041418677990
+      Reclaim_51: 3140358388258733277
+      Reclaim_52: -3793068096747224168
+      Reclaim_53: 637328753143387897
+      Reclaim_54: 4915216480111233569
+      Reclaim_55: -6837487243913817553
+      Reclaim_56: 5146922725923800476
+      Reclaim_57: -3362651089390526725
+      Reclaim_58: 7830302055136772487
+      Reclaim_59: 5056513423239307406
+      Reclaim_6: -2064859224796901155
+      Reclaim_60: 2716912753346818808
+      Reclaim_61: 2636339104398407709
+      Reclaim_62: -3798490955704409013
+      Reclaim_63: -4115334811272588817
+      Reclaim_64: 8450119389629147549
+      Reclaim_65: 4807468006167482893
+      Reclaim_66: 7838996764245348077
+      Reclaim_7: 2948788730276979627
+      Reclaim_8: -4446841100662924823
+      Reclaim_9: -8710396897882261510
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,691 @@
+fileFormatVersion: 2
+guid: 84b2c9d84ba68384da9df59145264229
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5846048673298552532
+    second: BloodCurse_0
+  - first:
+      213: -7790051143937733165
+    second: BloodCurse_1
+  - first:
+      213: 5185098615472794094
+    second: BloodCurse_2
+  - first:
+      213: 692526244078472773
+    second: BloodCurse_3
+  - first:
+      213: -7435945955647293445
+    second: BloodCurse_4
+  - first:
+      213: 8120870242385119179
+    second: BloodCurse_5
+  - first:
+      213: 8066003056236846034
+    second: BloodCurse_6
+  - first:
+      213: 8306082181089677490
+    second: BloodCurse_7
+  - first:
+      213: -7904082535576697926
+    second: BloodCurse_8
+  - first:
+      213: -5461697276381156631
+    second: BloodCurse_9
+  - first:
+      213: 8375616280501372758
+    second: BloodCurse_10
+  - first:
+      213: 7088920958284138495
+    second: BloodCurse_11
+  - first:
+      213: -5763140748701041833
+    second: BloodCurse_12
+  - first:
+      213: 7975285342912958797
+    second: BloodCurse_13
+  - first:
+      213: -2300302469983752414
+    second: BloodCurse_14
+  - first:
+      213: -7888982778395716185
+    second: BloodCurse_15
+  - first:
+      213: 3564281674731926086
+    second: BloodCurse_16
+  - first:
+      213: 8508619543820527339
+    second: BloodCurse_17
+  - first:
+      213: -103467971819947420
+    second: BloodCurse_18
+  - first:
+      213: -1863329214528845719
+    second: BloodCurse_19
+  - first:
+      213: -325481069843617127
+    second: BloodCurse_20
+  - first:
+      213: 8572614934294462567
+    second: BloodCurse_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BloodCurse_0
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 0
+        width: 1135
+        height: 1236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d69a9f6b46512150800000000000000
+      internalID: 5846048673298552532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodCurse_1
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 1191
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd477f02cd24e390800000000000000
+      internalID: -7790051143937733165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodCurse_2
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 1191
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee920ac08bb25f740800000000000000
+      internalID: 5185098615472794094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodCurse_3
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 1186
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ecee723f85c9900800000000000000
+      internalID: 692526244078472773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodCurse_4
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 1179
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf7f3a8fc863ec890800000000000000
+      internalID: -7435945955647293445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodCurse_5
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 1164
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7c760957023b070800000000000000
+      internalID: 8120870242385119179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodCurse_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 586
+        width: 5
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2db563c4b0330ff60800000000000000
+      internalID: 8066003056236846034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodCurse_7
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 491
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b05d077cb1254370800000000000000
+      internalID: 8306082181089677490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodCurse_8
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 451
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3059fbfce0f4290800000000000000
+      internalID: -7904082535576697926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodCurse_9
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 457
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea2592b3472434b0800000000000000
+      internalID: -5461697276381156631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodCurse_10
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 308
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657434691aa2c3470800000000000000
+      internalID: 8375616280501372758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodCurse_11
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 304
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff709578d08e06260800000000000000
+      internalID: 7088920958284138495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodCurse_12
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 298
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b781306063500b0800000000000000
+      internalID: -5763140748701041833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodCurse_13
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 294
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d41d4b6b3c7edae60800000000000000
+      internalID: 7975285342912958797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodCurse_14
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 30
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22f2aa0571fa310e0800000000000000
+      internalID: -2300302469983752414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodCurse_15
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 33
+        width: 42
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a59c8ee5f3b48290800000000000000
+      internalID: -7888982778395716185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodCurse_16
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 25
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642b4dd7c4fd67130800000000000000
+      internalID: 3564281674731926086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodCurse_17
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 12
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be66e5ef460b41670800000000000000
+      internalID: 8508619543820527339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodCurse_18
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 23
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46aba068d68609ef0800000000000000
+      internalID: -103467971819947420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodCurse_19
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 15
+        width: 72
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9688664a3ff1426e0800000000000000
+      internalID: -1863329214528845719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodCurse_20
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 17
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a6bd201b8ab7bf0800000000000000
+      internalID: -325481069843617127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodCurse_21
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 17
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76084d2fcdb08f670800000000000000
+      internalID: 8572614934294462567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BloodCurse_0: 5846048673298552532
+      BloodCurse_1: -7790051143937733165
+      BloodCurse_10: 8375616280501372758
+      BloodCurse_11: 7088920958284138495
+      BloodCurse_12: -5763140748701041833
+      BloodCurse_13: 7975285342912958797
+      BloodCurse_14: -2300302469983752414
+      BloodCurse_15: -7888982778395716185
+      BloodCurse_16: 3564281674731926086
+      BloodCurse_17: 8508619543820527339
+      BloodCurse_18: -103467971819947420
+      BloodCurse_19: -1863329214528845719
+      BloodCurse_2: 5185098615472794094
+      BloodCurse_20: -325481069843617127
+      BloodCurse_21: 8572614934294462567
+      BloodCurse_3: 692526244078472773
+      BloodCurse_4: -7435945955647293445
+      BloodCurse_5: 8120870242385119179
+      BloodCurse_6: 8066003056236846034
+      BloodCurse_7: 8306082181089677490
+      BloodCurse_8: -7904082535576697926
+      BloodCurse_9: -5461697276381156631
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

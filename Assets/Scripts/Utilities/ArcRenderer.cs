@@ -1,4 +1,3 @@
-using System;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -6,80 +5,109 @@ public class ArcRenderer : MonoBehaviour
 {
     public GameObject arrowPrefab;
     public GameObject dotPrefab;
+    
     public int poolSize = 50;
-    private readonly List<GameObject> _dotPool = new(); // Stores group of objects that can be reused,
-                                                        // prevents constant instantiation (Dots in this case)
-    private GameObject _arrowInstance;
     
-    public float spacing = 50.0f;               // The spacing between each dot in arrow's arc
-    public float arrowAngleAdjustment;          // Angle correction for the arrowhead
-    public int dotsToSkip = 1;                  // Number of dots to skip to give the arrowhead space
-    private Vector3 _arrowDirection;            // Holds the position the Arrowhead needs to point from.  
+    private readonly List<GameObject> _dotPool = new();
     
+    private RectTransform _arrowInstance;
+    
+    private const int CurveSegments = 48;
+    
+    private readonly float[] _distances = new float[CurveSegments + 1];
+    
+    private Canvas _rootCanvas;
+
+    [Min(1f)] public float spacing = 50f; // Root canvas units, before display scaling.
+    public float arrowAngleAdjustment;
+
+    private static int _activeArcs;
+    public static bool IsTargeting => _activeArcs > 0;
+    public static event System.Action TargetingChanged;
+
+    private void OnEnable()
+    {
+        _activeArcs++;
+        if (_activeArcs == 1) TargetingChanged?.Invoke();
+    }
+
+    private void OnDisable()
+    {
+        _activeArcs--;
+        if (_activeArcs == 0) TargetingChanged?.Invoke();
+    }
+
     private void Start()
     {
-        _arrowInstance = Instantiate(arrowPrefab, transform);
-        _arrowInstance.transform.position = Vector3.zero;
+        _rootCanvas = GetComponentInParent<Canvas>().rootCanvas;
+        _arrowInstance = Instantiate(arrowPrefab, transform).GetComponent<RectTransform>();
         InitializeDotPool(poolSize);
     }
 
-    private void Update()
+    private void LateUpdate()
     {
-        var mousePosition = Input.mousePosition;
+        var start = transform.position;
+        var end = Input.mousePosition;
+        end.z = start.z;
+        var middle = CalculateMidPoint(start, end);
 
-        mousePosition.z = 0;
-        
-        var startPosition = transform.position;
-        // We need the midpoint in order to show the highest point of the arc
-        Vector3 midPoint = CalculateMidPoint(startPosition, mousePosition);
-        
-        UpdateArc(startPosition, midPoint, mousePosition);
-        PositionAndRotateArrow(mousePosition);
+        UpdateArc(start, middle, end);
+        PositionAndRotateArrow(middle, end);
     }
 
     private void UpdateArc(Vector3 start, Vector3 middle, Vector3 end)
     {
-        // Determine how many dots to activate from the pool based on arc length
-        var numDots = Mathf.CeilToInt(Vector3.Distance(start, end) / spacing);
-
-        for (var i = 0; i < numDots && i < _dotPool.Count; i++)
+        // Equal steps in Bezier time produce uneven spacing. Measure the curve once
+        // and walk forward through those samples as we place each dot.
+        var previous = start;
+        for (int i = 1; i <= CurveSegments; i++)
         {
-            // Progress along the curve
-            var t = i / (float)numDots;
-            t = Mathf.Clamp(t, 0f, 1f); // Ensure t stays between 0 and 1
-            
-            Vector3 position = QuadraticBezierPoint(start, middle, end, t);
-
-            // Ensures that the arrow does not overlap the last dot
-            if (i != numDots - dotsToSkip)
-            {
-                _dotPool[i].transform.position = position;
-                _dotPool[i].SetActive(true);
-            }
-
-            if (i == numDots - (dotsToSkip + 1) && i - dotsToSkip + 1 >= 0)
-            {
-                _arrowDirection = _dotPool[i].transform.position;
-            }
+            var point = QuadraticBezierPoint(start, middle, end, i / (float)CurveSegments);
+            _distances[i] = _distances[i - 1] + Vector3.Distance(previous, point);
+            previous = point;
         }
+
+        var step = Mathf.Max(1f, spacing * _rootCanvas.scaleFactor);
+        // The arrow is pivoted at its tip. Leave half a step behind its tail.
+        var arrowWidth = _arrowInstance.TransformVector(Vector3.right * _arrowInstance.rect.width).magnitude;
+        var usableLength = _distances[CurveSegments] - arrowWidth - step * 0.5f;
+        var count = usableLength < 0f ? 0 : Mathf.RoundToInt(usableLength / step) + 1;
+        count = Mathf.Min(count, _dotPool.Count);
+
+        var segment = 1;
         
-        // Deactivate unused dots
-        for (var i = numDots - dotsToSkip; i < _dotPool.Count; i++)
+        for (var i = 0; i < _dotPool.Count; i++)
         {
-            if (i > 0)
+            var dot = _dotPool[i];
+            
+            var show = i < count;
+            
+            if (show)
             {
-                _dotPool[i].SetActive(false);
+                var distance = count == 1 ? usableLength : usableLength * i / (count - 1);
+                
+                while (segment < CurveSegments && _distances[segment] < distance) segment++;
+                
+                var fraction = Mathf.InverseLerp(_distances[segment - 1], _distances[segment], distance);
+                var time = (segment - 1 + fraction) / CurveSegments;
+                
+                dot.transform.position = QuadraticBezierPoint(start, middle, end, time);
             }
+
+            if (dot.activeSelf != show) dot.SetActive(show);
         }
     }
 
-    private void PositionAndRotateArrow(Vector3 position)
+    private void PositionAndRotateArrow(Vector3 middle, Vector3 end)
     {
-        _arrowInstance.transform.position = position;
-        var direction = _arrowDirection - position;
+        _arrowInstance.position = end;
+        // Use the curve's end tangent, even when the arc is too short for dots.
+        // The prefab's angle adjustment expects the direction back along the curve.
+        var direction = middle - end;
+        if (direction.sqrMagnitude == 0f) return;
+
         var angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
-        angle += arrowAngleAdjustment;
-        _arrowInstance.transform.rotation = Quaternion.AngleAxis(angle, Vector3.forward);
+        _arrowInstance.rotation = Quaternion.AngleAxis(angle + arrowAngleAdjustment, Vector3.forward);
     }
 
     private static Vector3 CalculateMidPoint(Vector3 start, Vector3 end)

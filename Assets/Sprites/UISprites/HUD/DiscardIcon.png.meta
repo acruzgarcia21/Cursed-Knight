@@ -1,0 +1,665 @@
+fileFormatVersion: 2
+guid: d4bd2fd4b1395e14b9b4991731f1ccf0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5497154199243150270
+    second: DiscardIcon_0
+  - first:
+      213: -6858255978377713419
+    second: DiscardIcon_1
+  - first:
+      213: -1700128481020301482
+    second: DiscardIcon_2
+  - first:
+      213: -7178029094816912736
+    second: DiscardIcon_3
+  - first:
+      213: -3104282098389572765
+    second: DiscardIcon_4
+  - first:
+      213: 4089180473287218593
+    second: DiscardIcon_5
+  - first:
+      213: -5588428830263117387
+    second: DiscardIcon_6
+  - first:
+      213: 1809565034569897524
+    second: DiscardIcon_7
+  - first:
+      213: -9050859994068394568
+    second: DiscardIcon_8
+  - first:
+      213: -8823816900359920143
+    second: DiscardIcon_9
+  - first:
+      213: -5732713055499037452
+    second: DiscardIcon_10
+  - first:
+      213: 3673846212211234712
+    second: DiscardIcon_11
+  - first:
+      213: -814129116281641626
+    second: DiscardIcon_12
+  - first:
+      213: -7761409529159380310
+    second: DiscardIcon_13
+  - first:
+      213: 8472656543358716781
+    second: DiscardIcon_14
+  - first:
+      213: -7983555381087232949
+    second: DiscardIcon_15
+  - first:
+      213: -7867188744384076099
+    second: DiscardIcon_16
+  - first:
+      213: 1669400164442422524
+    second: DiscardIcon_17
+  - first:
+      213: -7782829332085753581
+    second: DiscardIcon_18
+  - first:
+      213: 8910168438899006824
+    second: DiscardIcon_19
+  - first:
+      213: -8458893042185037442
+    second: DiscardIcon_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DiscardIcon_0
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 49
+        width: 1089
+        height: 1173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb35f697e90d94c40800000000000000
+      internalID: 5497154199243150270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DiscardIcon_1
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 1203
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f8e816368492d0a0800000000000000
+      internalID: -6858255978377713419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DiscardIcon_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1210
+        width: 38
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65fa248772ee768e0800000000000000
+      internalID: -1700128481020301482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DiscardIcon_3
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 1208
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aae400b194826c90800000000000000
+      internalID: -7178029094816912736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DiscardIcon_4
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 1199
+        width: 43
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 363a2e2f0ef5be4d0800000000000000
+      internalID: -3104282098389572765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DiscardIcon_5
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 1185
+        width: 56
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a59fbc99ffafb830800000000000000
+      internalID: 4089180473287218593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DiscardIcon_6
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 1219
+        width: 73
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b97d9f6699e172b0800000000000000
+      internalID: -5588428830263117387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DiscardIcon_7
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 1211
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 436918bbfcddc1910800000000000000
+      internalID: 1809565034569897524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DiscardIcon_8
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 1209
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd52c5f9c2e46280800000000000000
+      internalID: -9050859994068394568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DiscardIcon_9
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1207
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f565fa97418b8580800000000000000
+      internalID: -8823816900359920143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DiscardIcon_10
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 1196
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f45cb769df4170b0800000000000000
+      internalID: -5732713055499037452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DiscardIcon_11
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 1194
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 897d3464aaf1cf230800000000000000
+      internalID: 3673846212211234712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DiscardIcon_12
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 1191
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 665eab6d1e1a3b4f0800000000000000
+      internalID: -814129116281641626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DiscardIcon_13
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 1188
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa29f1aa72fe94490800000000000000
+      internalID: -7761409529159380310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DiscardIcon_14
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 1028
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6b09c27c3ce49570800000000000000
+      internalID: 8472656543358716781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DiscardIcon_15
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 1012
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4c13a9fda6b43190800000000000000
+      internalID: -7983555381087232949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DiscardIcon_16
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 803
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db62906e48122d290800000000000000
+      internalID: -7867188744384076099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DiscardIcon_17
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 473
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfcb19dca96ea2710800000000000000
+      internalID: 1669400164442422524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DiscardIcon_18
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 369
+        width: 42
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 319b98925f5ddf390800000000000000
+      internalID: -7782829332085753581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DiscardIcon_19
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 419
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86dd871bcf647ab70800000000000000
+      internalID: 8910168438899006824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DiscardIcon_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 218
+        width: 43
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7999836899fb9a80800000000000000
+      internalID: -8458893042185037442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DiscardIcon_0: 5497154199243150270
+      DiscardIcon_1: -6858255978377713419
+      DiscardIcon_10: -5732713055499037452
+      DiscardIcon_11: 3673846212211234712
+      DiscardIcon_12: -814129116281641626
+      DiscardIcon_13: -7761409529159380310
+      DiscardIcon_14: 8472656543358716781
+      DiscardIcon_15: -7983555381087232949
+      DiscardIcon_16: -7867188744384076099
+      DiscardIcon_17: 1669400164442422524
+      DiscardIcon_18: -7782829332085753581
+      DiscardIcon_19: 8910168438899006824
+      DiscardIcon_2: -1700128481020301482
+      DiscardIcon_20: -8458893042185037442
+      DiscardIcon_3: -7178029094816912736
+      DiscardIcon_4: -3104282098389572765
+      DiscardIcon_5: 4089180473287218593
+      DiscardIcon_6: -5588428830263117387
+      DiscardIcon_7: 1809565034569897524
+      DiscardIcon_8: -9050859994068394568
+      DiscardIcon_9: -8823816900359920143
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

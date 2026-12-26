@@ -17,7 +17,7 @@ MonoBehaviour:
   cardID: dark_pact
   cardType: 2
   targetType: 3
-  cardSprite: {fileID: 0}
+  cardSprite: {fileID: 21300000, guid: 0a127645f68068c44981c5c8de3fa003, type: 3}
   cardEnergyCost: 0
   cardCorruptionGain: 3
   cardsToDraw: 0

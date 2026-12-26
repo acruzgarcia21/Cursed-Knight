@@ -1,0 +1,2355 @@
+fileFormatVersion: 2
+guid: 80faebcf7d5eff340934c1ac861e02ef
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8952751364105764989
+    second: BloodMoon_0
+  - first:
+      213: 804336905036243731
+    second: BloodMoon_1
+  - first:
+      213: -3703668939363232683
+    second: BloodMoon_2
+  - first:
+      213: 205915680702221528
+    second: BloodMoon_3
+  - first:
+      213: -8266991369537718074
+    second: BloodMoon_4
+  - first:
+      213: 7879242899938184376
+    second: BloodMoon_5
+  - first:
+      213: -9198285289899184153
+    second: BloodMoon_6
+  - first:
+      213: 822306619226772189
+    second: BloodMoon_7
+  - first:
+      213: -7295701945287202185
+    second: BloodMoon_8
+  - first:
+      213: 971893812191548221
+    second: BloodMoon_9
+  - first:
+      213: -5658072893676149322
+    second: BloodMoon_10
+  - first:
+      213: 1718491071319691657
+    second: BloodMoon_11
+  - first:
+      213: 8089471559619525059
+    second: BloodMoon_12
+  - first:
+      213: 5775239344320873272
+    second: BloodMoon_13
+  - first:
+      213: -2003207936396967850
+    second: BloodMoon_14
+  - first:
+      213: 4101661010689949565
+    second: BloodMoon_15
+  - first:
+      213: -1234559830130995830
+    second: BloodMoon_16
+  - first:
+      213: 1212452582026005645
+    second: BloodMoon_17
+  - first:
+      213: 5856816568539269128
+    second: BloodMoon_18
+  - first:
+      213: 129476859038441679
+    second: BloodMoon_19
+  - first:
+      213: 2982047037569979309
+    second: BloodMoon_20
+  - first:
+      213: -9006405896415022710
+    second: BloodMoon_21
+  - first:
+      213: -122122159962182979
+    second: BloodMoon_22
+  - first:
+      213: 6930019873057883188
+    second: BloodMoon_23
+  - first:
+      213: 2498979739014211083
+    second: BloodMoon_24
+  - first:
+      213: -5272290154023204075
+    second: BloodMoon_25
+  - first:
+      213: -4162067457821876239
+    second: BloodMoon_26
+  - first:
+      213: 4468116003425132614
+    second: BloodMoon_27
+  - first:
+      213: 3732018349297276892
+    second: BloodMoon_28
+  - first:
+      213: -8794931948421246677
+    second: BloodMoon_29
+  - first:
+      213: -1500903058558216913
+    second: BloodMoon_30
+  - first:
+      213: 8782495175387118355
+    second: BloodMoon_31
+  - first:
+      213: -7537791923443281512
+    second: BloodMoon_32
+  - first:
+      213: -6714113552413106273
+    second: BloodMoon_33
+  - first:
+      213: -8932860410387857471
+    second: BloodMoon_34
+  - first:
+      213: 1237911599975408765
+    second: BloodMoon_35
+  - first:
+      213: 2221873369159579505
+    second: BloodMoon_36
+  - first:
+      213: 348490037725559246
+    second: BloodMoon_37
+  - first:
+      213: -2888818386454224695
+    second: BloodMoon_38
+  - first:
+      213: -8132743474056886750
+    second: BloodMoon_39
+  - first:
+      213: -1287954043448453244
+    second: BloodMoon_40
+  - first:
+      213: 5089038752528242060
+    second: BloodMoon_41
+  - first:
+      213: 8869924206289912234
+    second: BloodMoon_42
+  - first:
+      213: 4966960292666991328
+    second: BloodMoon_43
+  - first:
+      213: 2897284596424032047
+    second: BloodMoon_44
+  - first:
+      213: -4887420204796095524
+    second: BloodMoon_45
+  - first:
+      213: -8681584605718523221
+    second: BloodMoon_46
+  - first:
+      213: 4243934668625373859
+    second: BloodMoon_47
+  - first:
+      213: -156577989956235329
+    second: BloodMoon_48
+  - first:
+      213: -326090060441115816
+    second: BloodMoon_49
+  - first:
+      213: 8789374046422542089
+    second: BloodMoon_50
+  - first:
+      213: 5537661804121869581
+    second: BloodMoon_51
+  - first:
+      213: -1662873114133288950
+    second: BloodMoon_52
+  - first:
+      213: -2604715969123107213
+    second: BloodMoon_53
+  - first:
+      213: -4504910089922696224
+    second: BloodMoon_54
+  - first:
+      213: 4296422530801369942
+    second: BloodMoon_55
+  - first:
+      213: 6873087313390904832
+    second: BloodMoon_56
+  - first:
+      213: 6292101082628547948
+    second: BloodMoon_57
+  - first:
+      213: -6099894264326693042
+    second: BloodMoon_58
+  - first:
+      213: -4521548497164700454
+    second: BloodMoon_59
+  - first:
+      213: -5089000906949773135
+    second: BloodMoon_60
+  - first:
+      213: -7359307395127505844
+    second: BloodMoon_61
+  - first:
+      213: 2218215598893598681
+    second: BloodMoon_62
+  - first:
+      213: -7824083206256527479
+    second: BloodMoon_63
+  - first:
+      213: 7283850105342903767
+    second: BloodMoon_64
+  - first:
+      213: 8336677728372234744
+    second: BloodMoon_65
+  - first:
+      213: -1249876282640781238
+    second: BloodMoon_66
+  - first:
+      213: -3140321164059718634
+    second: BloodMoon_67
+  - first:
+      213: -7470554826207547305
+    second: BloodMoon_68
+  - first:
+      213: 1299386656408885300
+    second: BloodMoon_69
+  - first:
+      213: -6916079531381125678
+    second: BloodMoon_70
+  - first:
+      213: -4138423296034625811
+    second: BloodMoon_71
+  - first:
+      213: 4120990172732675938
+    second: BloodMoon_72
+  - first:
+      213: 8470673741017224912
+    second: BloodMoon_73
+  - first:
+      213: -2198054521126971947
+    second: BloodMoon_74
+  - first:
+      213: -7454254889725654573
+    second: BloodMoon_75
+  - first:
+      213: 3044940274006569098
+    second: BloodMoon_76
+  - first:
+      213: -7317212002073389843
+    second: BloodMoon_77
+  - first:
+      213: -7008125694586715865
+    second: BloodMoon_78
+  - first:
+      213: -1129816136455475760
+    second: BloodMoon_79
+  - first:
+      213: -1027082855934792259
+    second: BloodMoon_80
+  - first:
+      213: 6574145485468553222
+    second: BloodMoon_81
+  - first:
+      213: 3839095939294962629
+    second: BloodMoon_82
+  - first:
+      213: -4407130670910803786
+    second: BloodMoon_83
+  - first:
+      213: -3475515491454132444
+    second: BloodMoon_84
+  - first:
+      213: -5144761954193664877
+    second: BloodMoon_85
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BloodMoon_0
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 1203
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ff41c611071c380800000000000000
+      internalID: -8952751364105764989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_1
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 1209
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3132c605724992b00800000000000000
+      internalID: 804336905036243731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_2
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 1209
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5545b97f8bce99cc0800000000000000
+      internalID: -3703668939363232683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_3
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 1211
+        width: 68
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dc40f9783f8bd200800000000000000
+      internalID: 205915680702221528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_4
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 1223
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c8fb79562fb54d80800000000000000
+      internalID: -8266991369537718074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_5
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 1183
+        width: 97
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc85d5eba1b85d60800000000000000
+      internalID: 7879242899938184376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_6
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 1213
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7efabd07340295080800000000000000
+      internalID: -9198285289899184153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_7
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 1211
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2d67f638b696b00800000000000000
+      internalID: 822306619226772189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_8
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 1156
+        width: 170
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77aa70c2cb570ca90800000000000000
+      internalID: -7295701945287202185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_9
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 1197
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d33d31bd54cdc7d00800000000000000
+      internalID: 971893812191548221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 35
+        width: 1237
+        height: 1129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5aa235eac7a71b0800000000000000
+      internalID: -5658072893676149322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_11
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 1157
+        width: 144
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 981d0bf368e49d710800000000000000
+      internalID: 1718491071319691657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_12
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 1162
+        width: 43
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c93fbb0683934070800000000000000
+      internalID: 8089471559619525059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_13
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 1162
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8330b1bc595c52050800000000000000
+      internalID: 5775239344320873272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_14
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 1158
+        width: 41
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650c0dbcefc2334e0800000000000000
+      internalID: -2003207936396967850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_15
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 1160
+        width: 40
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f7e3b25f60ce830800000000000000
+      internalID: 4101661010689949565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_16
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 1167
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d431f1066fddee0800000000000000
+      internalID: -1234559830130995830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_17
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 1164
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8c4aa2133f73d010800000000000000
+      internalID: 1212452582026005645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_18
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 1195
+        width: 34
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808c76a63a7974150800000000000000
+      internalID: 5856816568539269128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_19
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 1164
+        width: 40
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc0ae9d648efbc100800000000000000
+      internalID: 129476859038441679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_20
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 1144
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da35dd92bfb526920800000000000000
+      internalID: 2982047037569979309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_21
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 955
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a81f2312e81d20380800000000000000
+      internalID: -9006405896415022710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_22
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 945
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba2044ea822e4ef0800000000000000
+      internalID: -122122159962182979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_23
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 863
+        width: 120
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43443049b506c2060800000000000000
+      internalID: 6930019873057883188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_24
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 901
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0627dc15d82ea220800000000000000
+      internalID: 2498979739014211083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 822
+        width: 81
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b48a8e90015d6b0800000000000000
+      internalID: -5272290154023204075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_26
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 843
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ff505dd2bd5d36c0800000000000000
+      internalID: -4162067457821876239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_27
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 853
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 640a46ff4dfe10e30800000000000000
+      internalID: 4468116003425132614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_28
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 850
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd79a156aeacac330800000000000000
+      internalID: 3732018349297276892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_29
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 853
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b211e9e8dff12f580800000000000000
+      internalID: -8794931948421246677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_30
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 829
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f251750de98bb2be0800000000000000
+      internalID: -1500903058558216913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_31
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 777
+        width: 76
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31bf78294d0b1e970800000000000000
+      internalID: 8782495175387118355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_32
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 811
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 891da5cbe22646790800000000000000
+      internalID: -7537791923443281512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_33
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 763
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9fd7c60c4da2d2a0800000000000000
+      internalID: -6714113552413106273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_34
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 789
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf7eaaf8ca180480800000000000000
+      internalID: -8932860410387857471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_35
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 795
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d74aedb9a02fd2110800000000000000
+      internalID: 1237911599975408765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_36
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 767
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17738a8ae0ea5de10800000000000000
+      internalID: 2221873369159579505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_37
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 632
+        width: 78
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec9f46ac7d516d400800000000000000
+      internalID: 348490037725559246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_38
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 777
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c067ceabfad8e7d0800000000000000
+      internalID: -2888818386454224695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 731
+        width: 43
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226867346e0b22f80800000000000000
+      internalID: -8132743474056886750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_40
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 763
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4871a311f94402ee0800000000000000
+      internalID: -1287954043448453244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_41
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 738
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8594a458c5ef9640800000000000000
+      internalID: 5089038752528242060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 5
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa18c8c121d481b70800000000000000
+      internalID: 8869924206289912234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_43
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 666
+        width: 29
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e2e2e1f1103ee440800000000000000
+      internalID: 4966960292666991328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_44
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 704
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2fb01f6df8353820800000000000000
+      internalID: 2897284596424032047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 625
+        width: 5
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3df09e7356c2cb0800000000000000
+      internalID: -4887420204796095524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_46
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 481
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba2d5a05cc0d48780800000000000000
+      internalID: -8681584605718523221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_47
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 483
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa6165881c75ea30800000000000000
+      internalID: 4243934668625373859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_48
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 425
+        width: 23
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbf8301d529b3ddf0800000000000000
+      internalID: -156577989956235329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_49
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 465
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8532f9651de797bf0800000000000000
+      internalID: -326090060441115816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_50
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 448
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 907ad0b80212af970800000000000000
+      internalID: 8789374046422542089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_51
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 425
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0dcee0321ab9dc40800000000000000
+      internalID: 5537661804121869581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_52
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 417
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a08a98586b94ce8e0800000000000000
+      internalID: -1662873114133288950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_53
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 419
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e31af50a03adbd0800000000000000
+      internalID: -2604715969123107213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_54
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 424
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eba51924285b71c0800000000000000
+      internalID: -4504910089922696224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_55
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 403
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65386614785ff9b30800000000000000
+      internalID: 4296422530801369942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_56
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 397
+        width: 15
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 006a8e01f7c126f50800000000000000
+      internalID: 6873087313390904832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_57
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 405
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c65ece00998025750800000000000000
+      internalID: 6292101082628547948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_58
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 399
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f5d573c72d85ba0800000000000000
+      internalID: -6099894264326693042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_59
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 387
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4fbc7199b3041c0800000000000000
+      internalID: -4521548497164700454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_60
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 393
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b83e9743ac3069b0800000000000000
+      internalID: -5089000906949773135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_61
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 333
+        width: 49
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c05885aec7ed990800000000000000
+      internalID: -7359307395127505844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_62
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 292
+        width: 80
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d78847a55fa8ce10800000000000000
+      internalID: 2218215598893598681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_63
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 343
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 987faf517c54b6390800000000000000
+      internalID: -7824083206256527479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_64
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 340
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d5c72e441f651560800000000000000
+      internalID: 7283850105342903767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_65
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 326
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9998e6934d1b370800000000000000
+      internalID: 8336677728372234744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_66
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 316
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a40b200a42c87aee0800000000000000
+      internalID: -1249876282640781238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_67
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 326
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c44971a865b64d0800000000000000
+      internalID: -3140321164059718634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_68
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 308
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 750b1dc57f1435890800000000000000
+      internalID: -7470554826207547305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_69
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 276
+        width: 23
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43852219749580210800000000000000
+      internalID: 1299386656408885300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_70
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 313
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dd8da52f462500a0800000000000000
+      internalID: -6916079531381125678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_71
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 246
+        width: 46
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de6a7a540fd5196c0800000000000000
+      internalID: -4138423296034625811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_72
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 220
+        width: 82
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2675b986ab2b03930800000000000000
+      internalID: 4120990172732675938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_73
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 65
+        width: 146
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d69f8d43e0ed8570800000000000000
+      internalID: 8470673741017224912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_74
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 0
+        width: 271
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d5194f0f01fe71e0800000000000000
+      internalID: -2198054521126971947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_75
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 75
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d90fa01caa2d8890800000000000000
+      internalID: -7454254889725654573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_76
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 0
+        width: 236
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a803172eb0dc14a20800000000000000
+      internalID: 3044940274006569098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_77
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 69
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de4d03ec37a047a90800000000000000
+      internalID: -7317212002073389843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_78
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 65
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7210fd8bfc22ebe90800000000000000
+      internalID: -7008125694586715865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_79
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 29
+        width: 194
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd211db5361250f0800000000000000
+      internalID: -1129816136455475760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_80
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 45
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbdec1195911fb1f0800000000000000
+      internalID: -1027082855934792259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_81
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 66
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600571bdc7e0c3b50800000000000000
+      internalID: 6574145485468553222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_82
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 23
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c322589a65374530800000000000000
+      internalID: 3839095939294962629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_83
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 29
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0f1a9310ab6d2c0800000000000000
+      internalID: -4407130670910803786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_84
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 15
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f5288131d74cfc0800000000000000
+      internalID: -3475515491454132444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodMoon_85
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 13
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3949752c2422a98b0800000000000000
+      internalID: -5144761954193664877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BloodMoon_0: -8952751364105764989
+      BloodMoon_1: 804336905036243731
+      BloodMoon_10: -5658072893676149322
+      BloodMoon_11: 1718491071319691657
+      BloodMoon_12: 8089471559619525059
+      BloodMoon_13: 5775239344320873272
+      BloodMoon_14: -2003207936396967850
+      BloodMoon_15: 4101661010689949565
+      BloodMoon_16: -1234559830130995830
+      BloodMoon_17: 1212452582026005645
+      BloodMoon_18: 5856816568539269128
+      BloodMoon_19: 129476859038441679
+      BloodMoon_2: -3703668939363232683
+      BloodMoon_20: 2982047037569979309
+      BloodMoon_21: -9006405896415022710
+      BloodMoon_22: -122122159962182979
+      BloodMoon_23: 6930019873057883188
+      BloodMoon_24: 2498979739014211083
+      BloodMoon_25: -5272290154023204075
+      BloodMoon_26: -4162067457821876239
+      BloodMoon_27: 4468116003425132614
+      BloodMoon_28: 3732018349297276892
+      BloodMoon_29: -8794931948421246677
+      BloodMoon_3: 205915680702221528
+      BloodMoon_30: -1500903058558216913
+      BloodMoon_31: 8782495175387118355
+      BloodMoon_32: -7537791923443281512
+      BloodMoon_33: -6714113552413106273
+      BloodMoon_34: -8932860410387857471
+      BloodMoon_35: 1237911599975408765
+      BloodMoon_36: 2221873369159579505
+      BloodMoon_37: 348490037725559246
+      BloodMoon_38: -2888818386454224695
+      BloodMoon_39: -8132743474056886750
+      BloodMoon_4: -8266991369537718074
+      BloodMoon_40: -1287954043448453244
+      BloodMoon_41: 5089038752528242060
+      BloodMoon_42: 8869924206289912234
+      BloodMoon_43: 4966960292666991328
+      BloodMoon_44: 2897284596424032047
+      BloodMoon_45: -4887420204796095524
+      BloodMoon_46: -8681584605718523221
+      BloodMoon_47: 4243934668625373859
+      BloodMoon_48: -156577989956235329
+      BloodMoon_49: -326090060441115816
+      BloodMoon_5: 7879242899938184376
+      BloodMoon_50: 8789374046422542089
+      BloodMoon_51: 5537661804121869581
+      BloodMoon_52: -1662873114133288950
+      BloodMoon_53: -2604715969123107213
+      BloodMoon_54: -4504910089922696224
+      BloodMoon_55: 4296422530801369942
+      BloodMoon_56: 6873087313390904832
+      BloodMoon_57: 6292101082628547948
+      BloodMoon_58: -6099894264326693042
+      BloodMoon_59: -4521548497164700454
+      BloodMoon_6: -9198285289899184153
+      BloodMoon_60: -5089000906949773135
+      BloodMoon_61: -7359307395127505844
+      BloodMoon_62: 2218215598893598681
+      BloodMoon_63: -7824083206256527479
+      BloodMoon_64: 7283850105342903767
+      BloodMoon_65: 8336677728372234744
+      BloodMoon_66: -1249876282640781238
+      BloodMoon_67: -3140321164059718634
+      BloodMoon_68: -7470554826207547305
+      BloodMoon_69: 1299386656408885300
+      BloodMoon_7: 822306619226772189
+      BloodMoon_70: -6916079531381125678
+      BloodMoon_71: -4138423296034625811
+      BloodMoon_72: 4120990172732675938
+      BloodMoon_73: 8470673741017224912
+      BloodMoon_74: -2198054521126971947
+      BloodMoon_75: -7454254889725654573
+      BloodMoon_76: 3044940274006569098
+      BloodMoon_77: -7317212002073389843
+      BloodMoon_78: -7008125694586715865
+      BloodMoon_79: -1129816136455475760
+      BloodMoon_8: -7295701945287202185
+      BloodMoon_80: -1027082855934792259
+      BloodMoon_81: 6574145485468553222
+      BloodMoon_82: 3839095939294962629
+      BloodMoon_83: -4407130670910803786
+      BloodMoon_84: -3475515491454132444
+      BloodMoon_85: -5144761954193664877
+      BloodMoon_9: 971893812191548221
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

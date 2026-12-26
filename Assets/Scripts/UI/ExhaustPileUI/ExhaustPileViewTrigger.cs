@@ -14,6 +14,11 @@ public class ExhaustPileViewTrigger : MonoBehaviour, IPointerClickHandler
 
     public void OnPointerClick(PointerEventData eventData)
     {
+        OpenExhaustPile();
+    }
+
+    public void OpenExhaustPile()
+    {
         cardViewDisplay.SetTitleText("Exhaust Pile View");
         cardViewDisplay.SetCurrentViewerToExhaustPile();
         cardViewDisplay.DisplayCards(_exhaustManager.GetExhaustPile());

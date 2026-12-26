@@ -13,13 +13,14 @@ MonoBehaviour:
   m_Name: The Cursed King
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
   enemyName: The Cursed King
-  enemySprite: {fileID: 0}
+  enemySprite: {fileID: 21300000, guid: 6fd6f9f13deb2cc4da45f268bdf71510, type: 3}
+  visualScale: 2.06
   enemyType: 0
   actionSelectionType: 1
-  enemyMaxHealth: 220
+  enemyMaxHealth: 195
   enemyActions:
   - actionName: Attack
-    damage: 24
+    damage: 15
     hitCount: 1
     blockAmount: 0
     healingAmount: 0
@@ -36,7 +37,7 @@ MonoBehaviour:
     nextAttackBonusDamage: 0
     hidesEnemy: 0
   - actionName: Multi-Hit
-    damage: 8
+    damage: 5
     hitCount: 4
     blockAmount: 0
     healingAmount: 0
@@ -70,7 +71,7 @@ MonoBehaviour:
     nextAttackBonusDamage: 0
     hidesEnemy: 1
   - actionName: Heavy Attack
-    damage: 32
+    damage: 22
     hitCount: 1
     blockAmount: 0
     healingAmount: 0
@@ -79,7 +80,7 @@ MonoBehaviour:
     enemiesToSummon: 0
     appliesStatus: 1
     statusType: 4
-    statusAmount: 2
+    statusAmount: 1
     statusDuration: 2
     statusTarget: 1
     selectionWeight: 1
@@ -89,7 +90,7 @@ MonoBehaviour:
   - actionName: Royal Guard
     damage: 0
     hitCount: 0
-    blockAmount: 30
+    blockAmount: 12
     healingAmount: 0
     healingTarget: 0
     enemyToSummon: {fileID: 0}
@@ -106,14 +107,14 @@ MonoBehaviour:
   - actionName: Dark Decree
     damage: 0
     hitCount: 0
-    blockAmount: 30
+    blockAmount: 12
     healingAmount: 0
     healingTarget: 0
     enemyToSummon: {fileID: 0}
     enemiesToSummon: 0
     appliesStatus: 1
     statusType: 1
-    statusAmount: 4
+    statusAmount: 2
     statusDuration: 2
     statusTarget: 1
     selectionWeight: 1
@@ -121,15 +122,15 @@ MonoBehaviour:
     nextAttackBonusDamage: 0
     hidesEnemy: 0
   healthPhases:
-  - healthThreshold: 120
+  - healthThreshold: 100
     appliesStatus: 1
     statusType: 0
-    statusAmount: 4
+    statusAmount: 2
     statusDuration: -1
     replacesActions: 0
     replacementActions:
     - actionName: Heavy Attack
-      damage: 30
+      damage: 25
       hitCount: 1
       blockAmount: 0
       healingAmount: 0
@@ -138,7 +139,7 @@ MonoBehaviour:
       enemiesToSummon: 0
       appliesStatus: 1
       statusType: 4
-      statusAmount: 4
+      statusAmount: 1
       statusDuration: 2
       statusTarget: 1
       selectionWeight: 2
@@ -146,7 +147,7 @@ MonoBehaviour:
       nextAttackBonusDamage: 0
       hidesEnemy: 0
     - actionName: Attack
-      damage: 24
+      damage: 15
       hitCount: 1
       blockAmount: 0
       healingAmount: 0

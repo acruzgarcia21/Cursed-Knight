@@ -21,7 +21,7 @@ public class Player : MonoBehaviour
 
     public int playerCorruption;
     public int playerMaxCorruption = 10;
-    public int corruptionDamage    = 10;
+    public int corruptionDamage    = 8;
 
     public int nextAttackEnergyReduction;
 
@@ -113,6 +113,7 @@ public class Player : MonoBehaviour
         if (IsDead()) yield break;
         if (hasPoison) yield return new WaitForSeconds(statusFeedbackPause);
         _statusManager.TickDurations();
+        _uiDisplay.UpdatePlayerCorruptionText(this);
 
         if (!HasStatus(StatusEffect.StatusType.Corruption))
         {
@@ -126,6 +127,7 @@ public class Player : MonoBehaviour
     {
         _relicManager.TriggerEndOfCombatEffects(this, _enemyManager);
         _statusManager.ClearStatuses();
+        _uiDisplay.UpdatePlayerCorruptionText(this);
         _corruptionVisualEffects.SetPlayerIsNotCorrupted();
     }
     
@@ -140,9 +142,12 @@ public class Player : MonoBehaviour
     
     public void TakeDamage(int damage)
     {
+        ApplyBlockableDamage(GetModifiedIncomingDamage(damage));
+    }
+
+    private void ApplyBlockableDamage(int modifiedDamage)
+    {
         var initialHp = playerHealth;
-        var blockBefore = playerBlock;
-        var modifiedDamage = GetModifiedIncomingDamage(damage);
 
         if (playerBlock > 0)
         {
@@ -172,15 +177,8 @@ public class Player : MonoBehaviour
         }
 
         var healthLost = initialHp - playerHealth;
-        var blockLost = blockBefore - playerBlock;
 
         _combatFeedbackManager.ShowDamageNumber(healthLost);
-
-        Debug.Log(
-            $"Player Damage | Raw: {damage} | " +
-            $"HP Lost: {healthLost} | Block Lost: {blockLost} | " +
-            $"Health: {initialHp} -> {playerHealth}"
-        );
 
         if (PlayerIsDead())
         {
@@ -298,6 +296,7 @@ public class Player : MonoBehaviour
     
     public void GainCorruption(int corruption)
     {
+        if (corruption <= 0 || IsDead()) return;
         playerCorruption += corruption;
 
         _playerDisplay.UpdatePlayerDisplay();
@@ -307,6 +306,7 @@ public class Player : MonoBehaviour
 
         ProcessMaxCorruptionTriggeredEffects();
         TriggerCorruptionOverflow();
+        if (IsDead()) return;
         
         _corruptionVisualEffects.PlayActivationPulse();
         _corruptionVisualEffects.SetPlayerIsCorrupted();
@@ -319,9 +319,10 @@ public class Player : MonoBehaviour
 
     private void TriggerCorruptionOverflow()
     {
-        TakeDamage(corruptionDamage);
-
         playerCorruption = 0;
+        // Overflow is blockable, but is not an enemy hit amplified by Vulnerable.
+        ApplyBlockableDamage(corruptionDamage);
+        if (IsDead()) return;
 
         var corruptedStatus = new StatusEffect
         {
@@ -375,7 +376,6 @@ public class Player : MonoBehaviour
 
         if (storedDamageToUse > 0)
         {
-            Debug.Log(storedDamageToUse);
             modifiedDamage += storedDamageToUse;
         }
 
@@ -412,12 +412,6 @@ public class Player : MonoBehaviour
                 Mathf.FloorToInt(modifiedDamage * 1.5f);
         }
 
-        if (_statusManager.HasStatus(StatusEffect.StatusType.Corruption))
-        {
-            modifiedDamage =
-                Mathf.FloorToInt(modifiedDamage * 1.25f);
-        }
-
         return modifiedDamage;
     }
 
@@ -428,8 +422,28 @@ public class Player : MonoBehaviour
 
     public void ApplyStatus(StatusEffect statusEffect)
     {
+        if (statusEffect == null) return;
+
+        // Cap player penalties only. Reapplication still refreshes duration.
+        var limit = statusEffect.statusType switch
+        {
+            StatusEffect.StatusType.Corruption => 1,
+            StatusEffect.StatusType.Bleed => 3,
+            StatusEffect.StatusType.Poison => 5,
+            _ => int.MaxValue
+        };
+        if (limit != int.MaxValue)
+        {
+            var remaining = Mathf.Max(0, limit - GetStatusAmount(statusEffect.statusType));
+            statusEffect = new StatusEffect
+            {
+                statusType = statusEffect.statusType,
+                amount = Mathf.Min(remaining, statusEffect.amount),
+                duration = statusEffect.duration
+            };
+        }
+
         _statusManager.ApplyStatus(statusEffect);
-        _statusManager.DebugPrintStatuses();
     }
 
     public int GetStatusDuration(StatusEffect.StatusType statusType)
@@ -481,11 +495,6 @@ public class Player : MonoBehaviour
 
             var healthLost = healthBefore - playerHealth;
             _combatFeedbackManager.ShowDamageNumber(healthLost);
-
-            Debug.Log(
-                $"Player Poison | Damage: {healthLost} | " +
-                $"Health: {healthBefore} -> {playerHealth}"
-            );
         }
 
         if (PlayerIsDead())

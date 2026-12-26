@@ -16,6 +16,7 @@ public class TurnManager : MonoBehaviour
     private HandManager _handManager;
     private AudioManager _audioManager;
     private CardPlayManager _cardPlayManager;
+    private UIManager _uiManager;
 
     private bool _isResolvingTurn;
     private bool _combatActive;
@@ -27,14 +28,21 @@ public class TurnManager : MonoBehaviour
         _handManager  = FindAnyObjectByType<HandManager>();
         _audioManager = FindAnyObjectByType<AudioManager>();
         _cardPlayManager = FindAnyObjectByType<CardPlayManager>();
+        _uiManager = FindAnyObjectByType<UIManager>();
+    }
+
+    public bool CanAct()
+    {
+        return _combatActive && _currentState == TurnState.Player && !_isResolvingTurn &&
+               !_cardPlayManager.IsResolvingCard() && !_uiManager.IsCombatInputBlocked();
     }
 
     public void EndTurn()
     {
-        if (!_combatActive || _cardPlayManager.IsResolvingCard()) return;
-        if (_currentState != TurnState.Player || _isResolvingTurn) return;
+        if (!CanAct()) return;
 
         _isResolvingTurn = true;
+        _handManager.CancelCardSelection();
         _audioManager.PlayEndTurnSound();
         StartCoroutine(ResolveTurn());
     }
@@ -48,13 +56,13 @@ public class TurnManager : MonoBehaviour
         
         _currentState = TurnState.Player;
         
+        _cardPlayManager.ResetAttackCount();
+        _player.ResetRelicDamage();
         _player.StartCombat();
         
         _handManager.PrepareHandForTurn(targetHandSize);
         
         _audioManager.PlayStartTurnSound();
-        
-        Debug.Log("Start of Combat, player's turn");
     }
 
     public void EndCombat()
@@ -84,13 +92,12 @@ public class TurnManager : MonoBehaviour
         
         endTurnButton.SetActive(true);
         
+        _cardPlayManager.ResetAttackCount();
         _player.StartTurn();
         
         _handManager.PrepareHandForTurn(targetHandSize);
         
         _audioManager.PlayStartTurnSound();
-        
-        Debug.Log("Now player turn");
     }
 
     private IEnumerator PlayerEndTurn()
@@ -104,8 +111,6 @@ public class TurnManager : MonoBehaviour
         _currentState = TurnState.Enemy;
         
         endTurnButton.SetActive(false);
-        
-        Debug.Log("Player turn ended, now enemy turn");
     }
     
     private IEnumerator ResolveTurn()

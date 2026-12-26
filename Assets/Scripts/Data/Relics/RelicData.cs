@@ -27,7 +27,8 @@ public abstract class RelicData : ScriptableObject
         EndOfCombat,
         CorruptionOverflow,
         CriticalHealth,
-        None
+        None,
+        Victory
     }
     
     public enum RelicType
@@ -82,6 +83,11 @@ public abstract class RelicData : ScriptableObject
     public RelicType GetRelicType()
     {
         return relicType;
+    }
+
+    public Sprite GetRelicSprite()
+    {
+        return relicSprite;
     }
 
     public TriggerTime GetTriggerTime()

@@ -17,7 +17,7 @@ MonoBehaviour:
   cardID: heavy_cleave
   cardType: 0
   targetType: 0
-  cardSprite: {fileID: 0}
+  cardSprite: {fileID: 21300000, guid: d46064dba083bfc4ca7f54d9b06b59d3, type: 3}
   cardEnergyCost: 2
   cardCorruptionGain: 0
   cardsToDraw: 0
@@ -40,7 +40,7 @@ MonoBehaviour:
   createdCardDestination: 0
   reducesNextAttackEnergy: 0
   energyToReduce: 0
-  upgradedEnergyCost: 1
+  upgradedEnergyCost: 2
   upgradedCorruptionGain: 0
   upgradedCardsToDraw: 0
   upgradedCardsToDiscardRandomly: 0
@@ -52,10 +52,10 @@ MonoBehaviour:
   upgradedStatusDuration: 0
   upgradedCardsToCreate: 0
   upgradedEnergyToReduce: 0
-  cardDamage: 8
+  cardDamage: 16
   hitCount: 1
   scalesWithCorruption: 0
   corruptionDamagePerPoint: 0
-  upgradedCardDamage: 12
+  upgradedCardDamage: 21
   upgradedHitCount: 1
   upgradedCorruptionDamagePerPoint: 0

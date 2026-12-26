@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: Gain Corruption
   m_EditorClassIdentifier: Assembly-CSharp::UtilityCard
   cardName: Gain Corruption
-  cardDescription: Gain Corruption
+  cardDescription: Gain {corruption} Corruption. Draw {draw}.
   cardID: gain_corruption
   cardType: 2
   targetType: 3
   cardSprite: {fileID: 0}
   cardEnergyCost: 0
   cardCorruptionGain: 6
-  cardsToDraw: 0
+  cardsToDraw: 1
   cardsToDiscardRandomly: 0
   cardsToDrawFromDiscard: 0
   cardHealthGain: 0
@@ -41,8 +41,8 @@ MonoBehaviour:
   reducesNextAttackEnergy: 0
   energyToReduce: 0
   upgradedEnergyCost: 0
-  upgradedCorruptionGain: 0
-  upgradedCardsToDraw: 0
+  upgradedCorruptionGain: 6
+  upgradedCardsToDraw: 2
   upgradedCardsToDiscardRandomly: 0
   upgradedCardsToDrawFromDiscard: 0
   upgradedCardHealthGain: 0

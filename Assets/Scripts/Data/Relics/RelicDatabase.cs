@@ -30,6 +30,11 @@ public class RelicDatabase : ScriptableObject
         }
     }
 
+    public bool HasRelic(string relicID)
+    {
+        return !string.IsNullOrWhiteSpace(relicID) && _relicDictionary.TryGetValue(relicID, out var relic) && relic != null;
+    }
+
     public RelicData GetRelicByID(string relicID)
     {
         if (_relicDictionary.TryGetValue(relicID, out var relic))

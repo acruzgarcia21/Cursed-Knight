@@ -1,0 +1,743 @@
+fileFormatVersion: 2
+guid: 7325888d80580da4baae4aae626f7770
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6664546630912668845
+    second: AshesOfWar_0
+  - first:
+      213: -6524573542477548158
+    second: AshesOfWar_1
+  - first:
+      213: -8346508882138984577
+    second: AshesOfWar_2
+  - first:
+      213: -617674104764020923
+    second: AshesOfWar_3
+  - first:
+      213: -369617072357924978
+    second: AshesOfWar_4
+  - first:
+      213: 4629114418972628878
+    second: AshesOfWar_5
+  - first:
+      213: -4647211463944244859
+    second: AshesOfWar_6
+  - first:
+      213: -7275326372273710540
+    second: AshesOfWar_7
+  - first:
+      213: -6564397934401674665
+    second: AshesOfWar_8
+  - first:
+      213: 7697587466380165128
+    second: AshesOfWar_9
+  - first:
+      213: 9098040377703046719
+    second: AshesOfWar_10
+  - first:
+      213: 323311558868237393
+    second: AshesOfWar_11
+  - first:
+      213: 87938287317877238
+    second: AshesOfWar_12
+  - first:
+      213: -7696403613284794966
+    second: AshesOfWar_13
+  - first:
+      213: -783714490065248750
+    second: AshesOfWar_14
+  - first:
+      213: 2471956074154754902
+    second: AshesOfWar_15
+  - first:
+      213: 6505859896438664601
+    second: AshesOfWar_16
+  - first:
+      213: -3895632653136214077
+    second: AshesOfWar_17
+  - first:
+      213: -8621589544771852658
+    second: AshesOfWar_18
+  - first:
+      213: 589666936500668346
+    second: AshesOfWar_19
+  - first:
+      213: 631384216355305756
+    second: AshesOfWar_20
+  - first:
+      213: -8925427891364229123
+    second: AshesOfWar_21
+  - first:
+      213: 8863841325400500057
+    second: AshesOfWar_22
+  - first:
+      213: 9004245259807394778
+    second: AshesOfWar_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AshesOfWar_0
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 0
+        width: 1157
+        height: 1131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b8c634626c283a0800000000000000
+      internalID: -6664546630912668845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AshesOfWar_1
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 986
+        width: 168
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 285b6b98eee0475a0800000000000000
+      internalID: -6524573542477548158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AshesOfWar_2
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 1037
+        width: 47
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f8675b46e3b2c80800000000000000
+      internalID: -8346508882138984577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AshesOfWar_3
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 1128
+        width: 277
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 547459e9ca49d67f0800000000000000
+      internalID: -617674104764020923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AshesOfWar_4
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 1040
+        width: 68
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f9f232b3bdedaf0800000000000000
+      internalID: -369617072357924978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AshesOfWar_5
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 996
+        width: 33
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e879087b90bed3040800000000000000
+      internalID: 4629114418972628878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AshesOfWar_6
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 900
+        width: 47
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 581fa77abc9c18fb0800000000000000
+      internalID: -4647211463944244859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AshesOfWar_7
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 595
+        width: 42
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43a1893f539d80b90800000000000000
+      internalID: -7275326372273710540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AshesOfWar_8
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 517
+        width: 37
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7522eabbbd296e4a0800000000000000
+      internalID: -6564397934401674665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AshesOfWar_9
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 481
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 800c611640353da60800000000000000
+      internalID: 7697587466380165128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AshesOfWar_10
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 312
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e9621258bb24e70800000000000000
+      internalID: 9098040377703046719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AshesOfWar_11
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 178
+        width: 63
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15c7e1a5622ac7400800000000000000
+      internalID: 323311558868237393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AshesOfWar_12
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 176
+        width: 20
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f10db9086b683100800000000000000
+      internalID: 87938287317877238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AshesOfWar_13
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 150
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad7026e0b1e03590800000000000000
+      internalID: -7696403613284794966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AshesOfWar_14
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 136
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21e9556d2dfaf15f0800000000000000
+      internalID: -783714490065248750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AshesOfWar_15
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 85
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6530d54d3f62e4220800000000000000
+      internalID: 2471956074154754902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AshesOfWar_16
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 79
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99dafa53b15794a50800000000000000
+      internalID: 6505859896438664601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AshesOfWar_17
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 87
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7476eedbeefe9c0800000000000000
+      internalID: -3895632653136214077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AshesOfWar_18
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 82
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e86e6a8fcf5f95880800000000000000
+      internalID: -8621589544771852658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AshesOfWar_19
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 2
+        width: 31
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab74aed54faee2800800000000000000
+      internalID: 589666936500668346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AshesOfWar_20
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 2
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1975ac799023c800800000000000000
+      internalID: 631384216355305756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AshesOfWar_21
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 9
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dff0fda2f92822480800000000000000
+      internalID: -8925427891364229123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AshesOfWar_22
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 20
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 957ace909b0b20b70800000000000000
+      internalID: 8863841325400500057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AshesOfWar_23
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 15
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb80557b5185fc70800000000000000
+      internalID: 9004245259807394778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AshesOfWar_0: -6664546630912668845
+      AshesOfWar_1: -6524573542477548158
+      AshesOfWar_10: 9098040377703046719
+      AshesOfWar_11: 323311558868237393
+      AshesOfWar_12: 87938287317877238
+      AshesOfWar_13: -7696403613284794966
+      AshesOfWar_14: -783714490065248750
+      AshesOfWar_15: 2471956074154754902
+      AshesOfWar_16: 6505859896438664601
+      AshesOfWar_17: -3895632653136214077
+      AshesOfWar_18: -8621589544771852658
+      AshesOfWar_19: 589666936500668346
+      AshesOfWar_2: -8346508882138984577
+      AshesOfWar_20: 631384216355305756
+      AshesOfWar_21: -8925427891364229123
+      AshesOfWar_22: 8863841325400500057
+      AshesOfWar_23: 9004245259807394778
+      AshesOfWar_3: -617674104764020923
+      AshesOfWar_4: -369617072357924978
+      AshesOfWar_5: 4629114418972628878
+      AshesOfWar_6: -4647211463944244859
+      AshesOfWar_7: -7275326372273710540
+      AshesOfWar_8: -6564397934401674665
+      AshesOfWar_9: 7697587466380165128
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

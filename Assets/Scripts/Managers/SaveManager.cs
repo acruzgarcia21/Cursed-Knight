@@ -5,15 +5,21 @@ using UnityEngine;
 
 public class SaveManager : MonoBehaviour
 {
+    public event Action OnSaveFailed;
+
     private RunManager _runManager;
     private DeckManager _deckManager;
     private RelicManager _relicManager;
     private RewardManager _rewardManager;
+    #if UNITY_EDITOR
     private OptionsManager _optionsManager;
+    #endif
 
     private Player _player;
 
-    private string _runSavePath;
+    private static string RunSavePath => Path.Combine(Application.persistentDataPath, "run_save.json");
+    private static string RunBackupPath => Path.Combine(Application.persistentDataPath, "run_save_backup.json");
+    private static string RunTempPath => Path.Combine(Application.persistentDataPath, "run_save.tmp");
 
     private bool _canSaveRun;
 
@@ -23,14 +29,15 @@ public class SaveManager : MonoBehaviour
         _deckManager    = FindAnyObjectByType<DeckManager>();
         _relicManager   = FindAnyObjectByType<RelicManager>();
         _rewardManager  = FindAnyObjectByType<RewardManager>();
+        #if UNITY_EDITOR
         _optionsManager = FindAnyObjectByType<OptionsManager>();
+        #endif
         
         _player = FindAnyObjectByType<Player>();
-
-        _runSavePath      = Path.Combine(Application.persistentDataPath, "run_save.json");
     }
 
 
+    #if UNITY_EDITOR
     private void Update()
     {
         if (Input.GetKeyDown(KeyCode.F1))
@@ -54,6 +61,7 @@ public class SaveManager : MonoBehaviour
             LoadRun();
         }
     }
+    #endif
     
     public void SaveCheckpoint()
     {
@@ -63,20 +71,26 @@ public class SaveManager : MonoBehaviour
     
     public static bool HasRunSave()
     {
-        var runSavePath = Path.Combine(Application.persistentDataPath, "run_save.json");
-        return File.Exists(runSavePath);
+        return File.Exists(RunSavePath) || File.Exists(RunBackupPath);
     }
 
     public void DeleteRunSave()
     {
-        if (!File.Exists(_runSavePath))
+        DeleteFile(RunBackupPath);
+        DeleteFile(RunSavePath);
+        DeleteFile(RunTempPath);
+    }
+
+    private static void DeleteFile(string path)
+    {
+        try
         {
-            return;
+            File.Delete(path);
         }
-
-        File.Delete(_runSavePath);
-
-        Debug.Log("SaveManager: Run save deleted.");
+        catch (Exception exception) when (exception is IOException || exception is UnauthorizedAccessException)
+        {
+            Debug.LogError($"SaveManager: Could not delete {path}. {exception.Message}");
+        }
     }
     
     public void EnableRunSaving()
@@ -94,44 +108,93 @@ public class SaveManager : MonoBehaviour
         return _canSaveRun;
     }
 
-    public void SaveRun()
+    public void SaveActStart(EncounterData encounter)
+    {
+        var runData = CreateRunData();
+        runData.MarkActStart(encounter);
+        WriteCheckpoint(runData);
+    }
+
+    public bool SaveRun()
     {
         if (!_canSaveRun)
         {
             Debug.LogWarning("SaveManager: Cannot save run outside of a valid checkpoint!");
-            return;
+            return false;
         }
 
-        var runData = CreateRunData();
+        return WriteCheckpoint(CreateRunData());
+    }
 
-        var json = JsonUtility.ToJson(runData, true);
+    private bool WriteCheckpoint(RunData runData)
+    {
+        if (!IsRunDataValid(runData))
+        {
+            Debug.LogError("SaveManager: Invalid checkpoint. Existing saves were left untouched.");
+            OnSaveFailed?.Invoke();
+            return false;
+        }
 
-        File.WriteAllText(_runSavePath, json);
+        try
+        {
+            var json = JsonUtility.ToJson(runData, true);
+            var hasPrimary = File.Exists(RunSavePath);
+            var previous = hasPrimary ? File.ReadAllText(RunSavePath) : null;
 
-        Debug.Log($"Run saved to: {_runSavePath}");
+            // Save & Quit can repeat the last autosave. Keep the older checkpoint.
+            if (previous == json) return true;
+
+            var backupPath = ParseRunData(previous) != null ? RunBackupPath : null;
+            using (var stream = new FileStream(RunTempPath, FileMode.Create, FileAccess.Write))
+            using (var writer = new StreamWriter(stream))
+            {
+                writer.Write(json);
+                writer.Flush();
+                stream.Flush(true);
+            }
+
+            // A corrupt primary must never replace a usable backup.
+            if (hasPrimary) File.Replace(RunTempPath, RunSavePath, backupPath);
+            else File.Move(RunTempPath, RunSavePath);
+
+            return true;
+        }
+        catch (Exception exception) when (exception is IOException || exception is UnauthorizedAccessException)
+        {
+            Debug.LogError($"SaveManager: Could not save checkpoint. {exception.Message}");
+            DeleteFile(RunTempPath);
+            OnSaveFailed?.Invoke();
+            return false;
+        }
     }
 
     public void LoadRun()
     {
-        if (!HasRunSave())
+        var runData = LoadRunData(RunSavePath);
+        if (runData == null)
         {
-            Debug.LogWarning("SaveManager: No run save exists!");
-            return;
+            runData = LoadRunData(RunBackupPath);
+            if (runData != null) Debug.LogWarning("SaveManager: Recovered the previous checkpoint from backup.");
         }
-        
-        var runData = LoadRunData();
 
         if (runData == null)
         {
-            Debug.LogError("SaveManager: Run data is null! Unable to load run");
+            Debug.LogError("SaveManager: Run data is not valid! Unable to load run");
+            
+            HandleLoadFailure();
+            
             return;
         }
 
+        _runManager.SelectActMap(runData.GetCurrentAct());
         var currentMap = _runManager.GetCurrentMap();
 
         if (currentMap == null)
         {
             Debug.LogError("SaveManager: Current map is null! Unable to load run");
+            
+            HandleLoadFailure();
+            
             return;
         }
         
@@ -153,26 +216,42 @@ public class SaveManager : MonoBehaviour
             runData.GetCurrentAct(), 
             runData.GetAcquiredRelicIDs());
         
+        _rewardManager.ActSetup(runData.GetCurrentAct());
         _rewardManager.RestoreRelicsRewardedThisAct(runData.GetRelicsAwardedThisAct());
         
-        _runManager.FinishRunRestoration();
-        
-        EnableRunSaving();
+        _runManager.FinishRunRestoration(runData);
     }
     
 
-    private RunData LoadRunData()
+    private RunData LoadRunData(string path)
     {
-        if (!File.Exists(_runSavePath))
+        if (!File.Exists(path)) return null;
+
+        try
         {
-            Debug.LogError("_runSavePath does not exist!");
+            return ParseRunData(File.ReadAllText(path));
+        }
+        catch (Exception exception) when (exception is IOException || exception is UnauthorizedAccessException)
+        {
+            Debug.LogWarning($"SaveManager: Could not read {path}. {exception.Message}");
             return null;
         }
+    }
 
-        var json = File.ReadAllText(_runSavePath);
-        var runData = JsonUtility.FromJson<RunData>(json);
+    private RunData ParseRunData(string json)
+    {
+        if (string.IsNullOrWhiteSpace(json)) return null;
 
-        return runData;
+        try
+        {
+            var runData = JsonUtility.FromJson<RunData>(json);
+            return IsRunDataValid(runData) ? runData : null;
+        }
+        catch (ArgumentException exception)
+        {
+            Debug.LogWarning($"SaveManager: Invalid save JSON. {exception.Message}");
+            return null;
+        }
     }
 
     private RunData CreateRunData()
@@ -245,7 +324,6 @@ public class SaveManager : MonoBehaviour
         var playerCorruption = _player.GetCorruption();
         var relicsAwardedThisAct = _rewardManager.GetRelicsAwardedThisAct();
         
-        
         return new RunData(
             currentAct, 
             currentNodeID, 
@@ -257,5 +335,87 @@ public class SaveManager : MonoBehaviour
             acquiredRelicIDs,
             cardSaveDataCollection,
             mapNodeSaveDataCollection);
+    }
+
+    private bool IsRunDataValid(RunData runData)
+    {
+        if (runData == null) return false;
+        if (!Enum.IsDefined(typeof(RunManager.CurrentAct), runData.GetCurrentAct())) return false;
+        if (string.IsNullOrWhiteSpace(runData.GetCurrentNodeID())) return false;
+
+        var hp = runData.GetPlayerHp();
+        var maxHp = runData.GetPlayerMaxHp();
+        if (maxHp <= 0 || hp <= 0 || hp > maxHp) return false;
+
+        var corruption = runData.GetPlayerCorruption();
+        if (corruption < 0 || corruption >= _player.playerMaxCorruption) return false;
+        if (runData.GetRelicsAwardedThisAct() < 0) return false;
+
+        if (runData.GetVisitedNodeIDs() == null || runData.GetAcquiredRelicIDs() == null) return false;
+
+        var cards = runData.GetCardSaveDataCollection();
+        var mapNodes = runData.GetMapNodeSaveDataCollection();
+        if (cards == null || cards.Count == 0) return false;
+        if (mapNodes == null || mapNodes.Count == 0) return false;
+
+        foreach (var card in cards)
+        {
+            if (card == null || !_deckManager.IsKnownCard(card.GetCardID())) return false;
+        }
+
+        var savedRelics = new HashSet<string>();
+        foreach (var relicID in runData.GetAcquiredRelicIDs())
+        {
+            if (!savedRelics.Add(relicID) || !_relicManager.IsKnownRelic(relicID)) return false;
+        }
+
+        // Check the saved act without selecting it or changing the live run.
+        var map = _runManager.GetActMap(runData.GetCurrentAct());
+        if (map == null || mapNodes.Count != map.GetAllMapNodes().Count) return false;
+
+        var savedNodeIDs = new HashSet<string>();
+        var currentType = Map.MapNodeType.None;
+        foreach (var node in mapNodes)
+        {
+            if (node == null || !map.HasMapNode(node.GetNodeID())) return false;
+            if (!savedNodeIDs.Add(node.GetNodeID())) return false;
+            if (!Map.IsPlayableNodeType(node.GetNodeType())) return false;
+            if (node.GetNodeID() == runData.GetCurrentNodeID()) currentType = node.GetNodeType();
+        }
+
+        if (currentType == Map.MapNodeType.None) return false;
+        if (runData.IsActStart())
+        {
+            var start = map.GetStartingMapNode();
+            
+            if (start == null || start.GetMapNodeID() != runData.GetCurrentNodeID()) return false;
+            if (runData.GetVisitedNodeIDs().Count != 0) return false;
+            
+            return _runManager.CanRestoreOpening(map, currentType, runData.GetOpeningEncounter());
+        }
+
+        // A map checkpoint must leave a playable next step. Boss wins start a new act.
+        var current = map.GetMapNodeByID(runData.GetCurrentNodeID());
+        
+        if (currentType == Map.MapNodeType.Boss || current.nextNodes.Count == 0) return false;
+        
+        savedNodeIDs.Remove(runData.GetCurrentNodeID());
+        
+        foreach (var visitedID in runData.GetVisitedNodeIDs())
+        {
+            if (!savedNodeIDs.Remove(visitedID)) return false;
+        }
+
+        return true;
+    }
+
+    private void HandleLoadFailure()
+    {
+        DisableRunSaving();
+        Time.timeScale = 1;
+        
+        GameManager.Instance.SetRunLoadFailure();
+        
+        Loader.Load(Loader.Scene.MainMenuScene);
     }
 }

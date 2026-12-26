@@ -17,7 +17,7 @@ MonoBehaviour:
   cardID: sweeping_strike
   cardType: 0
   targetType: 1
-  cardSprite: {fileID: 0}
+  cardSprite: {fileID: 21300000, guid: f91ca067e4224ea408ab5e55a6ee3820, type: 3}
   cardEnergyCost: 1
   cardCorruptionGain: 0
   cardsToDraw: 0
@@ -52,10 +52,10 @@ MonoBehaviour:
   upgradedStatusDuration: 0
   upgradedCardsToCreate: 0
   upgradedEnergyToReduce: 0
-  cardDamage: 4
+  cardDamage: 5
   hitCount: 1
   scalesWithCorruption: 0
   corruptionDamagePerPoint: 0
-  upgradedCardDamage: 4
-  upgradedHitCount: 7
+  upgradedCardDamage: 7
+  upgradedHitCount: 1
   upgradedCorruptionDamagePerPoint: 0

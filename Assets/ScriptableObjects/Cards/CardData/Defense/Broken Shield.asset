@@ -13,11 +13,11 @@ MonoBehaviour:
   m_Name: Broken Shield
   m_EditorClassIdentifier: Assembly-CSharp::Defense
   cardName: Broken Shield
-  cardDescription: Gain {block} Block
+  cardDescription: Gain {block} Block.
   cardID: broken_shield
   cardType: 1
   targetType: 3
-  cardSprite: {fileID: 0}
+  cardSprite: {fileID: 21300000, guid: 043aa840f77c6954abe70c388a617d2b, type: 3}
   cardEnergyCost: 1
   cardCorruptionGain: 0
   cardsToDraw: 0
@@ -52,8 +52,8 @@ MonoBehaviour:
   upgradedStatusDuration: 0
   upgradedCardsToCreate: 0
   upgradedEnergyToReduce: 0
-  cardBlock: 4
+  cardBlock: 5
   bonusBlockIfEnemyHasBleed: 0
   appliesStatusToAllEnemies: 0
-  upgradedCardBlock: 4
+  upgradedCardBlock: 8
   upgradedBonusBlockIfEnemyHasBleed: 0

@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class SettingsDisplay : MonoBehaviour
 {
+    [SerializeField] private PauseMenuDisplay pauseMenu;
     [SerializeField] private AudioSettingsDisplay audioSettingsDisplay;
     [SerializeField] private GraphicsSettingsDisplay graphicsSettingsDisplay;
     [SerializeField] private AccessibilitySettingsDisplay accessibilitySettingsDisplay;
@@ -22,16 +23,49 @@ public class SettingsDisplay : MonoBehaviour
         _optionsManager = FindAnyObjectByType<OptionsManager>();
     }
 
+    private readonly MenuFocus _focus = new();
+    private void LateUpdate() => _focus.LateUpdate();
+
+    private PauseManager _hudPause;
+    private bool _returnToPause;
+
+    public void ShowSettingsFromPause()
+    {
+        _returnToPause = true;
+        pauseMenu.HidePauseScreen();
+        ShowSettingsScreen();
+    }
+
+    public void ShowSettingsFromHud()
+    {
+        var pause = FindAnyObjectByType<PauseManager>();
+        if (pause == null || !pause.PauseForSettings()) return;
+
+        _hudPause = pause;
+        ShowSettingsScreen();
+    }
+
     public void ShowSettingsScreen()
     {
         gameObject.SetActive(true);
         ShowAudioPanel();
+        _focus.Reset(backButton.GetComponent<UnityEngine.UI.Button>());
     }
 
     public void HideSettingsScreen()
     {
         _optionsManager.SaveSettings();
         gameObject.SetActive(false);
+        if (_returnToPause)
+        {
+            _returnToPause = false;
+            pauseMenu.ShowPauseScreen();
+        }
+        else if (_hudPause != null)
+        {
+            _hudPause.ResumeGame();
+            _hudPause = null;
+        }
     }
 
     public bool IsSettingsScreenOpen()

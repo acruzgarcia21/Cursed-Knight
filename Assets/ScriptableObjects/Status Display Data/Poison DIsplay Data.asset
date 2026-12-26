@@ -15,5 +15,5 @@ MonoBehaviour:
   statusType: 3
   icon: {fileID: 21300000, guid: 5f5edb96880c80a4399cd6c4e3c1b6fd, type: 3}
   countDisplayType: 1
-  displayName: Posion
+  displayName: Poison
   description: 

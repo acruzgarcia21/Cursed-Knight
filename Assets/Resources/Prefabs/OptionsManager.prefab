@@ -46,8 +46,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OptionsManager
   mutingAudio: 0
   fontList:
-  - {fileID: 11400000, guid: 7889dfadaf64a074d957dcce878fa38d, type: 2}
-  - {fileID: 11400000, guid: 56d253d2b6f552b4c94a397c99d05a8e, type: 2}
-  - {fileID: 11400000, guid: 7889dfadaf64a074d957dcce878fa38d, type: 2}
-  - {fileID: 11400000, guid: 9e7b2e80e2281274ba94b922835bc498, type: 2}
-  - {fileID: 11400000, guid: 9e7b2e80e2281274ba94b922835bc498, type: 2}
+  - {fileID: 11400000, guid: e719f61ab042ac94baf4b2e494f26531, type: 2}
+  - {fileID: 11400000, guid: e719f61ab042ac94baf4b2e494f26531, type: 2}
+  - {fileID: 11400000, guid: e719f61ab042ac94baf4b2e494f26531, type: 2}
+  - {fileID: 11400000, guid: e719f61ab042ac94baf4b2e494f26531, type: 2}
+  - {fileID: 11400000, guid: e719f61ab042ac94baf4b2e494f26531, type: 2}

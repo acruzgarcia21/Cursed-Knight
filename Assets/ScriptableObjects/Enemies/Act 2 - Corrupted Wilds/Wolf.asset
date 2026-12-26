@@ -13,16 +13,20 @@ MonoBehaviour:
   m_Name: Wolf
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
   enemyName: Wolf
-  enemySprite: {fileID: 0}
+  enemySprite: {fileID: 21300000, guid: 5969774951ca3ee4caa8790d5b31a893, type: 3}
+  visualScale: 0.88
   enemyType: 0
   actionSelectionType: 0
-  enemyMaxHealth: 45
+  enemyMaxHealth: 32
   enemyActions:
   - actionName: Attack
-    damage: 6
+    damage: 4
     hitCount: 1
     blockAmount: 0
     healingAmount: 0
+    healingTarget: 0
+    enemyToSummon: {fileID: 0}
+    enemiesToSummon: 0
     appliesStatus: 0
     statusType: 0
     statusAmount: 0
@@ -30,23 +34,56 @@ MonoBehaviour:
     statusTarget: 0
     selectionWeight: 0
     maximumConsecutiveUses: 0
+    nextAttackBonusDamage: 0
+    hidesEnemy: 0
+    appliesCounterAttack: 0
+    counterAttackDamage: 0
   - actionName: Multi wound
-    damage: 3
-    hitCount: 4
+    damage: 2
+    hitCount: 3
     blockAmount: 0
     healingAmount: 0
+    healingTarget: 0
+    enemyToSummon: {fileID: 0}
+    enemiesToSummon: 0
     appliesStatus: 1
     statusType: 4
-    statusAmount: 2
-    statusDuration: 2
+    statusAmount: 1
+    statusDuration: 1
     statusTarget: 1
     selectionWeight: 0
     maximumConsecutiveUses: 0
-  - actionName: Attack
+    nextAttackBonusDamage: 0
+    hidesEnemy: 0
+    appliesCounterAttack: 0
+    counterAttackDamage: 0
+  - actionName: Guard
+    damage: 0
+    hitCount: 1
+    blockAmount: 3
+    healingAmount: 0
+    healingTarget: 0
+    enemyToSummon: {fileID: 0}
+    enemiesToSummon: 0
+    appliesStatus: 0
+    statusType: 0
+    statusAmount: 0
+    statusDuration: 0
+    statusTarget: 0
+    selectionWeight: 0
+    maximumConsecutiveUses: 0
+    nextAttackBonusDamage: 0
+    hidesEnemy: 0
+    appliesCounterAttack: 0
+    counterAttackDamage: 0
+  - actionName: Heavy
     damage: 6
     hitCount: 1
     blockAmount: 0
     healingAmount: 0
+    healingTarget: 0
+    enemyToSummon: {fileID: 0}
+    enemiesToSummon: 0
     appliesStatus: 0
     statusType: 0
     statusAmount: 0
@@ -54,15 +91,8 @@ MonoBehaviour:
     statusTarget: 0
     selectionWeight: 0
     maximumConsecutiveUses: 0
-  - actionName: Heavy
-    damage: 8
-    hitCount: 1
-    blockAmount: 0
-    healingAmount: 0
-    appliesStatus: 0
-    statusType: 0
-    statusAmount: 0
-    statusDuration: 0
-    statusTarget: 0
-    selectionWeight: 0
-    maximumConsecutiveUses: 0
+    nextAttackBonusDamage: 0
+    hidesEnemy: 0
+    appliesCounterAttack: 0
+    counterAttackDamage: 0
+  healthPhases: []

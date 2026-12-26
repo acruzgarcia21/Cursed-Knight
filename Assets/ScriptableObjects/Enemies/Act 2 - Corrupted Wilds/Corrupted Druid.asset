@@ -13,10 +13,10 @@ MonoBehaviour:
   m_Name: Corrupted Druid
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
   enemyName: Corrupted Druid
-  enemySprite: {fileID: 0}
+  enemySprite: {fileID: 21300000, guid: f0f772efad8c52a4dbb089f334183a45, type: 3}
   enemyType: 1
   actionSelectionType: 1
-  enemyMaxHealth: 100
+  enemyMaxHealth: 90
   enemyActions:
   - actionName: Attack
     damage: 10
@@ -35,11 +35,13 @@ MonoBehaviour:
     maximumConsecutiveUses: 3
     nextAttackBonusDamage: 0
     hidesEnemy: 0
+    appliesCounterAttack: 0
+    counterAttackDamage: 0
   - actionName: Heal Ally
     damage: 0
     hitCount: 0
     blockAmount: 0
-    healingAmount: 10
+    healingAmount: 7
     healingTarget: 1
     enemyToSummon: {fileID: 0}
     enemiesToSummon: 0
@@ -52,6 +54,8 @@ MonoBehaviour:
     maximumConsecutiveUses: 1
     nextAttackBonusDamage: 0
     hidesEnemy: 0
+    appliesCounterAttack: 0
+    counterAttackDamage: 0
   - actionName: Buff Ally
     damage: 0
     hitCount: 0
@@ -62,13 +66,15 @@ MonoBehaviour:
     enemiesToSummon: 0
     appliesStatus: 1
     statusType: 0
-    statusAmount: 2
+    statusAmount: 1
     statusDuration: 2
     statusTarget: 3
     selectionWeight: 22
     maximumConsecutiveUses: 1
     nextAttackBonusDamage: 0
     hidesEnemy: 0
+    appliesCounterAttack: 0
+    counterAttackDamage: 0
   - actionName: Summon Wolf
     damage: 0
     hitCount: 0
@@ -76,7 +82,7 @@ MonoBehaviour:
     healingAmount: 0
     healingTarget: 0
     enemyToSummon: {fileID: 11400000, guid: 07e8708f45dd267468dbad12e4d4e7d7, type: 2}
-    enemiesToSummon: 2
+    enemiesToSummon: 1
     appliesStatus: 0
     statusType: 0
     statusAmount: 0
@@ -86,4 +92,6 @@ MonoBehaviour:
     maximumConsecutiveUses: 1
     nextAttackBonusDamage: 0
     hidesEnemy: 0
+    appliesCounterAttack: 0
+    counterAttackDamage: 0
   healthPhases: []

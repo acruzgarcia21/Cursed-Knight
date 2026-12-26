@@ -13,11 +13,11 @@ MonoBehaviour:
   m_Name: Defend the Fallen
   m_EditorClassIdentifier: Assembly-CSharp::Defense
   cardName: Defend the Fallen
-  cardDescription: Gain {block} Block. Draw {draw} card.
+  cardDescription: Gain {block} Block. Draw {draw}.
   cardID: defend_the_fallen
   cardType: 1
   targetType: 3
-  cardSprite: {fileID: 0}
+  cardSprite: {fileID: 21300000, guid: 24005f39cd13ee443870373115255a16, type: 3}
   cardEnergyCost: 1
   cardCorruptionGain: 0
   cardsToDraw: 1
@@ -55,5 +55,5 @@ MonoBehaviour:
   cardBlock: 6
   bonusBlockIfEnemyHasBleed: 0
   appliesStatusToAllEnemies: 0
-  upgradedCardBlock: 7
+  upgradedCardBlock: 8
   upgradedBonusBlockIfEnemyHasBleed: 0

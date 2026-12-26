@@ -2,6 +2,10 @@ using UnityEngine;
 
 public class BattleManager : MonoBehaviour
 {
+    [SerializeField] private ActEnvironmentDisplay actEnvironmentDisplay;
+
+    [SerializeField] private DefeatScreenDisplay defeatScreenDisplay;
+    
     public static BattleManager Instance  { get; private set; }
     public EnemyManager EnemyManager { get; private set; }
     
@@ -32,48 +36,84 @@ public class BattleManager : MonoBehaviour
         _rewardManager = FindAnyObjectByType<RewardManager>();
         _audioManager  = FindAnyObjectByType<AudioManager>();
         _runManager    = FindAnyObjectByType<RunManager>();
+        
         _player        = FindAnyObjectByType<Player>();
     }
 
     public void StartBattle(EncounterData encounter, Map.MapNodeType currentNodeType, bool stageComparison)
     {
-        if (encounter == null) return;
+        if (EnemyManager == null || !EnemyManager.CanSpawnEncounter(encounter))
+        {
+            Debug.LogError("Cannot start combat without a playable encounter.");
+            return;
+        }
 
         _currentNodeType = currentNodeType;
 
         isFinalStage = stageComparison;
         
+        actEnvironmentDisplay.UpdateEnvironment(_runManager.GetCurrentAct(), _currentNodeType);
+        
         _audioManager.StopBattleMusic();
-        if (_runManager.GetCurrentAct() == RunManager.CurrentAct.ActOne)
+
+        switch (_runManager.GetCurrentAct())
         {
-            if (_currentNodeType == Map.MapNodeType.Boss) _audioManager.PlayBossBattleMusic();
-            else _audioManager.PlayActOneBattleMusic();
+            case RunManager.CurrentAct.ActOne:
+                if (_currentNodeType == Map.MapNodeType.Boss) _audioManager.PlayBossBattleMusic();
+                else _audioManager.PlayActOneBattleMusic();
+                break;
+            case RunManager.CurrentAct.ActTwo:
+                if (_currentNodeType == Map.MapNodeType.Boss) _audioManager.PlayBossBattleMusic();
+                else _audioManager.PlayActTwoBattleMusic();
+                break;
+            case RunManager.CurrentAct.ActThree:
+                if (_currentNodeType == Map.MapNodeType.Boss) _audioManager.PlayFinalBossBattleMusic();
+                else _audioManager.PlayActThreeBattleMusic();
+                break;
         }
 
         _player.BattleSetup();
         
         _deckManager.BattleSetup();
-        EnemyManager.BattleSetup(encounter);
+        EnemyManager.BattleSetup(encounter, currentNodeType == Map.MapNodeType.Boss);
         _turnManager.StartCombat();
     }
 
     public void WinBattle()
     {
-        _audioManager.PlayVictoryMusic();
+        if (!_turnManager.IsCombatActive()) return;
         
-        Debug.Log("Battle won");
+        bool finalBoss = _currentNodeType == Map.MapNodeType.Boss &&
+                         _runManager.GetCurrentAct() == RunManager.CurrentAct.ActThree;
+        if (finalBoss)
+        {
+            _runManager.EndRun();
+        }
+
+        _audioManager.PlayVictoryMusic();
         
         _turnManager.EndCombat();
         
+        if (finalBoss)
+        {
+            _runManager.FadeToRunComplete();
+            return;
+        }
+
         _rewardManager.StartRewards(_currentNodeType, isFinalStage);
     }
 
     public void LoseBattle()
     {
+        if (!_turnManager.IsCombatActive()) return;
+        _runManager.EndRun();
+        
         _audioManager.StopBattleMusic();
         
         _turnManager.EndCombat();
         
-        Debug.Log("Battle lost");
+        _audioManager.PlayDefeatMusic();
+        
+        defeatScreenDisplay.DisplayDefeatScreen();
     }
 }

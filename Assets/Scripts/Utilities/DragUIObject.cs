@@ -42,10 +42,5 @@ public class DragUIObject : MonoBehaviour, IDragHandler, IPointerDownHandler
         // Adjusting the movement based on sensitivity
         Vector3 offsetToOriginal = (localPointerPosition - _originalLocalPointerPosition) * movementSensitivity;
         _rectTransform.localPosition = _originalPanelLocalPosition + offsetToOriginal;
-
-        // Debug output
-        //Comment out this line if not debugging an issue, otherwise it will flood the console unnecessarily
-        Debug.Log($"Drag - LocalPointerPosition: {localPointerPosition}, Offset: {offsetToOriginal}," +
-                  $" New Position: {_rectTransform.localPosition}"); 
     }
 }
