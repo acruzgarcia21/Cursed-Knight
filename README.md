@@ -1,14 +1,14 @@
 # Cursed Knight
 
+<p align="center">
+  <img src="docs/cursed-knight/title.gif" width="100%" alt="Cursed Knight — Title Screen">
+</p>
+
 A dark fantasy deck-building roguelike developed solo by **Alejandro Cruz-Garcia** in **Unity 6.6 and C#**.
 
 Build your deck, collect powerful Relics, and navigate branching encounters while balancing limited Energy against the power and consequences of Corruption.
 
 **Version:** v1.0.0 · **Status:** Released
-
-<p align="center">
-  <img src="docs/cursed-knight/dark-pact.gif" width="800" alt="Cursed Knight — Act III Combat">
-</p>
 
 ## Gameplay
 
@@ -25,6 +25,10 @@ Build your deck, collect powerful Relics, and navigate branching encounters whil
 Every turn requires balancing offense, defense, and resource management. Enemy intents reveal upcoming actions, allowing players to anticipate threats and plan their strategy.
 
 Corruption introduces an additional layer of risk. Powerful cards can provide immediate advantages while creating consequences that persist throughout the run.
+
+<p align="center">
+  <img src="docs/cursed-knight/dark-pact.gif" width="800" alt="Cursed Knight — Act III Combat">
+</p>
 
 | Act I — Forgotten Crypt | Act II — Corrupted Wilds |
 | :---: | :---: |
@@ -114,7 +118,7 @@ The project provided hands-on experience in gameplay programming, software archi
 
 **Alejandro Cruz-Garcia**
 
-Solo Game Developer and Computer Science Graduate  
+Solo Game Developer and Computer Science Student  
 San Francisco State University
 
 ---
