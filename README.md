@@ -1,68 +1,122 @@
 # Cursed Knight
 
-A dark fantasy deck-building roguelike built solo in **Unity and C#**.
+A dark fantasy deck-building roguelike developed solo by **Alejandro Cruz-Garcia** in **Unity 6.6 and C#**.
 
-Build your deck, collect Relics, and navigate branching encounters while balancing limited Energy against the power—and consequences—of Corruption.
+Build your deck, collect powerful Relics, and navigate branching encounters while balancing limited Energy against the power and consequences of Corruption.
 
-**Current version:** v0.7.0 · **Milestone 7 — Presentation complete**  
-**Currently working on:** Milestone 8 — Release Prep
+**Version:** v1.0.0 · **Status:** Released
+
+<p align="center">
+  <img src="docs/cursed-knight/dark-pact.gif" width="800" alt="Cursed Knight — Act III Combat">
+</p>
 
 ## Gameplay
 
-- **Strategic card combat:** Attack, Defense, Utility, and Power cards with targeting, status effects, and resource management.
-- **Corruption risk and reward:** Powerful cards generate persistent Corruption, triggering Curse Surge and obscuring enemy intent values.
-- **Persistent build progression:** Card rewards, removal, individual card upgrades, and 15 Relics distributed across three Acts.
-- **Branching encounters:** Battles, Elites, Rest Sites, and Bosses connected through a node-based map.
-- **Varied enemy behavior:** Fixed-pattern and weighted-random AI, summoning, support actions, counterattacks, and multi-phase Bosses.
-- **Checkpoint-based continuation:** Save between encounters and resume with your deck, upgrades, Relics, player state, and map progression intact.
+- **Strategic Card Combat** — Manage Energy across Attack, Defense, Utility, and Power cards while adapting to enemy intentions.
+- **Corruption System** — Harness powerful cards at the cost of accumulating Corruption, triggering Curse Surge and obscuring enemy intent values.
+- **Deck Building** — Expand your deck through card rewards, remove unwanted cards, and independently upgrade individual card copies.
+- **Relic Synergies** — Discover 15 unique Relics that influence combat and enable different builds.
+- **Branching Progression** — Navigate three Acts through interconnected Battles, Elites, Rest Sites, and Boss encounters.
+- **Dynamic Enemy Behavior** — Encounter enemies with distinct attack patterns, summoning abilities, counterattacks, support actions, and multi-phase behavior.
+- **Checkpoint System** — Save and resume runs while preserving your deck, upgrades, Relics, player state, and map progression.
+
+## Combat
+
+Every turn requires balancing offense, defense, and resource management. Enemy intents reveal upcoming actions, allowing players to anticipate threats and plan their strategy.
+
+Corruption introduces an additional layer of risk. Powerful cards can provide immediate advantages while creating consequences that persist throughout the run.
+
+| Act I — Forgotten Crypt | Act II — Corrupted Wilds |
+| :---: | :---: |
+| ![Forgotten Crypt](docs/cursed-knight/crypt.webp) | ![Corrupted Wilds](docs/cursed-knight/wilds.webp) |
+
+## Deck Building and Progression
+
+After completing encounters, players can acquire new cards and Relics to strengthen their build. Each card offers different opportunities for synergy, resource management, and combat strategy.
+
+Players can also skip card rewards to maintain a smaller, more consistent deck.
+
+<p align="center">
+  <img src="docs/cursed-knight/card-rewards.gif" width="800" alt="Card Reward Selection">
+</p>
+
+### Map and Rest Sites
+
+Choose your route through branching encounters and prepare for increasingly difficult enemies.
+
+At Rest Sites, players must choose between recovering health, removing a card, or upgrading an existing card.
+
+| Branching Map | Rest Site |
+| :---: | :---: |
+| ![Branching Map](docs/cursed-knight/map.webp) | ![Rest Site](docs/cursed-knight/rest.webp) |
 
 ## Engineering Highlights
 
-Designed and implemented the gameplay systems, persistence, UI, and presentation as a solo developer.
+Cursed Knight was developed as a solo project, with an emphasis on modular gameplay systems, data-driven architecture, runtime state management, and reusable components.
 
 | System | Implementation |
 | --- | --- |
-| **Card architecture** | ScriptableObjects define card data; persistent runtime instances track mutable state and independent upgrades for each card copy. |
-| **Combat sequencing** | Coroutine-based action resolution coordinates enemy animations, damage timing, status triggers, death handling, and input restrictions. |
-| **Enemy AI** | Fixed-pattern and weighted-random action selection with validation, dynamic intents, and phase-based action replacement. |
-| **Run persistence** | JSON serialization reconstructs runtime state using stable Card, Relic, and Map Node IDs. Temporary combat state remains separate from saved progression. |
-| **Reusable UI** | Shared card viewers support deck inspection, combat piles, removal, upgrades, confirmation, and side-by-side previews. |
-| **Player preferences** | Independent settings persistence covers audio, graphics, Reduce Motion, and optional End Turn confirmation. |
+| **Card Architecture** | ScriptableObjects define shared card data while persistent runtime instances maintain independent upgrades and mutable state for each card copy. |
+| **Combat Sequencing** | Coroutine-based action resolution coordinates enemy animations, damage timing, status triggers, death handling, and player input restrictions. |
+| **Enemy AI** | Fixed-pattern and weighted-random action selection with validation, dynamic intent generation, and phase-based action replacement. |
+| **Status Effect System** | Manages combat modifiers, effect duration, stacking behavior, and turn-based effect resolution. |
+| **Relic System** | Trigger-based effects modify gameplay through combat events and persistent run progression. |
+| **Run Persistence** | JSON serialization reconstructs runtime state using stable Card, Relic, and Map Node IDs while separating temporary combat state from persistent progression. |
+| **Reusable UI** | Shared card viewers support deck inspection, combat piles, card removal, upgrades, confirmation, and side-by-side previews. |
+| **Player Preferences** | Independent settings persistence manages audio, graphics, accessibility, and gameplay preferences. |
 
-## Latest Update — v0.7.0
+## Technology
 
-Milestone 7 completes the presentation layer:
+| Category | Technology |
+| --- | --- |
+| Game Engine | Unity 6.6 |
+| Programming Language | C# |
+| Rendering | Universal Render Pipeline (URP) |
+| User Interface | Unity UI (uGUI), TextMeshPro |
+| Data Architecture | ScriptableObjects |
+| Action Sequencing | Coroutines |
+| Data Persistence | JSON Serialization |
+| 2D Artwork and UI Design | Inkscape |
+| Version Control | Git, GitHub |
 
-- Card and UI sound effects, turn cues, battle music, Boss music, and Victory music.
-- Sequential enemy actions with coordinated impact timing and death fades.
-- Animated Card reward reveals, Map selection feedback, and screen fades.
-- Separate Main Menu, Loading, and Gameplay scenes with New Run and Continue flows.
-- Pause menu with Resume, Settings, Give Up confirmation, and checkpoint-based Save and Quit.
-- Audio, Graphics, Controls, and Accessibility tabs with persistent preferences.
+## Saving and Accessibility
 
-The Controls screen documents planned keyboard shortcuts; implementation is scheduled for Milestone 8.
+Run progression is saved through checkpoints between encounters. Leaving during combat resumes from the last completed checkpoint.
 
-## Development Roadmap
+Additional settings include:
+
+- Configurable audio levels
+- Graphics and display settings
+- Reduce Motion
+- Optional End Turn confirmation
+- Persistent player preferences
+
+## Development
+
+Cursed Knight is my first independently released game, developed from initial concept through release.
+
+The project provided hands-on experience in gameplay programming, software architecture, enemy AI, procedural progression, user interface development, data persistence, game balancing, and 2D asset creation.
+
+### Development History
 
 | Version | Milestone | Status |
 | --- | --- | --- |
 | v0.1.0 | Playable Prototype | Complete |
-| v0.2.0 | Combat Foundation & Enemy Systems | Complete |
+| v0.2.0 | Combat Foundation and Enemy Systems | Complete |
 | v0.3.0 | Combat Polish | Complete |
 | v0.4.0 | Run Progression | Complete |
-| v0.5.0 | Relics & Card Upgrades | Complete |
-| v0.6.0 | Run Data & Persistence | Complete |
-| **v0.7.0** | **Presentation** | **Complete** |
-| v1.0.0 | Release Prep | In progress |
+| v0.5.0 | Relics and Card Upgrades | Complete |
+| v0.6.0 | Run Data and Persistence | Complete |
+| v0.7.0 | Presentation | Complete |
+| v1.0.0 | Official Release | Released |
 
-Release preparation focuses on gameplay balance, final artwork, keyboard shortcuts, external playtesting, save/load regression testing, display testing, and Windows build validation.
+## Developer
 
-## Technology
+**Alejandro Cruz-Garcia**
 
-**Unity 6.6 · C# · uGUI / TextMeshPro · ScriptableObjects · Coroutines · JSON Serialization · Git / GitHub**
+Solo Game Developer and Computer Science Graduate  
+San Francisco State University
 
-## Project Status
+---
 
-Cursed Knight is in active development toward its first release. The core run loop and presentation systems are implemented; final artwork, balance, and release validation are ongoing.
-
-Run saves use between-encounter checkpoints. Leaving during combat resumes from the last completed checkpoint rather than restoring an unfinished Battle.
+*Developed in Unity and C#.*
