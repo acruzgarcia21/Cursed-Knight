@@ -98,7 +98,14 @@ public class TooltipDisplay : MonoBehaviour
 
         var source = canvasTransform.InverseTransformPoint(_source.position);
         var direction = source.x < area.center.x ? 1f : -1f;
-        var x = source.x + direction * (_source.rect.width * 0.5f + tooltipOffsetX + bounds.extents.x * scale);
+        float sourceWidth = _source.rect.width;
+        if (_source.TryGetComponent<CardDisplay>(out _))
+        {
+            // Card rects are 2.5 units wide and scaled up again on hover.
+            sourceWidth = canvasTransform.InverseTransformVector(
+                _source.TransformVector(Vector3.right * sourceWidth)).magnitude;
+        }
+        var x = source.x + direction * (sourceWidth * 0.5f + tooltipOffsetX + bounds.extents.x * scale);
         var half = bounds.extents * scale;
         var center = new Vector3(
             Mathf.Clamp(x, area.xMin + EdgeInset + half.x, area.xMax - EdgeInset - half.x),

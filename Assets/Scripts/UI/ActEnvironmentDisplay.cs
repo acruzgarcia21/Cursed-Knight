@@ -36,6 +36,13 @@ public class ActEnvironmentDisplay : MonoBehaviour
 
         battleBackground.sprite = sprite;
 
+        // Fill the viewport by cropping the edges, keeping the artwork proportional.
+        if (!battleBackground.TryGetComponent<AspectRatioFitter>(out var fitter))
+            fitter = battleBackground.gameObject.AddComponent<AspectRatioFitter>();
+
+        fitter.aspectRatio = sprite.rect.width / sprite.rect.height;
+        fitter.aspectMode = AspectRatioFitter.AspectMode.EnvelopeParent;
+
         if (actOneAtmosphere != null)
             actOneAtmosphere.SetActive(currentAct == RunManager.CurrentAct.ActOne);
 

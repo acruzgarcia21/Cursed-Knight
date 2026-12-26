@@ -120,9 +120,15 @@ public class OptionsManager : MonoBehaviour
     {
         _isFullscreen = isFullscreen;
 
-        Screen.fullScreenMode = _isFullscreen ? FullScreenMode.FullScreenWindow : FullScreenMode.Windowed;
-        
-        if (!isFullscreen) SetWindowedResolution(_windowWidth, _windowHeight);
+        if (isFullscreen)
+        {
+            var desktop = Screen.currentResolution;
+            Screen.SetResolution(desktop.width, desktop.height, FullScreenMode.FullScreenWindow);
+        }
+        else
+        {
+            SetWindowedResolution(_windowWidth, _windowHeight);
+        }
     }
 
     public void SetVSync(bool isEnabled)

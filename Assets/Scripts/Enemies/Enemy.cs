@@ -8,6 +8,7 @@ public class Enemy : MonoBehaviour
     public int currentEnemyBlock;
 
     public bool isHidden;
+    public Enemy Summoner { get; internal set; }
     
     // Counterattack
     public bool counterAttackActive;
@@ -176,7 +177,7 @@ public class Enemy : MonoBehaviour
 
         if (_currentAction.enemyToSummon != null && _currentAction.enemiesToSummon > 0)
         {
-            _enemyManager.SummonEnemies(_currentAction.enemyToSummon, _currentAction.enemiesToSummon);
+            _enemyManager.SummonEnemies(this, _currentAction.enemyToSummon, _currentAction.enemiesToSummon);
         }
 
         if (_currentAction.appliesCounterAttack && _currentAction.counterAttackDamage > 0)
@@ -424,6 +425,8 @@ public class Enemy : MonoBehaviour
 
     public void TakeDamage(int damage, bool triggersCounterAttack, Player player)
     {
+        // A previous hit may have killed this enemy or its summoner.
+        if (EnemyIsDead()) return;
         var modifiedDamage = GetModifiedIncomingDamage(damage);
         var initialHp = currentEnemyHealth;
 
@@ -633,7 +636,7 @@ public class Enemy : MonoBehaviour
         return _statusManager.HasStatus(statusType);
     }
     
-    private int GetModifiedIncomingDamage(int baseDamage)
+    internal int GetModifiedIncomingDamage(int baseDamage)
     {
         var modifiedDamage = baseDamage;
 

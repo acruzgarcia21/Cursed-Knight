@@ -142,8 +142,9 @@ public class EnemyManager : MonoBehaviour
         return enemy;
     }
 
-    public void SummonEnemies(EnemyData enemyToSummon, int desiredLivingCount)
+    public void SummonEnemies(Enemy summoner, EnemyData enemyToSummon, int desiredLivingCount)
     {
+        if (!_currentEnemies.Contains(summoner)) return;
         if (enemyToSummon == null || desiredLivingCount <= 0)
         {
             return;
@@ -173,6 +174,7 @@ public class EnemyManager : MonoBehaviour
         for (var i = 0; i < actualSummonCount; i++)
         {
             var enemy = SpawnEnemy(enemyToSummon, availableSlots[i]);
+            enemy.Summoner = summoner;
             enemy.InitializeIntent();
         }
     }
@@ -235,6 +237,14 @@ public class EnemyManager : MonoBehaviour
         _enemiesKilled++;
         _pendingEnemyDeaths++;
         
+        // Keep this death pending until the whole summon chain is queued.
+        foreach (var child in GetLivingEnemies())
+        {
+            if (child.Summoner != enemyToRemove || !_currentEnemies.Contains(child)) continue;
+            child.currentEnemyHealth = 0;
+            RemoveEnemy(child);
+        }
+
         StartCoroutine(ResolveEnemyDeath(enemyToRemove));
         
         RefreshEnemyIntents();

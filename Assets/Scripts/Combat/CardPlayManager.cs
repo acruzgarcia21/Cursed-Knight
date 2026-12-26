@@ -58,8 +58,7 @@ public class CardPlayManager : MonoBehaviour
         }
 
         var cardData = runtimeCard.cardData;
-        var cardEnergyCost = cardData.GetCardEnergyCost(runtimeCard.isUpgraded);
-        var finalEnergyCardCost = CalculateFinalCardEnergyCost(cardEnergyCost, player, cardData.cardType);
+        var finalEnergyCardCost = GetEnergyCost(player, runtimeCard);
 
         if (player.playerEnergy < finalEnergyCardCost)
         {
@@ -89,9 +88,7 @@ public class CardPlayManager : MonoBehaviour
 
         var hitCount = attackCard.GetHitCount(runtimeCard.isUpgraded);
 
-        var scaledDamage = CalculateScaledAttackDamage(player, runtimeCard);
-
-        var finalAttackDamage = player.GetModifiedAttackDamage(scaledDamage);
+        var finalAttackDamage = GetAttackDamage(player, runtimeCard);
 
         BeginCardPlay(player, runtimeCard, cardEnergyCost);
         
@@ -374,7 +371,7 @@ public class CardPlayManager : MonoBehaviour
         }
     }
 
-    private int CalculateScaledAttackDamage(Player player, RuntimeCard runtimeCard)
+    internal static int GetAttackDamage(Player player, RuntimeCard runtimeCard)
     {
         var attackCard = runtimeCard.cardData as Attack;
         if (attackCard == null) return 0;
@@ -389,7 +386,7 @@ public class CardPlayManager : MonoBehaviour
             scaledDamage += corruptionBonus;
         }
 
-        return scaledDamage;
+        return player.GetModifiedAttackDamage(scaledDamage);
     }
     
     private int CalculateFinalBlock(RuntimeCard runtimeCard)
@@ -411,18 +408,12 @@ public class CardPlayManager : MonoBehaviour
         return scaledBlock;
     }
 
-    private int CalculateFinalCardEnergyCost(int cardEnergyCost, Player player, Card.CardType cardType)
+    internal static int GetEnergyCost(Player player, RuntimeCard card)
     {
-        var finalCardEnergyCost = cardEnergyCost;
-
-
-        if (player.nextAttackEnergyReduction > 0 && cardType == Card.CardType.Attack)
-        {
-            finalCardEnergyCost -= player.nextAttackEnergyReduction;
-            finalCardEnergyCost = Mathf.Max(finalCardEnergyCost, 0);
-        }
-        
-        return finalCardEnergyCost;
+        int cost = card.cardData.GetCardEnergyCost(card.isUpgraded);
+        return card.cardData.cardType == Card.CardType.Attack
+            ? Mathf.Max(0, cost - player.nextAttackEnergyReduction)
+            : cost;
     }
 
     private void ApplyCardHealthLoss(Player player, RuntimeCard runtimeCard)

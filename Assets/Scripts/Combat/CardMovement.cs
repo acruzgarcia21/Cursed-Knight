@@ -85,8 +85,52 @@ public class CardMovement : MonoBehaviour,
     [SerializeField] private float popupScale         = 1.5f;
     [SerializeField] private float removeCardSelectedScale = 1.15f;
     
+    private TooltipDisplay _effectPanel;
+    private bool _showingEffects;
+    private float _hoverTime;
+    private PointerEventData _previewPointer;
+    private readonly List<RaycastResult> _targetHits = new();
+
+    private void LateUpdate()
+    {
+        if (_cardMode == CardMode.Combat && !_cardHasBeenPlayed && _player != null)
+        {
+            Enemy target = null;
+            if (_currentState == CardState.Playing && UsesTargetingArrow() && EventSystem.current != null)
+            {
+                _previewPointer ??= new PointerEventData(EventSystem.current);
+                _previewPointer.position = Input.mousePosition;
+                TryGetPlayTarget(_previewPointer, out target);
+            }
+            _cardDisplay.RefreshCombatValues(_player, target);
+        }
+
+        if (_currentState != CardState.Hovering || ArcRenderer.IsTargeting ||
+            _cardDisplay.EffectTooltip == null || Time.timeScale == 0f)
+        {
+            HideEffects();
+            return;
+        }
+
+        // Let the card lift out of the fan before anchoring its panel.
+        _hoverTime += Time.unscaledDeltaTime;
+        if (_showingEffects || _hoverTime < 0.2f || _effectPanel == null) return;
+        _effectPanel.ShowTooltip(_cardDisplay.EffectTooltip, _rectTransform);
+        _showingEffects = true;
+    }
+
+    private void HideEffects()
+    {
+        _hoverTime = 0f;
+        if (_showingEffects && _effectPanel != null) _effectPanel.HideTooltip(_rectTransform);
+        _showingEffects = false;
+    }
+
+    private void OnDisable() => HideEffects();
+
     private void Awake()
     {
+        _effectPanel = FindAnyObjectByType<TooltipDisplay>(FindObjectsInactive.Include);
         _cardDisplay       = GetComponent<CardDisplay>();
         _rectTransform     = GetComponent<RectTransform>();
         _cardVisualEffects = GetComponent<CardVisualEffects>();
@@ -548,11 +592,9 @@ public class CardMovement : MonoBehaviour,
         enemy = null;
         if (EventSystem.current == null) return false;
 
-        var raycastResults = new List<RaycastResult>();
+        EventSystem.current.RaycastAll(eventData, _targetHits);
 
-        EventSystem.current.RaycastAll(eventData, raycastResults);
-
-        foreach (var result in raycastResults)
+        foreach (var result in _targetHits)
         {
             enemy = result.gameObject.GetComponentInParent<Enemy>();
             if (enemy != null) return true;
