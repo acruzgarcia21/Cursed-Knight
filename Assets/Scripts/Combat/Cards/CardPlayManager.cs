@@ -352,7 +352,7 @@ public class CardPlayManager : MonoBehaviour
     }
 
 
-    private void SpendCardEnergy(Player player, int cardEnergyCost)
+    private static void SpendCardEnergy(Player player, int cardEnergyCost)
     {
         if (cardEnergyCost > 0)
         {
@@ -360,7 +360,7 @@ public class CardPlayManager : MonoBehaviour
         }
     }
 
-    private void ApplyCardCorruption(Player player, RuntimeCard runtimeCard)
+    private static void ApplyCardCorruption(Player player, RuntimeCard runtimeCard)
     {
         var cardData = runtimeCard.cardData;
         var corruptionGain = cardData.GetCardCorruptionGain(runtimeCard.isUpgraded);
@@ -410,7 +410,7 @@ public class CardPlayManager : MonoBehaviour
 
     internal static int GetEnergyCost(Player player, RuntimeCard card)
     {
-        int cost = card.cardData.GetCardEnergyCost(card.isUpgraded);
+        var cost = card.cardData.GetCardEnergyCost(card.isUpgraded);
         return card.cardData.cardType == Card.CardType.Attack
             ? Mathf.Max(0, cost - player.nextAttackEnergyReduction)
             : cost;
