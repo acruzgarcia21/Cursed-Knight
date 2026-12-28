@@ -214,7 +214,8 @@ public class SaveManager : MonoBehaviour
         
         _relicManager.RestoreRelicsToRelicCollection(
             runData.GetCurrentAct(), 
-            runData.GetAcquiredRelicIDs());
+            runData.GetAcquiredRelicIDs(),
+            runData.GetDeclinedRelicIDs());
         
         _rewardManager.ActSetup(runData.GetCurrentAct());
         _rewardManager.RestoreRelicsRewardedThisAct(runData.GetRelicsAwardedThisAct());
@@ -333,6 +334,7 @@ public class SaveManager : MonoBehaviour
             relicsAwardedThisAct, 
             visitedNodeIDs, 
             acquiredRelicIDs,
+            new List<string>(_relicManager.GetDeclinedRelicIDs()),
             cardSaveDataCollection,
             mapNodeSaveDataCollection);
     }
@@ -365,6 +367,11 @@ public class SaveManager : MonoBehaviour
 
         var savedRelics = new HashSet<string>();
         foreach (var relicID in runData.GetAcquiredRelicIDs())
+        {
+            if (!savedRelics.Add(relicID) || !_relicManager.IsKnownRelic(relicID)) return false;
+        }
+
+        foreach (var relicID in runData.GetDeclinedRelicIDs())
         {
             if (!savedRelics.Add(relicID) || !_relicManager.IsKnownRelic(relicID)) return false;
         }

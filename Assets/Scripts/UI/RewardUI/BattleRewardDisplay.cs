@@ -22,6 +22,7 @@ public class BattleRewardDisplay : MonoBehaviour
     [SerializeField] private GameObject cardPrefab;
 
     private readonly List<GameObject> _rewardCardObjects = new();
+    private RewardManager _rewardManager;
     private AudioManager _audioManager;
     private OptionsManager _optionsManager;
     private int _pendingCardReveals;
@@ -43,13 +44,23 @@ public class BattleRewardDisplay : MonoBehaviour
         victoryScreen.SetActive(false);
     }
 
-    public void DisplayVictoryScreen(RelicData relicData)
+    public void DisplayVictoryScreen(RelicData relicData, RewardManager rewardManager)
     {
+        _rewardManager = rewardManager;
         combatHand.SetActive(false);
         victoryScreen.SetActive(true);
         relicRewardsButton.SetActive(relicData != null);
         relicRewardDisplay.DisplayRelic(relicData);
         ShowRewardSummary(true);
+    }
+
+    public void OnRelicChoice(bool takeRelic)
+    {
+        if (!relicRewardsButton.activeInHierarchy || Time.timeScale == 0f) return;
+
+        relicRewardsButton.SetActive(false);
+        _rewardManager.ResolveRelicReward(takeRelic);
+        _audioManager.PlayButtonClickedSound();
     }
 
     private void ShowRewardSummary(bool offerCard)
@@ -197,6 +208,8 @@ public class BattleRewardDisplay : MonoBehaviour
     {
         if (IsRevealingCards()) return;
 
+        _rewardManager.ResolveRelicReward(false);
+        relicRewardsButton.SetActive(false);
         OnRewardSelectionCompleted?.Invoke();
     }
     public void HideVictoryScreen()
