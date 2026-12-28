@@ -18,9 +18,6 @@ public class CardMovement : MonoBehaviour,
     private RectTransform _canvasRectTransform;
 
     private Vector2 _originalLocalPointerPosition;
-    private Vector2 _pointerDownScreenPosition;
-    private Vector2 _selectedPointerOffset;
-    
     private Vector3 _originalPanelLocalPosition;
     private Vector3 _originalScale;
 
@@ -75,11 +72,16 @@ public class CardMovement : MonoBehaviour,
 
     private float _timeMouseClicked;
     
-    [SerializeField] private Vector2 cardPlay;
+    [SerializeField] private float targetingDistance = 50f;
+    [SerializeField] private float playDistance      = 200f;
+    [SerializeField] private float cancelMargin      = 20f;
+
+    private OptionsManager _optionsManager;
 
     [FormerlySerializedAs("moveSpeed")]
     [SerializeField] private float lerpFactor         = 10f;
     [SerializeField] private float selectedLerpFactor = 25f;
+    [SerializeField] private float playLerpFactor     = 17f;
     [SerializeField] private float dragThreshold      = 15f;
     [SerializeField] private float clickThreshold     = 0.3f;
     [SerializeField] private float popupScale         = 1.5f;
@@ -130,6 +132,7 @@ public class CardMovement : MonoBehaviour,
 
     private void Awake()
     {
+        _optionsManager = FindAnyObjectByType<OptionsManager>();
         _effectPanel = FindAnyObjectByType<TooltipDisplay>(FindObjectsInactive.Include);
         _cardDisplay       = GetComponent<CardDisplay>();
         _rectTransform     = GetComponent<RectTransform>();
@@ -251,6 +254,8 @@ public class CardMovement : MonoBehaviour,
 
     public void ReturnToIdleState()
     {
+        var returningToHand = _cardMode == CardMode.Combat &&
+            _currentState is CardState.Dragging or CardState.Selected or CardState.Playing;
         _currentState = CardState.Idle;
         
         if (_cardMode == CardMode.CardView )
@@ -262,8 +267,11 @@ public class CardMovement : MonoBehaviour,
 
         if (_cardMode == CardMode.CardPopupView) return;
 
-        _rectTransform.localRotation = _originalRotation;
-        _rectTransform.localPosition = _originalPosition;
+        if (!returningToHand)
+        {
+            _rectTransform.localRotation = _originalRotation;
+            _rectTransform.localPosition = _originalPosition;
+        }
 
         _playingFromSelection = false;
 
@@ -289,26 +297,17 @@ public class CardMovement : MonoBehaviour,
     {
         if (_currentState != CardState.Idle) return;
         
-        if (_cardMode == CardMode.Reward)
+        switch (_cardMode)
         {
-            _currentState = CardState.Hovering;
-            _audioManager.PlayCardHoverSound();
-            return;
+            case CardMode.Reward or CardMode.CardView:
+                _currentState = CardState.Hovering;
+                _audioManager.PlayCardHoverSound();
+                return;
+            case CardMode.CardPopupView:
+                _currentState = CardState.Idle;
+                return;
         }
 
-        if (_cardMode == CardMode.CardView)
-        {
-            _currentState = CardState.Hovering;
-            _audioManager.PlayCardHoverSound();
-            return;
-        }
-        
-        if (_cardMode == CardMode.CardPopupView)
-        {
-            _currentState = CardState.Idle;
-            return;
-        }
-        
         if (!_handDisplay.CanHoverCard(gameObject)) return;
 
 
@@ -369,20 +368,28 @@ public class CardMovement : MonoBehaviour,
             return;
         }
 
+        if (!TryGetHandPosition(eventData.position, out _originalLocalPointerPosition)) return;
+
         _handManager.SelectCard(gameObject);
         _timeMouseClicked = Time.time;
-        _pointerDownScreenPosition = eventData.position;
-
-        _currentState = CardState.Pressed;
-
-        RectTransformUtility.ScreenPointToLocalPointInRectangle(
-            _canvasRectTransform,
-            eventData.position,
-            eventData.pressEventCamera,
-            out _originalLocalPointerPosition
-        );
-
         _originalPanelLocalPosition = _rectTransform.localPosition;
+        _currentState = CardState.Pressed;
+    }
+
+    private bool TryGetHandPosition(Vector2 screenPosition, out Vector2 position)
+    {
+        return RectTransformUtility.ScreenPointToLocalPointInRectangle(
+            (RectTransform)_rectTransform.parent, screenPosition, _canvas.rootCanvas.worldCamera, out position);
+    }
+
+    private bool CanEnterPlay(Vector2 offset)
+    {
+        var distance = UsesTargetingArrow() ? targetingDistance : playDistance;
+
+        // Keep the activation line independent of the fan and the hover animation.
+        if (_currentState == CardState.Playing) distance -= Mathf.Min(cancelMargin, distance * 0.5f);
+
+        return offset.y >= distance;
     }
 
     public void OnPointerUp(PointerEventData eventData)
@@ -404,9 +411,21 @@ public class CardMovement : MonoBehaviour,
             return;
         }
 
-        if (_currentState == CardState.Playing && !_playingFromSelection)
+        if (_playingFromSelection || _currentState == CardState.Selected) return;
+        if (_currentState != CardState.Pressed && _currentState != CardState.Dragging &&
+            _currentState != CardState.Playing) return;
+
+        if (!TryGetHandPosition(eventData.position, out var pointerPosition))
         {
-            if (!TryGetPlayTarget(eventData, out var targetEnemy))
+            ReturnToIdleState();
+            return;
+        }
+
+        // A quick flick can finish before Unity sends another drag event.
+        var offset = pointerPosition - _originalLocalPointerPosition;
+        if (CanEnterPlay(offset))
+        {
+            if (!TryGetPlayTarget(eventData, out var targetEnemy) || (UsesTargetingArrow() && targetEnemy == null))
             {
                 ReturnToIdleState();
                 return;
@@ -431,88 +450,42 @@ public class CardMovement : MonoBehaviour,
             return;
         }
 
-        if (_currentState == CardState.Pressed)
+        if (_currentState == CardState.Pressed && offset.magnitude < dragThreshold &&
+            Time.time - _timeMouseClicked <= clickThreshold)
         {
-            var holdDuration = Time.time - _timeMouseClicked;
-
-            if (!RectTransformUtility.ScreenPointToLocalPointInRectangle(
-                    _canvasRectTransform,
-                    Input.mousePosition,
-                    _canvas.worldCamera,
-                    out var localPointerPosition))
-            {
-                ReturnToIdleState();
-                return;
-            }
-
-            localPointerPosition /= _canvas.scaleFactor;
-
-            _selectedPointerOffset = (Vector2)_rectTransform.localPosition - localPointerPosition;
-
-            if (holdDuration <= clickThreshold)
-            {
-                _handDisplay.LetActiveCardControlPosition();
-
-                _currentState = CardState.Selected;
-                return;
-            }
-
-            ReturnToIdleState();
+            _originalLocalPointerPosition = pointerPosition;
+            _handDisplay.LetActiveCardControlPosition();
+            _currentState = CardState.Selected;
             return;
         }
 
-        if (_currentState == CardState.Dragging)
-        {
-            ReturnToIdleState();
-        }
+        ReturnToIdleState();
     }
 
     public void OnDrag(PointerEventData eventData)
     {
         if (eventData.button != PointerEventData.InputButton.Left || !_turnManager.CanAct()) return;
         if (_currentState != CardState.Pressed && _currentState != CardState.Dragging) return;
+        if (!TryGetHandPosition(eventData.position, out var pointerPosition)) return;
 
-        if (!RectTransformUtility.ScreenPointToLocalPointInRectangle(
-                _canvasRectTransform,
-                eventData.position,
-                eventData.pressEventCamera,
-                out var localPointerPosition))
-        {
-            return;
-        }
-
+        var offset = pointerPosition - _originalLocalPointerPosition;
         if (_currentState == CardState.Pressed)
         {
-            var dragDistance = Vector2.Distance(_pointerDownScreenPosition, eventData.position);
-
-            if (dragDistance < dragThreshold) return;
-
-            localPointerPosition /= _canvas.scaleFactor;
-
-            _originalLocalPointerPosition = localPointerPosition;
-            _originalPanelLocalPosition = _rectTransform.localPosition;
+            if (offset.magnitude < dragThreshold) return;
 
             _handDisplay.LetActiveCardControlPosition();
-
             _currentState = CardState.Dragging;
+        }
+
+        if (CanEnterPlay(offset))
+        {
+            EnterPlayState();
             return;
         }
 
-        localPointerPosition /= _canvas.scaleFactor;
-
-        Vector3 offsetToOriginal =
-            localPointerPosition - _originalLocalPointerPosition;
-
-        _rectTransform.localPosition =
-            _originalPanelLocalPosition + offsetToOriginal;
-
-        if (_rectTransform.localPosition.y <= cardPlay.y) return;
-
-        _playingFromSelection = false;
-
-        EnterPlayState();
+        _rectTransform.localPosition = _originalPanelLocalPosition + (Vector3)offset;
     }
-    
+
     public void SetCardToRemovalSelectedState()
     {
         _currentState = CardState.RemovalSelected;
@@ -530,15 +503,28 @@ public class CardMovement : MonoBehaviour,
 
     private void HandlePlayState()
     {
-        if (UsesTargetingArrow())
+        var playPoint = UsesTargetingArrow() ? _targetingPlayPoint : _cardPlayPoint;
+        var targetPosition = _rectTransform.parent.InverseTransformPoint(playPoint.position);
+        MoveActiveCard(targetPosition, playLerpFactor);
+
+        if (!TryGetHandPosition(Input.mousePosition, out var pointerPosition)) return;
+
+        var offset = pointerPosition - _originalLocalPointerPosition;
+        if (!CanEnterPlay(offset))
         {
-            HandleTargetingPlayState();
+            _currentState = _playingFromSelection ? CardState.Selected : CardState.Dragging;
+            _playingFromSelection = false;
+            _cardVisualEffects.ShowPlayArrow(false);
+            _handDisplay.SetCardInPlay(false);
+            _handManager.RefreshHandVisuals();
+
+            if (_currentState == CardState.Dragging)
+            {
+                _rectTransform.localPosition = _originalPanelLocalPosition + (Vector3)offset;
+            }
+            return;
         }
-        else
-        {
-            HandleCenterPlayState();
-        }
-    
+
         if (_playingFromSelection && Input.GetMouseButtonDown(0))
         {
             var runtimeCard = _cardDisplay.runtimeCard;
@@ -565,26 +551,7 @@ public class CardMovement : MonoBehaviour,
             {
                 _cardHasBeenPlayed = true;
             }
-    
-            return;
         }
-    
-        if (Input.mousePosition.y >= cardPlay.y) return;
-    
-        if (RectTransformUtility.ScreenPointToLocalPointInRectangle(
-                _canvasRectTransform,
-                Input.mousePosition,
-                _canvas.worldCamera,
-                out var localPointerPosition))
-        {
-            localPointerPosition /= _canvas.scaleFactor;
-    
-            _originalLocalPointerPosition = localPointerPosition;
-            _originalPanelLocalPosition = _rectTransform.localPosition;
-        }
-    
-        _currentState = CardState.Dragging;
-        _cardVisualEffects.ShowPlayArrow(false);
     }
 
     private bool TryGetPlayTarget(PointerEventData eventData, out Enemy enemy)
@@ -621,43 +588,17 @@ public class CardMovement : MonoBehaviour,
         _currentState = CardState.Playing;
 
         _handDisplay.LetActiveCardControlPosition();
+        _handDisplay.SetCardInPlay(true);
+        _handManager.RefreshHandVisuals();
         _cardVisualEffects.ShowPlayArrow(UsesTargetingArrow());
     }
 
-    private void HandleTargetingPlayState()
+    private void MoveActiveCard(Vector3 targetPosition, float speed)
     {
-        var targetPosition = _rectTransform.parent.InverseTransformPoint(_targetingPlayPoint.position);
-        
-        _rectTransform.localPosition = Vector3.Lerp(
-            _rectTransform.localPosition,
-            targetPosition,
-            lerpFactor * Time.deltaTime
-        );
+        var blend = _optionsManager.GetReduceMotion() ? 1f : 1f - Mathf.Exp(-speed * Time.deltaTime);
 
+        _rectTransform.localPosition = Vector3.Lerp(_rectTransform.localPosition, targetPosition, blend);
         _rectTransform.localRotation = Quaternion.identity;
-
-        if (Vector3.Distance(_rectTransform.localPosition, targetPosition) < 0.1f)
-        {
-            _rectTransform.localPosition = targetPosition;
-        }
-    }
-
-    private void HandleCenterPlayState()
-    {
-        var targetPosition = _rectTransform.parent.InverseTransformPoint(_cardPlayPoint.position);
-        
-        _rectTransform.localPosition = Vector3.Lerp(
-            _rectTransform.localPosition,
-            targetPosition,
-            lerpFactor * Time.deltaTime
-        );
-
-        _rectTransform.localRotation = Quaternion.identity;
-
-        if (Vector3.Distance(_rectTransform.localPosition, targetPosition) < 0.1f)
-        {
-            _rectTransform.localPosition = targetPosition;
-        }
     }
 
     private void BringCardToFront()
@@ -667,33 +608,19 @@ public class CardMovement : MonoBehaviour,
 
     private void HandleSelectedState()
     {
-        if (!RectTransformUtility.ScreenPointToLocalPointInRectangle(
-                _canvasRectTransform,
-                Input.mousePosition,
-                _canvas.worldCamera,
-                out var localPointerPosition))
+        if (!TryGetHandPosition(Input.mousePosition, out var pointerPosition)) return;
+
+        var offset = pointerPosition - _originalLocalPointerPosition;
+        if (!CanEnterPlay(offset))
         {
+            MoveActiveCard(_originalPanelLocalPosition + (Vector3)offset, selectedLerpFactor);
             return;
         }
-
-        localPointerPosition /= _canvas.scaleFactor;
-
-        var target = new Vector3(
-            localPointerPosition.x + _selectedPointerOffset.x,
-            localPointerPosition.y + _selectedPointerOffset.y,
-            _rectTransform.localPosition.z);
-
-        _rectTransform.localPosition = Vector3.Lerp(
-            _rectTransform.localPosition,
-            target,
-            selectedLerpFactor * Time.deltaTime);
-
-        if (target.y <= cardPlay.y) return;
 
         _playingFromSelection = true;
         EnterPlayState();
     }
-    
+
     public void DeselectCard()
     {
         if (_cardHasBeenPlayed || _cardMode != CardMode.Combat) return;

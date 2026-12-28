@@ -23,6 +23,8 @@ public class RewardManager : MonoBehaviour
     [Space(10)] [Header("Relic Rewards")]
     [SerializeField] private float relicRewardChance = 0.2f;
 
+    private RelicData _pendingRelic;
+    private bool _isBossReward;
     private int _relicsAwardedThisAct;
     private const int RandomRelicLimitPerAct = 2;
 
@@ -60,24 +62,33 @@ public class RewardManager : MonoBehaviour
     {
         _rewardCardHasBeenCollected = false;
 
-        RelicData selectedRelic = null;
+        _pendingRelic = null;
+        _isBossReward = currentNode == Map.MapNodeType.Boss;
 
-        if (currentNode == Map.MapNodeType.Boss)
+        if (_isBossReward || currentNode == Map.MapNodeType.Elite ||
+            (isFinalStage && _relicsAwardedThisAct == 0) || RollRelicSelection())
         {
-            selectedRelic = _relicManager.SelectRelic();
-        }
-        else if (currentNode == Map.MapNodeType.Elite ||
-                 (isFinalStage && _relicsAwardedThisAct == 0) || RollRelicSelection())
-        {
-            selectedRelic = _relicManager.SelectRelic();
-
-            if (selectedRelic != null)
-            {
-                _relicsAwardedThisAct++;
-            }
+            _pendingRelic = _relicManager.SelectRelic(_isBossReward);
         }
 
-        battleRewardDisplay.DisplayVictoryScreen(selectedRelic);
+        battleRewardDisplay.DisplayVictoryScreen(_pendingRelic, this);
+    }
+
+    public void ResolveRelicReward(bool takeRelic)
+    {
+        if (_pendingRelic == null) return;
+
+        var relic = _pendingRelic;
+        _pendingRelic = null;
+
+        if (!takeRelic)
+        {
+            _relicManager.DeclineRelic(relic);
+            return;
+        }
+
+        if (!_relicManager.TryClaimRelic(relic)) return;
+        if (!_isBossReward) _relicsAwardedThisAct++;
     }
 
     public void OnOpenCardRewards()

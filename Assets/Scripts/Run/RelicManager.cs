@@ -15,11 +15,13 @@ public class RelicManager : MonoBehaviour
     
     private readonly List<RelicData> _relicCollection  = new();
     private readonly List<RelicData> _currentRelicPool = new();
-
+    private readonly List<string> _declinedRelicIDs = new();
+    private bool _reserveBossRelic;
 
     public void RunSetup(RunManager.CurrentAct currentAct)
     {
         _relicCollection.Clear();
+        _declinedRelicIDs.Clear();
 
         LoadRelicPool(currentAct);
     }
@@ -27,6 +29,8 @@ public class RelicManager : MonoBehaviour
     public void LoadRelicPool(RunManager.CurrentAct currentAct)
     {
         _currentRelicPool.Clear();
+        // Only the first two bosses open the reward screen.
+        _reserveBossRelic = currentAct != RunManager.CurrentAct.ActThree;
         
         switch (currentAct)
         {
@@ -49,19 +53,45 @@ public class RelicManager : MonoBehaviour
                 }
                 break;
         }
+
+        RemoveUnavailableRelics();
     }
 
-    public RelicData SelectRelic()
+    private void RemoveUnavailableRelics()
     {
-        if (_currentRelicPool.Count <= 0) return null;
+        _currentRelicPool.RemoveAll(relic => relic == null || _relicCollection.Contains(relic) ||
+            _declinedRelicIDs.Contains(relic.GetRelicID()));
+    }
+
+    public RelicData SelectRelic(bool isBossReward)
+    {
+        if (_currentRelicPool.Count == 0) return null;
+        if (_reserveBossRelic && !isBossReward && _currentRelicPool.Count == 1) return null;
         
         var randomIndex = Random.Range(0, _currentRelicPool.Count);
-        var randomRelicToAdd = _currentRelicPool[randomIndex];
-        
-        AddRelicToCollection(randomRelicToAdd);
-        return randomRelicToAdd;
+        return _currentRelicPool[randomIndex];
     }
-    
+
+    public void DeclineRelic(RelicData relic)
+    {
+        if (relic == null || !_currentRelicPool.Remove(relic)) return;
+
+        _declinedRelicIDs.Add(relic.GetRelicID());
+    }
+
+    public IReadOnlyList<string> GetDeclinedRelicIDs()
+    {
+        return _declinedRelicIDs;
+    }
+
+    public bool TryClaimRelic(RelicData relic)
+    {
+        if (relic == null || !_currentRelicPool.Contains(relic) || _relicCollection.Contains(relic)) return false;
+
+        AddRelicToCollection(relic);
+        return true;
+    }
+
     private void AddRelicToCollection(RelicData relic)
     {
         if (relic == null) return;
@@ -166,9 +196,12 @@ public class RelicManager : MonoBehaviour
         return relicDatabase != null && relicDatabase.HasRelic(relicID);
     }
 
-    public void RestoreRelicsToRelicCollection(RunManager.CurrentAct currentAct, IReadOnlyList<string> savedRelicIDs)
+    public void RestoreRelicsToRelicCollection(RunManager.CurrentAct currentAct,
+        IReadOnlyList<string> savedRelicIDs, IReadOnlyList<string> declinedRelicIDs)
     {
         RunSetup(currentAct);
+        _declinedRelicIDs.AddRange(declinedRelicIDs);
+        RemoveUnavailableRelics();
 
         foreach (var savedRelicID in savedRelicIDs)
         {

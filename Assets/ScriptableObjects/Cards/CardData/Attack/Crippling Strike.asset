@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Crippling Strike
   m_EditorClassIdentifier: Assembly-CSharp::Attack
   cardName: Crippling Strike
-  cardDescription: Deal {damage} damage. Apply {statusAmount} Vulnerable for {statusDuration} turns.
+  cardDescription: Deal {damage} damage. Apply Vulnerable for {statusDuration} turns.
   cardID: crippling_strike
   cardType: 0
   targetType: 0

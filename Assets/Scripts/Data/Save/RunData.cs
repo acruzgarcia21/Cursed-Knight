@@ -21,6 +21,7 @@ public class RunData
     [SerializeField] private List<string> visitedNodeIDs = new();
     
     [SerializeField] private List<string> acquiredRelicIDs = new();
+    [SerializeField] private List<string> declinedRelicIDs = new();
 
     [SerializeField] private List<CardSaveData> cardSaveDataCollection = new();
 
@@ -35,6 +36,7 @@ public class RunData
         int relicsAwardedThisAct,
         List<string> visitedNodeIDs,
         List<string> acquiredRelicIDs,
+        List<string> declinedRelicIDs,
         List<CardSaveData> cardSaveDataCollection,
         List<MapNodeSaveData> mapNodeSaveDataCollection)
     {
@@ -46,6 +48,7 @@ public class RunData
         this.relicsAwardedThisAct      = relicsAwardedThisAct;
         this.visitedNodeIDs            = visitedNodeIDs;
         this.acquiredRelicIDs          = acquiredRelicIDs;
+        this.declinedRelicIDs          = declinedRelicIDs;
         this.cardSaveDataCollection    = cardSaveDataCollection;
         this.mapNodeSaveDataCollection = mapNodeSaveDataCollection;
     }
@@ -97,6 +100,12 @@ public class RunData
     public IReadOnlyList<string> GetAcquiredRelicIDs()
     {
         return acquiredRelicIDs;
+    }
+
+    public IReadOnlyList<string> GetDeclinedRelicIDs()
+    {
+        // Older checkpoints only stored collected relics.
+        return declinedRelicIDs ??= new List<string>();
     }
 
     public IReadOnlyList<CardSaveData> GetCardSaveDataCollection()
