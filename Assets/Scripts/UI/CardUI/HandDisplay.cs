@@ -12,6 +12,7 @@ public class HandDisplay : MonoBehaviour
     private GameObject _hoveredCard;
 
     private bool _activeCardControlsOwnPosition;
+    private bool _cardInPlay;
 
     private readonly Dictionary<GameObject, Vector3>    _cardTargetPositions = new();
     private readonly Dictionary<GameObject, Quaternion> _cardTargetRotations = new();
@@ -69,25 +70,16 @@ public class HandDisplay : MonoBehaviour
     public void UpdateHandVisuals(List<GameObject> cardsInHand)
     {
         var cardCount = cardsInHand.Count;
+        if (_cardInPlay && cardsInHand.Contains(_hoveredCard)) cardCount--;
 
         if (cardCount == 0) return;
 
-        // Error handling for 1 card in hand
-        if (cardCount == 1)
-        {
-            _cardTargetRotations[cardsInHand[0]] = Quaternion.Euler(0f, 0f, 0f);
-
-            var targetPosition = new Vector3(0f, 0f, 0f);
-            _cardTargetPositions[cardsInHand[0]] = targetPosition;
-
-            return;
-        }
-
+        var hoveredIndex = _cardInPlay ? -1 : _hoveredCardIndex;
         var totalHandWidth = (cardCount - 1) * cardSpacing;
 
-        if (_hoveredCardIndex >= 0)
+        if (hoveredIndex >= 0)
         {
-            if (_hoveredCardIndex == 0 || _hoveredCardIndex == cardCount - 1)
+            if (hoveredIndex == 0 || hoveredIndex == cardCount - 1)
             {
                 totalHandWidth += edgeHoveredExtraWidth;
             }
@@ -99,21 +91,31 @@ public class HandDisplay : MonoBehaviour
 
         var currentX = -totalHandWidth / 2f;
 
-        for (var i = 0; i < cardCount; i++)
+        var i = 0;
+        foreach (var card in cardsInHand)
         {
+            if (_cardInPlay && card == _hoveredCard) continue;
+
+            if (cardCount == 1)
+            {
+                _cardTargetRotations[card] = Quaternion.identity;
+                _cardTargetPositions[card] = Vector3.zero;
+                return;
+            }
+
             // Goes through every single card and goes through each rotation
             var rotationAngle = (fanSpread * (i - (cardCount - 1) / 2f));
             
-            _cardTargetRotations[cardsInHand[i]] = Quaternion.Euler(0f, 0f, rotationAngle);
+            _cardTargetRotations[card] = Quaternion.Euler(0f, 0f, rotationAngle);
 
             // Give the hovered card extra room before it
-            if (i == _hoveredCardIndex)
+            if (i == hoveredIndex)
             {
-                if (_hoveredCardIndex == cardCount - 1)
+                if (hoveredIndex == cardCount - 1)
                 {
                     currentX += edgeHoveredExtraWidth;
                 }
-                else if (_hoveredCardIndex > 0)
+                else if (hoveredIndex > 0)
                 {
                     currentX += hoveredCardExtraWidth / 2f;
                 }
@@ -128,24 +130,30 @@ public class HandDisplay : MonoBehaviour
             // Set card positions
             var targetPosition = new Vector3(horizontalOffset, verticalOffset, 0f);
 
-            _cardTargetPositions[cardsInHand[i]] = targetPosition;
+            _cardTargetPositions[card] = targetPosition;
 
             // Move to the next normal card slot
             currentX += cardSpacing;
 
             // Give the hovered card extra room after it
-            if (i == _hoveredCardIndex)
+            if (i == hoveredIndex)
             {
-                if (_hoveredCardIndex == 0)
+                if (hoveredIndex == 0)
                 {
                     currentX += edgeHoveredExtraWidth;
                 }
-                else if (_hoveredCardIndex < cardCount - 1)
+                else if (hoveredIndex < cardCount - 1)
                 {
                     currentX += hoveredCardExtraWidth / 2f;
                 }
             }
+            i++;
         }
+    }
+
+    public void SetCardInPlay(bool inPlay)
+    {
+        _cardInPlay = inPlay;
     }
 
     public void SetHoveredCard(int cardIndex, GameObject hoveredCard)
@@ -182,9 +190,10 @@ public class HandDisplay : MonoBehaviour
         _activeCardControlsOwnPosition = true;      
     }
 
-    public void LetHandControlPosition()
+    private void LetHandControlPosition()
     {
         _activeCardControlsOwnPosition = false;
+        _cardInPlay = false;
     }
     
     public bool CanHoverCard(GameObject card)
